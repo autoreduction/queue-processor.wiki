@@ -80,7 +80,7 @@ Firstly, install all of the dependencies you will need. To do this, you will nee
 * yum install python-pip
 * pip install stomp.py daemon twisted service_identity
 
-Once all of the python libraries have installed, you can copy across the two queue processing programs. These can both be found [here] (https://github.com/mantidproject/autoreduce/tree/master/ISISPostProcessRPM/rpmbuild/autoreduce-mq/usr/bin).
+Once all of the python libraries have installed, you can copy across the two queue processing programs. These can both be found [here](https://github.com/mantidproject/autoreduce/tree/master/ISISPostProcessRPM/rpmbuild/autoreduce-mq/usr/bin).
 
 Copy the folders across and edit each of the settings.py files to ensure you are connecting to the correct databases and ActiveMQ servers.
 
