@@ -1,1 +1,1 @@
-Adding a New Instrument
+This is a guide adding a New Instrument
