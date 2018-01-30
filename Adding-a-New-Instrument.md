@@ -8,5 +8,5 @@
 
 4. There’s a samba share hosted by the `autoreduce.isis.cclrc.ac.uk` machine `(/home/autoreduce/InstrumentFiles/)` that is used to hold calibration files that are used in the autoreduction process by mantid. The folder mantid looks at is defined in the mantid properties file `/home/isisautoreduce/.mantid/Mantid.user.properties`. 
 
-5. If the reduction script requires the user of the Mantid built in scripts, (for example the diffraction instruments use the isis_powder module), then add the location of the module to the `PYTHONPATH` environment variable with 
+5. If the reduction script uses the Mantid built in scripts, (for example the diffraction instruments use the isis_powder module), then add the location of the module to the `PYTHONPATH` environment variable with 
 `export PYTHONPATH="${PYTHONPATH}:/opt/Mantid/scripts/Diffraction/"`
