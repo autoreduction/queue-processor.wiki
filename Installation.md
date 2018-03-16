@@ -89,21 +89,30 @@ When you need to run the queue processors, just run ```python queue_processor_da
 ### Mounting the ISIS Archive
 The ISIS archive must also be mounted on the autoreduce machine. This will also require you to make a credentials file with the credentials you will use to access the archive. To do this and to make sure the mount persists through reboots, use the following:
 
-`vim /archive.creds` 
+```
+vim /archive.cred
+```
 
 Add the following lines to the file (but replace the fake details with your real credentials) Leave isis as the domain:
 
-`username=user`  
-`password=pass`  
-`domain=isis`  
+```
+username=user
+password=pass
+domain=isis
+```
 
 After this, use the following commands to create a folder to mount the drive into:  
-`mkdir /isis`  
-`vim /etc/fstab`  
+```
+mkdir /isis
+vim /etc/fstab
+```
  
 Add the following line to the fstab file:
+```
+//isis.cclrc.ac.uk/inst$/       /isis      cifs   _netdev,rw,credentials=/archive.creds,iocharset=utf8,soft, 0 0
+```
 
-`//isis.cclrc.ac.uk/inst$/       /isis      cifs   _netdev,rw,credentials=/archive.creds,iocharset=utf8,soft, 0 0`
 Then, as root, use the following command to update from fstab and add the ISIS mount to the autoreduce machine:
-
-`mount -a`
+```
+mount -a
+```
