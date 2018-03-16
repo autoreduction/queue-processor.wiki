@@ -84,6 +84,8 @@ Once all of the python libraries have installed, you can copy across the two que
 
 Copy the folders across and edit each of the settings.py files to ensure you are connecting to the correct databases and ActiveMQ servers.
 
+Create `/autoreducetmp` folder - `mkdir /autoreduce`. Change owner and group to user that will be used to run queueProcessor (to store temporary created reduction files) using chmod.
+
 When you need to run the queue processors, just run ```python queue_processor_daemon.py start``` in each of the queue processors. 
 
 ### Mounting the ISIS Archive
