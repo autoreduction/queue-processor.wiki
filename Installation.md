@@ -82,11 +82,21 @@ Firstly, install all of the dependencies you will need. To do this, you will nee
 
 Once all of the python libraries have installed, you can copy across the two queue processing programs. These can both be found [here](https://github.com/mantidproject/autoreduce/tree/master/ISISPostProcessRPM/rpmbuild/autoreduce-mq/usr/bin).
 
-Copy the folders across and edit each of the settings.py files to ensure you are connecting to the correct databases and ActiveMQ servers.
+Use the following code to make a git clone of the QueueProcessors:
+```
+$ mkdir queue_processors
+$ cd queue_processors
+$ git init
+$ git remote add origin -f https://github.com/ISISScientificComputing/autoreduce.git
+$ git config core.sparsecheckout true
+$ echo -e "QueueProcessors/* \nsetup.py" >> .git/info/sparse-checkout"
+$ git pull origin master
+```
+Now edit each of the settings.py files to ensure you are connecting to the correct databases and ActiveMQ servers.
 
 Create `/autoreducetmp` folder - `mkdir /autoreduce`. Change owner and group to user that will be used to run queueProcessor (to store temporary created reduction files) using chmod.
 
-When you need to run the queue processors, just run ```python queue_processor_daemon.py start``` in each of the queue processors. 
+When you need to run the queue processors, just run ```python queue_processor_daemon.py start``` in each of the queue processors or ```./start.sh``` to start both.
 
 ### Mounting the ISIS Archive
 The ISIS archive must also be mounted on the autoreduce machine. This will also require you to make a credentials file with the credentials you will use to access the archive. To do this and to make sure the mount persists through reboots, use the following:
