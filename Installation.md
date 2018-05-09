@@ -76,13 +76,11 @@ You will now need to edit your httpd.conf to include the mod_wsgi library. To do
 You should then be able to start Apache as either a service or just through the command line by running ```httpd.exe``` found in Apache2.2/bin/httpd.exe.
 
 ## Queue Processing Machine
-Firstly, install all of the dependencies you will need. To do this, you will need pip if you don't have it already:
-* yum install python-pip
-* pip install stomp.py daemon twisted service_identity
+* Install external project dependencies:
+  * yum install python-pip
 
-Once all of the python libraries have installed, you can copy across the two queue processing programs. These can both be found [here](https://github.com/mantidproject/autoreduce/tree/master/ISISPostProcessRPM/rpmbuild/autoreduce-mq/usr/bin).
 
-Use the following code to make a git clone of the QueueProcessors:
+* Create the a local clone of the git repository with sparse checkout enabled:
 ```
 $ mkdir queue_processors
 $ cd queue_processors
@@ -92,11 +90,14 @@ $ git config core.sparsecheckout true
 $ echo -e "QueueProcessors/* \nsetup.py" >> .git/info/sparse-checkout"
 $ git pull origin master
 ```
-Now edit each of the settings.py files to ensure you are connecting to the correct databases and ActiveMQ servers.
 
-Create `/autoreducetmp` folder - `mkdir /autoreduce`. Change owner and group to user that will be used to run queueProcessor (to store temporary created reduction files) using chmod.
+* Edit all `settings.py` files to ensure they have the correct credentials to connecting to external services (Queue service and database).
 
-When you need to run the queue processors, just run ```python queue_processor_daemon.py start``` in each of the queue processors or ```./start.sh``` to start both.
+* Navigate to the parent directory of the git repository and use `pip install -e <name of git directory>` to install the project to the PYTHONPATH.
+
+* Create `/autoreducetmp` folder - `mkdir /autoreduce`. Change owner and group to user that will be used to run queueProcessor (to store temporary created reduction files) using chmod.
+
+* Start the processors manually with `python queue_processor_daemon.py start` in each of the queue processors or `./start.sh` to start both simultaneously .
 
 ### Mounting the ISIS Archive
 The ISIS archive must also be mounted on the autoreduce machine. This will also require you to make a credentials file with the credentials you will use to access the archive. To do this and to make sure the mount persists through reboots, use the following:
