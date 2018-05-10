@@ -13,7 +13,7 @@ Autoreduction runs best if it's split into at least three machines:
     * AutoreductionProcessor
     * QueueProcessor
 
-The advantage of this is you can have as many Queue Processing machines as required, these are the machines that will do the actual reduction using Mantid.
+The advantage of this is you can have as many Queue Processing machines as required, these are the machines that will do the actual reduction using [Mantid](http://www.mantidproject.org) or any other software used for data reduction.
 
 ## Utilities Machine
 ### MySQL
