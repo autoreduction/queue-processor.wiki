@@ -1,14 +1,22 @@
 # Autoreduction Installation
 This a guide on how to install the Autoreduction service for local development.
 
-## External project requirements
-* Install Python 2.7 https://www.python.org/downloads/windows/
-  * Anaconda python can also be used
-* Download and install [MySqlServer version 5.6](http://dev.mysql.com/downloads/windows/installer/5.6.html)
-  * Current we must use version 5.6 due to user creation code in test and production code
-* Download and install [MySQL-Python](http://www.lfd.uci.edu/~gohlke/pythonlibs/4y6heurj/MySQL-python-1.2.5.win-amd64-py2.7.exe)
+You should be able to setup a local development environment using any of Linux, Windows and Mac. 
 
-* run pip install requirements.txt
+## External project requirements
+* Python 2.7 (the service has not been tried with Python 3 yet)
+  * On Windows this is from: https://www.python.org/downloads/windows/
+  * To install Python using the Anaconda distribution: https://www.anaconda.com/download/ 
+* MySQL-server version 5.6 
+  * Current we must use version 5.6 due to user creation code in test and production code
+  * On Windows this is: [MySqlServer version 5.6](http://dev.mysql.com/downloads/windows/installer/5.6.html)
+    * During install and Type and Networking, optionally untick 'Open Windows Firewall port for network access' 
+* mysql-python compatible, which for windows is mysql-python-1.2.5
+  * pip install mysql-python  (before accepting suggested pip install - check the version is correct)
+  * Or Download and install [MySQL-Python](http://www.lfd.uci.edu/~gohlke/pythonlibs/4y6heurj/MySQL-python-1.2.5.win-amd64-py2.7.exe)
+
+* Download this git repository
+* Run pip install requirements.txt
 
 ## Setting up for development
 
