@@ -1,14 +1,40 @@
 # Autoreduction Installation
 This a guide on how to install the Autoreduction service for local development.
 
-## WebApp Machine
-If using vanilla Python 2.7 from https://www.python.org/downloads/windows/
-* Download and install Python 2.7 (32 bit) from: https://www.python.org/downloads/windows/
-* Add c:\Python27 to the PATH environmental variable.
-* Download and install MySqlServer version 5.6: http://dev.mysql.com/downloads/windows/installer/5.6.html (this specific version is needed, because of user creation) 
-* Download and install MySQL-Python from: http://www.lfd.uci.edu/~gohlke/pythonlibs/4y6heurj/MySQL-python-1.2.5.win-amd64-py2.7.exe
+## External project requirements
+* Install Python 2.7 https://www.python.org/downloads/windows/
+  * Anaconda python can also be used
+* Download and install [MySqlServer version 5.6](http://dev.mysql.com/downloads/windows/installer/5.6.html)
+  * Current we must use version 5.6 due to user creation code in test and production code
+* Download and install [MySQL-Python](http://www.lfd.uci.edu/~gohlke/pythonlibs/4y6heurj/MySQL-python-1.2.5.win-amd64-py2.7.exe)
+
 * run pip install requirements.txt
 
-### Install the WebApp
+## Setting up for development
 
-Copy across the files for the WebApp and then edit the settings.py and apache/apache_django_wsgi such that they have the correct configuration. If you are using the [UOWS login page](https://users.facilities.rl.ac.uk/auth/Login.aspx?ReturnUrl=/auth/Login.aspx) then you will probably need to add a certficate so that Apache and Django trust the site. To do this, get the certificate from [here](https://fitbawebdev.isis.cclrc.ac.uk:8181/UserOfficeWebService/UserOfficeWebService?wsdl) and place it on the WebApp machine. Then, add its directory to the settings.py file. This will ensure that the connection is trusted.
+* From the directory in which you want to store the autoreduction code do the following
+```
+# Clone repository 
+git clone https://github.com/ISISScientificComputing/autoreduce.git autoreduction
+
+#add the project to the python site packages.
+pip install -e autoreduction
+
+cd autoreduction
+
+# Note: if you are using vanilla python you may want to use a virtual environment before running the following
+# If you do use a virtual environment use the name venv as it is in the .gitignore
+pip install requirements.txt
+
+# This script will move the test_settings.py file to be the setting.py files.
+# Note: on windows this can be run in git bash 
+./Scripts/Build/migrate_test_settings.sh
+```
+
+
+### WebApp setup
+
+* Edit the settings.py in the webapp (autoreduction/WebApp/autoreduce_webapp/autoreduce_webapp/settings.py) to point to the services on the development nodes.
+* Navigate to `autoreduction/WebApp/autoreduce_webapp/` and run `python manage.py runserver`
+* Visit `http://127.0.0.1:8000/` in a web browser to see the webapp locally.
+* If you make changes to the webapp, you will have to re-run `python manage.py runserver` for them to take affect
