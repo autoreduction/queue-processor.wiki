@@ -32,7 +32,7 @@ cd autoreduction
 
 # Note: if you are using vanilla python you may want to use a virtual environment before running the following
 # If you do use a virtual environment use the name venv as it is in the .gitignore
-pip install requirements.txt
+pip install -r requirements.txt
 
 # This script will move the test_settings.py file to be the setting.py files.
 # Note: on windows this can be run in git bash 
