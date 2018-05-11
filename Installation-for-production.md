@@ -1,5 +1,5 @@
 # Autoreduction Installation
-This a guide on how to install the Autoreduction service.
+This a guide on how to install the Autoreduction service for production.
 
 ## Overview
 Autoreduction runs best if it's split into at least three machines:
