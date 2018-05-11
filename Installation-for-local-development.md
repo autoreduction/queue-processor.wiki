@@ -16,7 +16,7 @@ You should be able to setup a local development environment using any of Linux, 
   * Or Download and install [MySQL-Python](http://www.lfd.uci.edu/~gohlke/pythonlibs/4y6heurj/MySQL-python-1.2.5.win-amd64-py2.7.exe)
 
 * Download this git repository
-* Run pip install requirements.txt
+* Run pip install -r requirements.txt
 
 ## Setting up for development
 
