@@ -14,18 +14,17 @@ You should be able to setup a local development environment using any of Linux, 
 * mysql-python compatible, which for windows is mysql-python-1.2.5
   * pip install mysql-python  (before accepting suggested pip install - check the version is correct)
   * Or Download and install [MySQL-Python](http://www.lfd.uci.edu/~gohlke/pythonlibs/4y6heurj/MySQL-python-1.2.5.win-amd64-py2.7.exe)
-
-* Download this git repository
-* Run pip install -r requirements.txt
+* Download/clone this git repository and run pip install -r requirements.txt
 
 ## Setting up for development
 
-* From the directory in which you want to store the autoreduction code do the following
+* Run the following lines of code:
 ```
-# Clone repository 
+# Clone repository, where you haven't already done this:
 git clone https://github.com/ISISScientificComputing/autoreduce.git autoreduction
 
-#add the project to the python site packages.
+# Add the project to the python site packages
+# From the directory one level up from the autoreduction code folder run
 pip install -e autoreduction
 
 cd autoreduction
