@@ -3,7 +3,7 @@ This a guide on how to install the Autoreduction service for local development.
 
 You should be able to setup a local development environment using any of Linux, Windows and Mac. 
 
-If you prefer using Python virtual environments then note the name venv is in .gitignore.
+If you prefer using Python virtual environments then note the name `venv` is in .gitignore.
 
 ## External project requirements
 * Python 2.7 (the service has not been tried with Python 3 yet)
@@ -16,7 +16,12 @@ If you prefer using Python virtual environments then note the name venv is in .g
 * mysql-python compatible, which for windows is mysql-python-1.2.5
   * pip install mysql-python  (before accepting suggested pip install - check the version is correct)
   * Or Download and install [MySQL-Python](http://www.lfd.uci.edu/~gohlke/pythonlibs/4y6heurj/MySQL-python-1.2.5.win-amd64-py2.7.exe)
-* Download/clone this git repository and run pip install -r requirements.txt
+* ActiveMQ
+  * Linux: `Scripts/Build/install/activemq.sh`
+  * Windows: `Scripts/Build/install/activemq.bat path\to\desired\install\location\`
+* ICAT
+  * Linux: `Scripts/Build/install/icat.sh`
+  * Windows: `Scripts/Build/install/icat.bat path\to\desired\install\location\`
 
 ## Setting up for development
 
@@ -31,6 +36,9 @@ pip install -e autoreduction
 
 cd autoreduction
 
+# use pip to install project requirements
+pip install -r requirements.txt
+
 # This script will move the test_settings.py file to be the setting.py files.
 # Note: on windows this can be run in git bash 
 ./Scripts/Build/migrate_test_settings.sh
@@ -38,7 +46,7 @@ cd autoreduction
 
 ### WebApp setup
 
-* Edit the settings.py in autoreduction/WebApp/autoreduce_webapp/autoreduce_webapp/settings.py to point to the services on the development nodes
+* The settings.py will point towards the test services by default. If you wish to use the services running on the development node, update autoreduction/WebApp/autoreduce_webapp/autoreduce_webapp/settings.py.
 
 * Navigate to `autoreduction/WebApp/autoreduce_webapp/` and run `python manage.py runserver`
 * Visit `http://127.0.0.1:8000/` in a web browser to see the webapp locally.
