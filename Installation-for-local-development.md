@@ -6,7 +6,7 @@ You should be able to setup a local development environment using any of Linux, 
 If you prefer using Python virtual environments then note the name `venv` is in .gitignore.
 
 ## External project requirements
-* **Python 2.7** (the service has not been tried with Python 3 yet)
+* **Python 2.7** *(the service has not been tried with Python 3 yet)*
   * On Windows this is from: https://www.python.org/downloads/windows/
   * To install Python using the Anaconda distribution: https://www.anaconda.com/download/ 
 * **MySQL-server** version 5.6 
