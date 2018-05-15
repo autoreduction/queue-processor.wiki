@@ -71,7 +71,10 @@ Copy across the files for the WebApp and then edit the settings.py and apache/ap
 ### Install Apache
 Download Apache from [here](https://archive.apache.org/dist/httpd/binaries/win32/httpd-2.2.25-win32-x86-openssl-0.9.8y.msi) and run the MSI to install it. You will then need the Mod_WSGI package for Windows to be able to link the Django app up to the Apache server. This can be downloaded [here](https://github-production-release-asset-2e65be.s3.amazonaws.com/15648929/da6a22d0-08a6-11e5-8a5b-0d214c853629?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20170721%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20170721T072450Z&X-Amz-Expires=300&X-Amz-Signature=487c0889d87401114b447be381ef9a03886271fd3365e8623f971bebbead5518&X-Amz-SignedHeaders=host&actor_id=14982322&response-content-disposition=attachment%3B%20filename%3Dmod_wsgi-windows-4.4.12.tar.gz&response-content-type=application%2Foctet-stream). Get the 32 bit version of the mod_wsgi and place it in Apache2.2/modules. 
 
-You will now need to edit your httpd.conf to include the mod_wsgi library. To do this, add the following line in the 'LoadModule' section: ```LoadModule wsgi_module modules/mod_wsgi-py27-VC9.so```. At the end of the file, you will need to add a line to include the wsgi.conf from the Django WebApp. 
+You will now need to edit your httpd.conf to include the mod_wsgi library. To do this, add the following line in the 'LoadModule' section: ```LoadModule wsgi_module modules/mod_wsgi-py27-VC9.so```. At the end of the file, you will need to add a line to include the wsgi.conf from the Django WebApp.
+
+Run the `generate_apache_wsgi.py` file supplying a command line argument of the root project directory e.g.
+`python Webapp/autoreduce_webapp/apache/generate_apache_wsgi.py C:\autoreduction`
 
 You should then be able to start Apache as either a service or just through the command line by running ```httpd.exe``` found in Apache2.2/bin/httpd.exe.
 
