@@ -15,7 +15,7 @@ If you prefer using Python virtual environments then note the name `venv` is in 
     * During install and Type and Networking, optionally untick 'Open Windows Firewall port for network access' 
 * **mysql-python** compatible, which for windows is mysql-python-1.2.5
   * pip install mysql-python  (before accepting suggested pip install - check the version is correct)
-  * Or Download and install [MySQL-Python](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python)
+  * Or Download and install [python-1.2.5.win-amd64-py2.7.exe](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python)
 * **ActiveMQ**
   * Linux: `Scripts/Build/install/activemq.sh`
   * Windows: `Scripts/Build/install/activemq.bat path\to\desired\install\location\`
