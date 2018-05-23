@@ -90,7 +90,7 @@ $ cd queue_processors
 $ git init
 $ git remote add origin -f https://github.com/ISISScientificComputing/autoreduce.git
 $ git config core.sparsecheckout true
-$ echo -e "QueueProcessors/* \nsetup.py \nrequirements.txt \nutils/*" >> .git/info/sparse-checkout
+$ echo -e "QueueProcessors/*\nsetup.py\nrequirements.txt\nutils/*" > .git/info/sparse-checkout
 $ git pull origin master
 ```
 
