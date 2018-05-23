@@ -90,13 +90,13 @@ $ cd queue_processors
 $ git init
 $ git remote add origin -f https://github.com/ISISScientificComputing/autoreduce.git
 $ git config core.sparsecheckout true
-$ echo -e "QueueProcessors/* \nsetup.py" >> .git/info/sparse-checkout"
+$ echo -e "QueueProcessors/* \nsetup.py \nrequirements.txt \nutils/*" >> .git/info/sparse-checkout"
 $ git pull origin master
 ```
 
-* Edit all `settings.py` files to ensure they have the correct credentials to connecting to external services (Queue service and database).
-
 * Navigate to the parent directory of the git repository and use `pip install -e <name of git directory>` to install the project to the PYTHONPATH.
+
+* Edit all `settings.py` files to ensure they have the correct credentials to connecting to external services (Queue service and database).
 
 * Create `/autoreducetmp` folder - `mkdir /autoreduce`. Change owner and group to user that will be used to run queueProcessor (to store temporary created reduction files) using chmod.
 
