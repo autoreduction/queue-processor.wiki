@@ -19,10 +19,10 @@ If you prefer using Python virtual environments then note the name `venv` is in 
      * After downloading this install it with `<pip install name_of_wheel.whl>`
 * **ActiveMQ**
   * Linux: `Scripts/Build/install/activemq.sh`
-  * Windows: `Scripts/Build/install/activemq.bat path\to\desired\install\location\`
+  * Windows: `Scripts\Build\install\activemq.bat path\to\desired\install\location\`
 * **ICAT**
   * Linux: `Scripts/Build/install/icat.sh`
-  * Windows: `Scripts/Build/install/icat.bat path\to\desired\install\location\`
+  * Windows: `Scripts\Build\install\icat.bat path\to\desired\install\location\`
 
 ## Setting up for development
 
