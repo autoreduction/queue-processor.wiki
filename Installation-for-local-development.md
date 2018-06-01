@@ -18,9 +18,11 @@ If you prefer using Python virtual environments then note the name `venv` is in 
   * Or Download and install the .whl file [python-1.2.5.win-amd64-py2.7](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python)
      * After downloading this install it with `<pip install name_of_wheel.whl>`
 * **ActiveMQ**
+  * From the source code root directory:
   * Linux: `Scripts/Build/install/activemq.sh`
   * Windows: `Scripts\Build\install\activemq.bat path\to\desired\install\location\`
 * **ICAT**
+  * From the source code root directory:
   * Linux: `Scripts/Build/install/icat.sh`
   * Windows: `Scripts\Build\install\icat.bat path\to\desired\install\location\`
 
