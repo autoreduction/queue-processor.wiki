@@ -52,7 +52,7 @@ pip install -r requirements.txt
 ### Database Setup
 * A new user needs to be created with the appropriate permissions: `mysql -u root < Scripts/Build/database/travis-db-setup.sql`
 * Prepare a testing database by running `./Scripts/Build/generate_testing_database.sh`
-* (Optional) Fake data can also be added by running the following: `mysql -u root < Scripts/Build/database/populate-reduction-viewer-db.sql
+* (Optional) Fake data can also be added by running the following: `mysql -u root < Scripts/Build/database/populate-reduction-viewer-db.sql`
 
 ### WebApp setup
 
