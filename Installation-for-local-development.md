@@ -17,6 +17,8 @@ If you prefer using Python virtual environments then note the name `venv` is in 
   * pip install mysql-python  (before accepting suggested pip install - check the version is correct)
   * Or Download and install the .whl file [python-1.2.5.win-amd64-py2.7](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python)
      * After downloading this install it with `<pip install name_of_wheel.whl>`
+* **Windows - 7 Zip**
+  * From the 7-Zip [website](https://www.7-zip.org/download.html)
 * **ActiveMQ**
   * From the source code root directory:
   * Linux: `Scripts/Build/install/activemq.sh`
@@ -44,7 +46,7 @@ pip install -r requirements.txt
 
 # This script will move the test_settings.py file to be the setting.py files.
 # Note: on windows this can be run in git bash 
-./Scripts/Build/project/migrate_test_settings.sh
+./Scripts/Build/migrate_test_settings.sh
 ```
 
 ### WebApp setup
