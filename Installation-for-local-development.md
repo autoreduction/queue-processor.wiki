@@ -61,3 +61,5 @@ pip install -r requirements.txt
 * Navigate to `autoreduction/WebApp/autoreduce_webapp/` and run `python manage.py runserver`
 * Visit `http://127.0.0.1:8000/` in a web browser to see the webapp locally.
 * If you make changes to the webapp, you will have to re-run `python manage.py runserver` for them to take affect
+
+* If you want to submit any jobs ActiveMQ must be running. In the installation folder run `bin/activemq start` to start the service
