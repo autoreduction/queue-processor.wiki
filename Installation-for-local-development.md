@@ -46,7 +46,7 @@ pip install -r requirements.txt
 
 # This script will move the test_settings.py file to be the setting.py files.
 # Note: on windows this can be run in git bash 
-./Scripts/Build/migrate_test_settings.sh
+./Scripts/Build/project/migrate_test_settings.sh
 ```
 
 ### Database Setup
