@@ -9,10 +9,10 @@ If you prefer using Python virtual environments then note the name `venv` is in 
 * **Python 2.7** *(the service has not been tried with Python 3 yet)*
   * On Windows this is from: https://www.python.org/downloads/windows/
   * To install Python using the Anaconda distribution: https://www.anaconda.com/download/ 
-* **MySQL-server** version 5.6 
+* **MySQL-server** version 5.6
   * Currently we must use version 5.6 due to user creation code in test and production code
   * On Windows this is: [MySqlServer version 5.6](http://dev.mysql.com/downloads/windows/installer/5.6.html)
-    * During install and Type and Networking, optionally untick 'Open Windows Firewall port for network access' 
+    * During install and Type and Networking, optionally untick 'Open Windows Firewall port for network access'
 * **mysql-python** compatible, which for windows is mysql-python-1.2.5
   * pip install mysql-python  (before accepting suggested pip install - check the version is correct)
   * Or Download and install the .whl file [python-1.2.5.win-amd64-py2.7](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python)
