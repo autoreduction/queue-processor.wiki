@@ -32,6 +32,8 @@ python setup.py develop
 pip install -r requirements.txt
 ```
 
+The build steps below should be run in order
+
 ### Migrate test settings
 
 * In order to use the test settings to access localhost services for the project the `test_settings.py` files must be moved to `settings.py`
