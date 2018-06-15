@@ -28,7 +28,7 @@ If you prefer using Python virtual environments then note the name `venv` is in 
 git clone https://github.com/ISISScientificComputing/autoreduce.git autoreduction
 
 # Add the project to the python site packages and install required python modules
-python setup.py develop
+sudo python setup.py develop
 
 # Use pip to install testing requirements such as pylint and nosetest
 pip install -r requirements.txt
