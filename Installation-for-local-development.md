@@ -44,12 +44,10 @@ The build steps below should be run in order
   * *Note: This will overwrite all your `settings.py` files*
 
 ### Install external programs
-* Open the `build/test_settings.py` file and alter the file paths to where you want the external programs to be installed on your operating system. Ensure you change the correct settings for your operating system.
-
-* Re-run the test settings migration (if you have changed the paths)
+* Open the `build/settings.py` file and alter the file paths to where you want the external programs to be installed on your operating system. Ensure you change the correct settings for your operating system.
 
 * Install the external programs using `python setup.py externals`.
-  * You can optionally choose to only install some service using the `-s` argument see `python setup.py help` for details.
+  * You can optionally choose to only install a selection of services using the `-s` argument. this is done by using `python setup.py externals -s list,of,services`. See `python setup.py help` for more details.
 
 ### Database Setup
 * If you're mysql installation requires a password to log into root then you can supply this in the `build/settings.py` file as the DB_ROOT_PASSWORD variable.
