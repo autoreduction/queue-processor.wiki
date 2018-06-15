@@ -50,6 +50,8 @@ The build steps below should be run in order
   * You can optionally choose to only install some service using the `-s` argument see `python setup.py help` for details.
 
 ### Database Setup
+* If you're mysql installation requires a password to log into root then you can supply this in the `build/settings.py` file as the DB_ROOT_PASSWORD variable.
+
 * To initialise, create the schema and populate the test database on localhost use `python setup.py database`
 
 ### Start services
