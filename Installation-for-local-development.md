@@ -8,6 +8,8 @@ If you prefer using Python virtual environments then note the name `venv` is in 
 ## External project requirements
 * **Python 2.7** *(the service has not been tried with Python 3 yet)*
   * On Windows this is from: https://www.python.org/downloads/windows/
+  * Debian based machines can install the packages with the following:
+    * `sudo apt-get install mysql-server libmysqlclient-dev`
   * To install Python using the Anaconda distribution: https://www.anaconda.com/download/ 
 * **MySQL-server** version 5.6
   * Currently we must use version 5.6 due to user creation code in test and production code
