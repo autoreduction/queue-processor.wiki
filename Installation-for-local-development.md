@@ -17,16 +17,6 @@ If you prefer using Python virtual environments then note the name `venv` is in 
   * pip install mysql-python  (before accepting suggested pip install - check the version is correct)
   * Or Download and install the .whl file [python-1.2.5.win-amd64-py2.7](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python)
      * After downloading this install it with `<pip install name_of_wheel.whl>`
-* **Windows - 7 Zip**
-  * From the 7-Zip [website](https://www.7-zip.org/download.html)
-* **ActiveMQ**
-  * From the source code root directory:
-  * Linux: `Scripts/Build/install/activemq.sh`
-  * Windows: `Scripts\Build\install\activemq.bat path\to\desired\install\location\`
-* **ICAT**
-  * From the source code root directory:
-  * Linux: `Scripts/Build/install/icat.sh`
-  * Windows: `Scripts\Build\install\icat.bat path\to\desired\install\location\`
 
 ## Setting up for development
 
@@ -35,24 +25,33 @@ If you prefer using Python virtual environments then note the name `venv` is in 
 # Clone repository, where you haven't already done this:
 git clone https://github.com/ISISScientificComputing/autoreduce.git autoreduction
 
-# Add the project to the python site packages
-# From the directory one level up from the autoreduction code folder run
-pip install -e autoreduction
+# Add the project to the python site packages and install required python modules
+python setup.py develop
 
-cd autoreduction
-
-# use pip to install project requirements
+# Use pip to install testing requirements such as pylint and nosetest
 pip install -r requirements.txt
-
-# This script will move the test_settings.py file to be the setting.py files.
-# Note: on windows this can be run in git bash 
-./Scripts/Build/project/migrate_test_settings.sh
 ```
 
+### Migrate test settings
+
+* In order to use the test settings to access localhost services for the project the `test_settings.py` files must be moved to `settings.py`
+
+* Migrate the `test_settings.py` to `settings.py` using `python setup.py test_settings`
+  * *Note: This will overwrite all your `settings.py` files*
+
+### Install external programs
+* Open the `build/test_settings.py` file and alter the file paths to where you want the external programs to be installed on your operating system. Ensure you change the correct settings for your operating system.
+
+* Re-run the test settings migration (if you have changed the paths)
+
+* Install the external programs using `python setup.py externals`.
+  * You can optionally choose to only install some service using the `-s` argument see `python setup.py help` for details.
+
 ### Database Setup
-* A new user needs to be created with the appropriate permissions: `mysql -u root < Scripts/Build/database/travis-db-setup.sql`
-* Prepare a testing database by running `./Scripts/Build/generate_testing_database.sh`
-* (Optional) Fake data can also be added by running the following: `mysql -u root < Scripts/Build/database/populate-reduction-viewer-db.sql`
+* To initialise, create the schema and populate the test database on localhost use `python setup.py database`
+
+### Start services
+* To start services running use `python setup.py start`. This will start a new local service for activemq.
 
 ### WebApp setup
 
@@ -62,4 +61,4 @@ pip install -r requirements.txt
 * Visit `http://127.0.0.1:8000/` in a web browser to see the webapp locally.
 * If you make changes to the webapp, you will have to re-run `python manage.py runserver` for them to take affect
 
-* If you want to submit any jobs ActiveMQ must be running. In the installation folder run `bin/activemq start` to start the service
+* If you want to submit any jobs ActiveMQ must be running. You can start ActiveMQ with by running `python setup.py start`
