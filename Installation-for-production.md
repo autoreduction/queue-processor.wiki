@@ -50,6 +50,12 @@ Copy the code for the EndOfRunMonitor across to the utilities machine. To instal
 * Download and install suds-jurko from [here](https://bbuseruploads.s3.amazonaws.com/jurko/suds/downloads/suds-jurko-0.6.zip?Signature=1rouc5m44SRes0Y2xBkHzEYMPRw%3D&Expires=1500557431&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ&versionId=null&response-content-disposition=attachment%3B%20filename%3D%22suds-jurko-0.6.zip%22)
 * Finally, download and install Python-ICAT from [here](https://icatproject.org/misc/python-icat/download/python-icat-0.13.1.tar.gz)
 
+## Archive Monitor
+This is the back up service that is used to catch any runs that are missed by the EndOfRunMonitor. 
+* From a windows cmd admin console run `python isis_archive_monitor_win_service.py install`
+* Open the windows `Services` application (you can find this from the start menu) in admin mode and you should now see a list of all windows services.
+* Locate the `AutoReduce Archive Monitor`right click the service and click `Start` from the context menu
+
 Once all of the dependencies have been successfully installed, you need to navigate to your EndOfRunMonitor folder. Once in there, edit the settings.py file to ensure you are connecting to the correct locations. Once the settings have been updated, run ```python ISIS_monitor_win_service``` to install the EndOfRunMonitor as a Windows service. You will then need to manually update the service in your service explorer and change the user that it runs as such that it has the correct permissions to work properly.
 
 ## WebApp Machine
