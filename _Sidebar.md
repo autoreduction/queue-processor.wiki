@@ -14,7 +14,7 @@
 
 ### [Setup]()
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Checkout
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Installation
 
