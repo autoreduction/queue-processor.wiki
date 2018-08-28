@@ -30,6 +30,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unit and System tests
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Travis
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Travis](https://github.com/ISISScientificComputing/autoreduce/wiki/Travis)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing Tips](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-and-validating)
