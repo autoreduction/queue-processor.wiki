@@ -14,9 +14,11 @@
 
 ### [Setup]()
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Production
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Checkout
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Development
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Installation
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Setup
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud instance
 
