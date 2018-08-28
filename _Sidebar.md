@@ -1,6 +1,6 @@
 ## Home
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Project information](https://github.com/ISISScientificComputing/autoreduce/wiki)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Project Information](https://github.com/ISISScientificComputing/autoreduce/wiki)
 
 ## Users
 
@@ -10,7 +10,7 @@
 
 ### Project
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
 
 ### Setup
 
@@ -22,12 +22,12 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Setup
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud instance
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
 
 ### Testing
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unit and system tests
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unit and System tests
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Travis
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing tips](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-and-validating)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing Tips](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-and-validating)
