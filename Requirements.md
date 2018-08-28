@@ -1,3 +1,5 @@
+Some project requirements are installed with the `setup.py` commands as you will see in the section on [setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup). The below is a list of additional external requirements not yet incorporated into the project setup and therefore must be installed manually.
+
 |  Requirement    |   Node  |               About              |  Available from | Notes |
 | --------------- | ------- | -------------------------------- | --------------- | ----- |
 |   Git           |   All   | Source control                   | [git](https://git-scm.com/) | |
