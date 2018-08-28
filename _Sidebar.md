@@ -20,7 +20,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Setup
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Setup]((https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
 
