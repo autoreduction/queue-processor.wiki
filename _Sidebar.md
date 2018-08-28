@@ -12,6 +12,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
+
 ### Setup
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
@@ -22,7 +24,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
 
 ### Testing
 
