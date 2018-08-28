@@ -14,6 +14,8 @@
 
 ### Setup
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [External requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Installation
