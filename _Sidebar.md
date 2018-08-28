@@ -1,18 +1,18 @@
-## [Home](https://github.com/ISISScientificComputing/autoreduce/wiki)
+## Home
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Project information](https://github.com/ISISScientificComputing/autoreduce/wiki)
 
-## [Users]()
+## Users
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Using Autoreduction
 
-## [Developers]()
+## Developers
 
-### [Project]()
+### Project
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
 
-### [Setup]()
+### Setup
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
 
@@ -22,7 +22,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud instance
 
-### [Testing]()
+### Testing
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unit and system tests
 
