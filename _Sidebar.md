@@ -28,6 +28,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
+
 ### Testing
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Unit and System tests](https://github.com/ISISScientificComputing/autoreduce/wiki/Unit-and-System-tests)
