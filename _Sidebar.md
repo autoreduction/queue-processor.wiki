@@ -18,7 +18,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Installation
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Setup
 
