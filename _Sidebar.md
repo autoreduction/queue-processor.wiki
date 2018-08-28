@@ -28,7 +28,7 @@
 
 ### Testing
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unit and System tests
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Unit and System tests](https://github.com/ISISScientificComputing/autoreduce/wiki/Unit-and-System-tests)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Travis](https://github.com/ISISScientificComputing/autoreduce/wiki/Travis)
 
