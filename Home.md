@@ -1,8 +1,9 @@
-Welcome to the autoreduction wiki!
+Welcome to the autoreduction wiki! Autoreduction is a service designed as a `quality of life` service to automatically reduce data produced from the ISIS Neutron and Muon source. Currently we support the WISH instrument at ISIS.
 
 This service is visible *only* within the ISIS facility.
 
-To monitor it go to http://reduce.isis.cclrc.ac.uk/ which will forward you to the STFC Facility Login page. Here type in your federal ID and password, which will then get you access to the autoreduction WebApp. 
+See [Using Autoreduction](https://github.com/ISISScientificComputing/autoreduce/wiki/Using-Autoreduction) to find out how you can use this service.
 
-Note, unless you are an administrator, the only jobs visible to you are are those you have the permission to see. These permission are, for example, set automatically for successful applicants of ISIS experiments. To resolve issues with permissions, please contact the User Office: https://www.isis.stfc.ac.uk/Pages/User-Office.aspx . More specifically, instrument scientists can view jobs associated with their instruments and ISIS users all jobs they are associated with. Furthermore, the autoreduction service assists users+instrument scientists during cycles and its purpose is not to re-reduce data from old cycles. Hence the job list is periodically reset although never during a cycle (the autoreduction service could be extended to do the latter, but that is currently beyond the scope of this service).
+If you experience any issues using this service or you would be interested in using this service but your instrument is not supported, please email: elliot.oram@stfc.ac.uk
+
 
