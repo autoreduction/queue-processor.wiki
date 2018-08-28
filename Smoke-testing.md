@@ -52,4 +52,28 @@ This should be an easy way to find quick errors in the setup of the project
 * Test the webapp admin content is working
 
 ## Database
-* Has the database been reset (flushed) before the cycle start
+* Backup (dump) data first - in case a revert is required due to improper flush
+```
+python manage.py dumpdata > db.json
+```
+* Check `db.json` contains something that looks vaguely sensible
+* Empty (flush) the database. Type 'yes' when prompted to confirm the operation.
+```
+python manage.py flush
+```
+* Reconstruct database schema
+```
+python manage.py makemigrations
+python manage.py migrate
+python manage.py add_super
+```
+* Add database constants
+```
+mysql -u -p < build/database/instruments.sql
+mysql -u -p < build/database/notifications.sql
+```
+* Submit one run per instrument
+```
+python scripts/manual_submission/manual_submission <INST> <run_number>
+```
+
