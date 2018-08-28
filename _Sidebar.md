@@ -1,12 +1,12 @@
 ## [Home](https://github.com/ISISScientificComputing/autoreduce/wiki)
 
-## [User Documentation]()
+## [Users]()
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Using autoreduction]()
 
-## [Developer Documentation]()
+## [Developers]()
 
-### [Project Documentation]()
+### [Project]()
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke testing]()
 
