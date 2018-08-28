@@ -4,7 +4,7 @@
 
 ## Users
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Using Autoreduction
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Using Autoreduction](https://github.com/ISISScientificComputing/autoreduce/wiki/Using-Autoreduction)
 
 ## Developers
 
