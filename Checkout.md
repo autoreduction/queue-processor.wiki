@@ -10,15 +10,18 @@ git clone https://github.com/ISISScientificComputing/autoreduce.git autoreductio
 In order to reduce the amount of code on each node and make the nodes cleaner, perform a sparse checkout when setup autoreduction on a node. A sparse checkout is design to only pull the code that is required for that node. The following should be checked out for each service:
 * `QueueProcessors`
   * `QueueProcessors/`
+  * `build/`
   * `utils/`
   * `setup.py`
   * `requirements.txt`
 * `Webapp`
   * `Webapp/`
+  * `build/`
   * `setup.py`
   * `requirements.txt`
 * `EndOfRunMonitor`
   * `EndOfRunMonitor/`
+  * `build/`
   * `utils/`
   * `setup.py`
   * `requirements.txt` 
