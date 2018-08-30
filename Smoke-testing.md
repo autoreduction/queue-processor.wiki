@@ -57,22 +57,19 @@ This should be an easy way to find quick errors in the setup of the project
 python manage.py dumpdata > db.json
 ```
 * Check `db.json` contains something that looks vaguely sensible
-* Empty (flush) the database. Type 'yes' when prompted to confirm the operation.
+* Some data should be preserved (such as user details and static data - instruments/status flags)
+* Selectively delete data following tables in the following order:
 ```
-python manage.py flush
+reduction_variables_runvariables
+reduction_variables_instrumentvariables
+reduction_variables_variable
+reduction_viewer_datalocation
+reduction_viewer_reductionlocation
+reduction_viewer_reductionrun
+reduction_viewer_experiment
 ```
-* Reconstruct database schema
-```
-python manage.py makemigrations
-python manage.py migrate
-python manage.py add_super
-```
-* Add database constants
-```
-mysql -u -p < build/database/instruments.sql
-mysql -u -p < build/database/notifications.sql
-```
-* Submit one run per instrument
+
+* Submit one run per instrument - This is to ensure all the options are valid on the webapp
 ```
 python scripts/manual_submission/manual_submission <INST> <run_number>
 ```
