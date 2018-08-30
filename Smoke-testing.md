@@ -74,3 +74,4 @@ reduction_viewer_experiment
 python scripts/manual_submission/manual_submission <INST> <run_number>
 ```
 
+* Once the database changes are validated `db.json` can be removed
