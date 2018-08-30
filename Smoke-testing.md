@@ -60,8 +60,8 @@ python manage.py dumpdata > db.json
 * Some data should be preserved (such as user details and static data - instruments/status flags)
 * Selectively delete data following tables in the following order:
 ```
-reduction_variables_runvariables
-reduction_variables_instrumentvariables
+reduction_variables_runvariable
+reduction_variables_instrumentvariable
 reduction_variables_variable
 reduction_viewer_datalocation
 reduction_viewer_reductionlocation
