@@ -52,21 +52,18 @@ This should be an easy way to find quick errors in the setup of the project
 * Test the webapp admin content is working
 
 ## Database
-* Backup (dump) data first - in case a revert is required due to improper flush
+* Run ```python scripts/mysql_dump/reset_database_post_cycle.py``` supplying the credentials for the database you want to reset (when prompted) in the terminal
+* Check the database to ensure that the tables are empty:
 ```
-python manage.py dumpdata > db.json
-```
-* Check `db.json` contains something that looks vaguely sensible
-* Some data should be preserved (such as user details and static data - instruments/status flags)
-* Selectively delete data following tables in the following order:
-```
-reduction_variables_runvariable
-reduction_variables_instrumentvariable
-reduction_variables_variable
 reduction_viewer_datalocation
-reduction_viewer_reductionlocation
-reduction_viewer_reductionrun
 reduction_viewer_experiment
+reduction_viewer_notification
+reduction_viewer_reductionrun
+reduction_viewer_reductionlocation
+reduction_viewer_setting
+reduction_variables_instrumentvariable
+reduction_variables_runvariable
+reduction_variables_variable
 ```
 
 * Submit one run per instrument - This is to ensure all the options are valid on the webapp
