@@ -29,7 +29,7 @@ This should be an easy way to find quick errors in the setup of the project
 ## Monitors
 ### End of run monitor
 * Point the end of run monitor to a fake data archive (via the settings files)
-  * You can create a fake archive using the [`DataArchiveCreator`](https://github.com/ISISScientificComputing/autoreduce/blob/master/utils/data_archive/README.md)
+  * You can create a fake archive using the [`DataArchiveCreator`](https://github.com/ISISScientificComputing/autoreduce/blob/master/utils/data_archive/README.md#dataarchivecreator)
 * Re-install the service using `python isis_monitor_win_service.py install`
 * Start the service
 * Update the `lastrun.txt` file for a given instrument and ensure that the data message is sent (this can be validated in hawtio)
