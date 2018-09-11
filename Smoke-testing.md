@@ -19,6 +19,14 @@ This covers all the areas that need to be thoroughly checked during the code fre
   * `setup.py`
   * `requirements.txt`  
 
+## Installation
+Install the autoreduction project by opening a command line prompt (terminal) in the autoreduction directory and running the following:
+```
+pip install -e .
+pip install -r requirements.txt
+```
+If you need to start any services for local testing please see the [instructions](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
+
 ## Unit tests
 Run all valid unit tests on the node. These will vary depending on what node you are testing, but can be done with:
  
