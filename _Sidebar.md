@@ -12,6 +12,8 @@
 
 ### Project
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-General)
@@ -23,8 +25,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-Monitors)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-Database)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
 
 ### Setup
 
