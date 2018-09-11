@@ -2,7 +2,7 @@ This covers all the areas that need to be thoroughly checked during the code fre
 
 **Before doing any of these, ensure you are using an up-to-date version of the code on master and all the settings files are using production settings (assuming you are on the production node).**
 
-Specific instructions for each section can be found here:
+Specific instructions for each section can be found below. *Note that general must be carried out for all smoke testing.*
 
 [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
 
