@@ -14,7 +14,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [General]((https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-General)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-General)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [WebApp](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-WebApp)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Queues](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-Queues)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing-Monitors)
