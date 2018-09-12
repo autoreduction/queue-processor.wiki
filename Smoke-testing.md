@@ -1,8 +1,15 @@
-This covers all the areas that need to be thoroughly checked during the code freeze before release as well as how to test them. All of the below should be done firstly in the valid expected way and then in a malicious way with the intent of trying to break the program. All problems discovered should be created as issues on the repository and then (based on severity) will be addressed either before or after the release.
+### Smoke testing procedure
+* Smoke tests should be performed 3 times:
+  1. Local development machine
+  2. Development nodes
+  3. Production nodes
+* Before testing on development or production message the #testing-alerts channel on slack to inform others
+* Test the code for valid behaviour
+* Try to break the code by giving bad inputs etc.
+* Report any problems discovered against the original issue and alert the other developers
 
-**Before doing any of these, ensure you are using an up-to-date version of the code on master and all the settings files are using production settings (assuming you are on the production node).**
-
-Specific instructions for each section can be found below. *Note that general must be carried out for all smoke testing.*
+### Areas
+**Before doing any of these, ensure you are using an up-to-date version of the code on master and all the settings files are for the correct node.** *Note that general must be carried out first for all smoke testing categories.*
 
 [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
 
