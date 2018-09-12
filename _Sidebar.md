@@ -14,6 +14,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
