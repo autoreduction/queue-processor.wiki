@@ -1,5 +1,5 @@
 ### Smoke testing procedure
-* Smoke tests should be performed 3 times:
+* Smoke tests should be performed 3 times in the following order:
   1. Local development machine
   2. Development nodes
   3. Production nodes
