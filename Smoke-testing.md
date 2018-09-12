@@ -1,6 +1,6 @@
 ### Smoke testing procedure
-* Smoke tests should be performed 3 times in the following order:
-  1. Local development machine
+* Smoke tests should be performed on the following machines in the following order:
+  1. Your local development machine
   2. Development nodes
   3. Production nodes
 * Before testing on development or production message the #testing-alerts channel on slack to inform others
