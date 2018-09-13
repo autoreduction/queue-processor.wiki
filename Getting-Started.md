@@ -24,7 +24,7 @@ variable_help = {
 
 
 ## reduce.py
-In order to reduce your data you must have a reduction script written in python. This script should be called `reduce.py` and should be placed in the `user/scripts/autoreduction/` directory in the ISIS data archive. Below are examples of the sections you need. A full example script can be found [here]().
+In order to reduce your data you must have a reduction script written in python. This script should be called `reduce.py` and should be placed in the `user/scripts/autoreduction/` directory in the ISIS data archive. Below are examples of the sections you need. A full example script can be found [here](https://github.com/ISISScientificComputing/autoreduce/wiki/Example-reduction-script).
 
 #### Imports
 All your imports should be done at the top of the file. These can include, python packages, mantid packages and the reduce_vars we defined in the above section.
