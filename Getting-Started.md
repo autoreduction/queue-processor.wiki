@@ -68,3 +68,5 @@ def main(input_file, output_dir):
    # Save output
    SaveNexusProcessed(reduced_worksapce, output_dir)
 ```
+
+If you have any difficulty please get in touch and we'll be happy to help 
