@@ -6,6 +6,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Getting Started](https://github.com/ISISScientificComputing/autoreduce/wiki/Getting-Started)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Example Script](https://github.com/ISISScientificComputing/autoreduce/wiki/Example-reduction-script)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Accessing Autoreduction](https://github.com/ISISScientificComputing/autoreduce/wiki/Using-Autoreduction)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Contact us](https://github.com/ISISScientificComputing/autoreduce/wiki/Contact-us)
