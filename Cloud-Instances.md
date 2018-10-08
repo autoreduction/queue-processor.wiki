@@ -27,7 +27,6 @@ su - <federal-id>
 ```
 sudo apt-get update
 sudo apt-get -y install gdebi git python-pip python-dev python-software-properties libmysqlclient-dev libssl-dev libffi-dev
-sudo easy install gitdb
 ```
 
 * Java:
@@ -53,8 +52,9 @@ sudo service mysql restart
 
 * Additional python requirements:
 ```
-sudo pip install -U steuptools
+sudo pip install -U setuptools
 sudo pip install cryptographyy --force-reinstall   # Might not be required?
+sudo easy_install gitdb
 ```
 
 
