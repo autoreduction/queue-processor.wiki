@@ -26,7 +26,7 @@ su - <federal-id>
 * Linux requirements:
 ```
 sudo apt-get update
-sudo apt-get install gdebi git python-pip python-dev python-software-properties libmysqlclient-dev libssl-dev libffi-dev
+sudo apt-get -y install gdebi git python-pip python-dev python-software-properties libmysqlclient-dev libssl-dev libffi-dev
 sudo easy install gitdb
 ```
 
