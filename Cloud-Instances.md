@@ -70,7 +70,7 @@ sudo pip install -r requirements.txt
 
 * Configure test autoreduction:
 ```
-mysql -u root < build/database/test_db_setup.sql
+sudo mysql -u root < build/database/test_db_setup.sql
 mkdir logs
 python setup.py test_settings
 python setup.py externals -s activemq,icat
