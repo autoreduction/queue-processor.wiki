@@ -1,10 +1,20 @@
 Instructions to create your own cloud instance on the SCD cloud for use with autoreduction
 #### Creating a cloud instance
+* Log into the SCD cloud with your federal ID and password
+* `Launch Instance`
+* Fill in:
+  * Details > Instance Name = Something meaningful
+  * Source > Ubuntu-Trusty-NoGui
+  * Flavour > Pick something required for your use (recommend have 4GB of RAM but 2Gb should be fine)
+  * Key Pair > If not already done so you should Create a key pair
+  * Click launch instance
+  * Wait until the setup is complete
 
 #### Accessing the cloud instance
 * ssh into cloud instance:
-
-
+```
+ssh <federal-id>@<ip-address-of-instance>
+```
 
 * Make yourself a super user 
 ```
