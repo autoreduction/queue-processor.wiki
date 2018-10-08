@@ -16,7 +16,7 @@
 
 ### Project
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cloud Instances
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Cloud Instances](https://github.com/ISISScientificComputing/autoreduce/wiki/Cloud-Instances)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
 
