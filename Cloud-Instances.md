@@ -72,9 +72,9 @@ sudo pip install -r requirements.txt
 ```
 sudo mysql -u root < build/database/test_db_setup.sql
 mkdir logs
-python setup.py test_settings
-python setup.py externals -s activemq,icat
-python setup.py database
+sudo python setup.py test_settings
+sudo python setup.py externals -s activemq,icat
+sudo python setup.py database
 sudo python setup.py start
 ```
 
