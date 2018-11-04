@@ -3,7 +3,7 @@
 ### Package setup
 Autoreduction uses a combination of pip and a setup.py file to perform its installation. To install the service to pip (so that packages can be found) perform a pip install:
 ```
-# from the parent directory of the git clone directory
+# from the parent directory of the git clone directory, and assume the name of the git folder is autoreduction
 pip install -e autoreduction
 ```
 
