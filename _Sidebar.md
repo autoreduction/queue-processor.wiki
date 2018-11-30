@@ -4,7 +4,7 @@
 
 ## Users
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Getting Started](https://github.com/ISISScientificComputing/autoreduce/wiki/Getting-Started)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Reduction script](https://github.com/ISISScientificComputing/autoreduce/wiki/Getting-Started)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Example Script](https://github.com/ISISScientificComputing/autoreduce/wiki/Example-reduction-script)
 
