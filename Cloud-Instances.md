@@ -83,3 +83,61 @@ sudo python setup.py start
 pytest build/tests/test_db_generation.py
 pytest --cov=build --cov=monitors --cov=QueueProcessors --cov=utils --cov=WebApp/autoreduce_webapp --cov=scripts
 ```
+
+## Installing the WebApp
+
+Start by installing Apache 2 and the wsgi module:
+
+```
+sudo apt-get install apache2 libapache2-mod-wsgi
+```
+
+Add the following lines to the Apache configuration in ```/etc/apache2/apache2.conf```:
+
+```
+ServerName 172.16.114.69  # IP address of your VM
+Include /home/autoreduction/autoreduction/WebApp/autoreduce_webapp/apache/apache_django_wsgi.conf
+```
+
+Then generate the wsgi configuration file, providing the project root directory as an argument:
+
+```
+python Webapp/autoreduce_webapp/apache/generate_apache_wsgi.py /home/autoreduction/autoreduction
+```
+
+Then just restart Apache using:
+
+```
+sudo service apache2 restart
+```
+
+Now the webapp is running, but you won't be able to access it using an external web browser because all ports are blocked to incoming connections. Go to the Openstack web interface at https://openstack.stfc.ac.uk and click 'Edit Security Groups' from the drop-down box next to your VM. Then remove the default security group and add the one marked 'All', this will allow ingress on all ports. Now you can visit your webapp by browsing to the IP address of your VM.
+
+## Mounting the ISIS archive
+
+Unfortunately, the CIFS driver is not included by default in Ubuntu Trusty, so you need to update the Linux Kernel. Do this using:
+
+```
+sudo apt-get install linux-generic
+sudo reboot
+``` 
+
+Then create the directory ```/isis``` and create a file called ```/archive.creds``` with the following contents:
+
+```
+username=user
+password=pass
+domain=clrc
+```
+
+Enter your federal ID and password. Then some slight changes need to be made to /etc/resolv.conf. Edit the line starting 'search' to look like this:
+
+```
+search isis.cclrc.ac.uk
+```
+
+Then mount using the command:
+
+```
+mount.cifs //isis.cclrc.ac.uk/inst$/ /isis -o vers=1.0,credentials=/archive.creds
+```
