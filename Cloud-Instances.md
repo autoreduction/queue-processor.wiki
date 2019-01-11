@@ -99,11 +99,7 @@ ServerName 172.16.114.69  # IP address of your VM
 Include /home/autoreduction/autoreduction/WebApp/autoreduce_webapp/apache/apache_django_wsgi.conf
 ```
 
-Then generate the wsgi configuration file, providing the project root directory as an argument:
-
-```
-python Webapp/autoreduce_webapp/apache/generate_apache_wsgi.py /home/autoreduction/autoreduction
-```
+Then copy the wsgi configuration file template ```WebApp/autoreduce_webapp/apache/apache_django_wsgi.conf.template``` to ```WebApp/autoreduce_webapp/apache/apache_django_wsgi.conf``` and replace all the ```{0}``` entries with the base directory of your autoreduce installation.
 
 Then just restart Apache using:
 
