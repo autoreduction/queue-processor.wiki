@@ -101,6 +101,8 @@ Include /home/autoreduction/autoreduction/WebApp/autoreduce_webapp/apache/apache
 
 Then copy the wsgi configuration file template ```WebApp/autoreduce_webapp/apache/apache_django_wsgi.conf.template``` to ```WebApp/autoreduce_webapp/apache/apache_django_wsgi.conf``` and replace all the ```{0}``` entries with the base directory of your autoreduce installation.
 
+The IP address of your VM now needs to be added to the list of allowed hosts in ```WebApp/autoreduce_webapp/autoreduce_webapp/settings.py```
+
 Then just restart Apache using:
 
 ```
