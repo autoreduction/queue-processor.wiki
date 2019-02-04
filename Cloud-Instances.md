@@ -139,3 +139,24 @@ Then mount using the command:
 ```
 mount.cifs //isis.cclrc.ac.uk/inst$/ /isis -o vers=1.0,credentials=/archive.creds
 ```
+
+## Mantid Install in SL7
+
+Installing Mantid on the Scientific Linux 7 cloud instances is complicated, so I will detail the steps I took here. Note that these may change with future alterations to the image. The first step is to copy the repository file located at http://download.mantidproject.org/redhat.html to ```/etc/yum.quattor.repos.d/isis-rhel.repo```. Replace '$releasever' with '7' everywhere it is found in the .repo file.
+
+Then change the line starting 'reposdir' in ```/etc/yum.conf``` to read ```reposdir = /etc/yum.quattor.repos.d```.
+
+Then set the priorities of both isis-rhel.repo and epel-7-x86_64.repo to 1 by adding the line ```priority = 1``` to each of the repository entries. Now the active version of Python needs to be slightly downgraded to satisfy the dependencies of one of the packages, type the following at the command line:
+
+```
+yum downgrade python-libs-2.7.5-69.el7_5 python-2.7.5-69.el7_5
+```
+
+Now it should be possible to install Mantid.
+
+```
+yum clean all
+yum install mantid
+```
+
+Once this is done reset the configuration in yum.conf to point to ```/etc/yum.repos.d``` again. Now you are ready to continue with the rest of the Autoreduction installation.
