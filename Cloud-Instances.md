@@ -159,4 +159,18 @@ yum clean all
 yum install mantid
 ```
 
-Once this is done reset the configuration in yum.conf to point to ```/etc/yum.repos.d``` again. Now you are ready to continue with the rest of the Autoreduction installation.
+Once this is done reset the configuration in yum.conf to point to ```/etc/yum.repos.d``` again. Yum has now installed an old version of numpy that will cause problems later down the line, remove it manually by typing the following:
+
+```
+rm -r /usr/lib64/python2.7/site-packages/numpy
+```
+
+Then get pip to install the latest version in the same location:
+
+```
+yum install python-pip
+pip install --upgrade pip
+pip install --target=/usr/lib64/python2.7/site-packages numpy
+```
+
+Now you should be ready to continue with the remaining Autoreduction installation.
