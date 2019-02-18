@@ -1,0 +1,35 @@
+## Creating Pull requests
+
+#### Content
+The pull request should contain:
+* A summary of the work completed
+* A specification of how to validate that the pull request resolves the issue.
+  * If the issue contains this then link the issue instead
+* `Fixes #issue-number` so that the pull request is linked to the issue
+* Any other comments such as `I'm not sure this is the best way of doing xyz can someone advise?`
+
+#### Project
+The pull request should be added to the relevant project associated with the issue. This will mean that Pull request should belong to exactly 2 projects.
+
+#### Labels
+Pull requests should have the same labels as their associated issue with the exception of the status labels (these may differ between the issue and pull request).
+
+## Reviewing Pull requests
+
+#### When should I review a pull request
+* Once a pull request has been opened and the build servers are happy (e.g. the checks have come back green) a pull request should be reviewed.
+* To do this assign yourself as the reviewer
+* Try to review a pull request for every one that you open
+
+#### Travis and Static analysis
+
+#### How to review
+* Review the code for quality.
+  * Check that everything is syntactically correct
+  * Ask questions if you are not sure what something does or why it is there
+* Try to the test the pull request using the instructions given by the developer. 
+  * If there are no instructions or the instruction do not work report this to the developer
+* Try to test around the issue by attempting to break the changes in some way
+  * If you do find any problems then report them to the  developer
+* Ensure the changes are covered by tests if appropriate
+* 
