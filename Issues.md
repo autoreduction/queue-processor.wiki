@@ -26,3 +26,9 @@ The correct labels should be added to an issue to ensure that it has the correct
 
 ### Projects
 The correct project should be assigned to an issue. However, these will be assigned at [Sprint meetings](https://github.com/ISISScientificComputing/autoreduce/wiki/Sprints)
+
+### Assignment
+* You don't have to assign an issue to yourself when you create it - in fact it is better if you don't!
+* Leave issues unassigned and then if you are available to do the issue, assign yourself.
+* Avoid assigning other people to issues where possible.
+* Avoid having yourself assigned to multiple issues where possible try to have no more than 4 issues assigned to yourself at one time.
