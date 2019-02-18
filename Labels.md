@@ -3,7 +3,8 @@ When creating issues, you should assign labels to ensure that the correct meta d
 ### Customer (ONLY 1)
 [[https://github.com/ISISScientificComputing/autoreduce/blob/master/Documentation/label_images/customer.png]]
 
-The customer is who originally raised the issue. Only use the `Project Requirement` if the issue relates directly to a requirement outlined in the business case for autoreduction.
+* The customer is who originally raised the issue
+* Only use the `Project Requirement` if the issue relates directly to a requirement outlined in the business case for autoreduction.
 
 ### Area (1 OR MORE)
 [[https://github.com/ISISScientificComputing/autoreduce/blob/master/Documentation/label_images/areas.png]]
