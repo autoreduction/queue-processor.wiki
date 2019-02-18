@@ -22,6 +22,9 @@ Pull requests should have the same labels as their associated issue with the exc
 * Try to review a pull request for every one that you open
 
 #### Travis and Static analysis
+* When a pull request is submitted, Travis will automatically run the unit tests and static analysis on the fully code base.
+* This process takes about 5 minutes and the reports will be added to the pull request.
+* All tests must pass in order to consider merging the code.
 
 #### How to review
 * Review the code for quality.
@@ -32,4 +35,3 @@ Pull requests should have the same labels as their associated issue with the exc
 * Try to test around the issue by attempting to break the changes in some way
   * If you do find any problems then report them to the  developer
 * Ensure the changes are covered by tests if appropriate
-* 
