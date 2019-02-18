@@ -57,3 +57,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
+
+### Git
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Labels](https://github.com/ISISScientificComputing/autoreduce/wiki/Labels)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
