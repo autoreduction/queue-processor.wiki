@@ -65,3 +65,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Labels](https://github.com/ISISScientificComputing/autoreduce/wiki/Labels)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Sprints](https://github.com/ISISScientificComputing/autoreduce/wiki/Sprints)
