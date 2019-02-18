@@ -19,6 +19,7 @@ Issues should be written with enough detail so that anyone can resolve them with
 * How the issue can be reproduced
 * How to test that the issue is resolved
 * Files that may be required for testing
+
 It won't be possible to give all of this detail for all issues, but we should aim to give as much information as possible
 
 ### Labels
