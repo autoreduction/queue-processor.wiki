@@ -58,10 +58,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
 
-### Git
+### Workflow
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Labels](https://github.com/ISISScientificComputing/autoreduce/wiki/Labels)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Labels](https://github.com/ISISScientificComputing/autoreduce/wiki/Labels)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
