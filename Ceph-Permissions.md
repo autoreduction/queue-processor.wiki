@@ -30,4 +30,4 @@ The excitations.txt file is read by a Cron job that also runs every hour, it per
 * Creates RB directories and sets the GID to the experiment RB number
 * Maps Unix users to RB groups
 
-The Autoreduction user is added to every experiment group associated with an Autoreduction instrument. 
+The Autoreduction user is added to every directory group associated with an Autoreduction instrument. 
