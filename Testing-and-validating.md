@@ -7,7 +7,6 @@ Autoreduction uses various files called `settings.py` to set up configurations f
 * `scripts/NagiosChecks/`
 * `utils/`
 * `WebApp/autoreduce_webapp/autoreduce_webapp/`
-* `Webapp/autoreduce_webapp/autoreduce_webapp/`
 
 ### test_settings.py
 Note that when you look in these locations you will not fine any `settings.py` files on a fresh clone of the repository or online. Instead you will find templates (`settings.py.template`) or (`test_settings.py`) this is because we do not want to commit sensitive information such as service logon credentials to an open source project (for obvious reasons). Because of this, `settings.py` is in our git ignore. We are currently moving to have the whole project use the `test_settings.py` format. If you see any template files, feel free to open a new issue to resolve it. These files contain settings that we can use locally in unit testing for service logons etc.  
