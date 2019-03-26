@@ -70,4 +70,6 @@
 
 ### ISIS Specific
 
-[Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Deployment](https://github.com/ISISScientificComputing/autoreduce/wiki/Deployment)
