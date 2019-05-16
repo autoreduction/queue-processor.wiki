@@ -25,7 +25,7 @@ python setup.py externals -s list,of,services
 ```
 
 ## Database Setup
-The mysql installation needs to be callable/available from the command prompt you are using.
+The mysql installation needs to be callable/available from the command prompt you are using, and the mysql service needs to be running.
 
 If you're mysql installation requires a password to log into root then you can supply this in the `build/settings.py` file as the DB_ROOT_PASSWORD variable.
 
