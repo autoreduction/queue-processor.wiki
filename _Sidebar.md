@@ -58,6 +58,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
 
+### IDE Setup and Configuration
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pycharm Remote Access Setup](&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp)
+
 ### [Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
