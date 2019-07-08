@@ -60,7 +60,7 @@
 
 ### IDE Setup and Configuration
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pycharm Remote Access Setup](&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PyCharm Remote Access Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setting-Up-PyCharm-With-Autoreduction-from-a-Remote-Cloud-Instance)
 
 ### [Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 
