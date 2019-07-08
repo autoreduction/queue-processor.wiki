@@ -12,7 +12,7 @@ Visit the [autoreduction website](http://reduce.isis.cclrc.ac.uk). You will be a
 Users must access the CEPH storage cluster in order to retrieve their reduced data. This can be done in 2 different ways depending on if your instrument is supported by IDAaaS (ask your local contact if you're not sure!). Note that for the time being, you can only use these if you are on site (or using the STFC VPN) and have a federal ID. User office accounts are not currently supported (this is a planned feature that will be implemented at a later date).
 
 #### IDAaaS
-* Visit the [IDAaaS webpage](https://isis.analysis.stfc.ac.uk">https://isis.analysis.stfc.ac.uk)
+* Visit the [IDAaaS webpage](https://isis.analysis.stfc.ac.uk)
 * Create a new IDAaaS instance for your instrument / technique
 * Follow the instructions on the [IDAaaS help page](https://isis.analysis.stfc.ac.uk/#/help) under the **Download/Upload Files** section that will walk you through the SFTP process
 * Your data can be found under `/instrument/[INSTRUMENT NAME]/RBNumber/[RB NUMBER]/autoreduced/[RUN NUMBER]`
