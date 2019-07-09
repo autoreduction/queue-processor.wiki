@@ -9,7 +9,7 @@ Before continuing, please check you meet at least one of the following requireme
 	*  Cloud Instance [https://github.com/ISISScientificComputing/autoreduce/wiki/Cloud-Instances](https://github.com/ISISScientificComputing/autoreduce/wiki/Cloud-Instances) ,
 	* Autoreduction Ansible Script [autoreduce/build/ansible at 331-compute-node · ISISScientificComputing/autoreduce · GitHub](https://github.com/ISISScientificComputing/autoreduce/tree/331-compute-node/build/ansible)
 * Have access to an already existing cloud instance of autoreduction setup using ansible. 
-* Pycharm IDE locally installed on the machine you wish to configure. [PyCharm: the Python IDE for Professional Developers by JetBrains](https://www.jetbrains.com/pycharm/
+* Pycharm IDE locally installed on the machine you wish to configure. [PyCharm: the Python IDE for Professional Developers by JetBrains](https://www.jetbrains.com/pycharm/)
 
 Once you have setup ssh access to a cloud instance of autoreduction, you can begin configuring Pycharm.
 
