@@ -78,6 +78,10 @@ If you followed the cloud instances  and ansible script setup instructions, your
 The web path should be identical to the Deployment path.
 The web path is the path to the folder on the server relative to the/server configuration root.
 
+click ok to confirm configuration.
+
+On the navigation bar, select Tools>Deployment>Options If not already selected, select “Delete target items when source ones do not exist (when transferring from Project view or Remote Host view)”. This will ensure that when you remove a file on your local machine, the file will also be removed on the remote cloud instance.
+
 ## Configure Working in SSH Terminal in Pycharm
 
 How use SSH in a terminal to access the remote server within Pycharm for the project you are working on. 
