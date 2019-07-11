@@ -1,0 +1,1 @@
+The end of run monitor is configured to run on a schedule in production using the Windows Task Scheduler. There are two tasks, each scheduled to run every minute offset by 30 seconds. They are called END_OF_RUN_MONITOR_1 and END_OF_RUN_MONITOR_2 and are stored in the root 'Task Scheduler Library' folder. Both tasks are set up to execute new_end_of_run_monitor.py.
