@@ -46,9 +46,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [New End of Run Monitor Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [New EoRM Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing the new End of Run Monitor](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing the new EoRM](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
 
 ### Testing
 
