@@ -25,8 +25,13 @@ su - <federal-id>
 #### Setting up for autoreduction
 * Linux requirements:
 ```
-sudo apt-get update
-sudo apt-get -y install gdebi git python-pip python-dev python-software-properties libmysqlclient-dev libssl-dev libffi-dev
+sudo yum update
+sudo yum install git
+sudo yum install python-pip
+sudo yum install python-devel
+sudo yum install mysql
+sudo yum install openssl-devel
+sudo yum install libffi-devel
 ```
 
 * Java:
