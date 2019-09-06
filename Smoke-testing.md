@@ -11,12 +11,13 @@
 ### Areas
 **Before doing any of these, ensure you are using an up-to-date version of the code on master and all the settings files are for the correct node.** *Note that general must be carried out first for all smoke testing categories.*
 
-[General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
+1. [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
 
-[WebApp](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-WebApp)
+2. [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
 
-[Queues](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Queues)
+3. [Queues](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Queues)
 
-[Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Monitors)
+4. [WebApp](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-WebApp)
 
-[Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
+5. [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Monitors)
+
