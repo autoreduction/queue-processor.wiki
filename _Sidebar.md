@@ -74,8 +74,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Sprints](https://github.com/ISISScientificComputing/autoreduce/wiki/Sprints)
-
 ### ISIS Specific
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
