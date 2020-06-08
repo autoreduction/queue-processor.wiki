@@ -1,5 +1,26 @@
 *This is for all services not included in the [requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements) list.*
 
+### Virtual environment
+To keep python packages we recommend using a python virtual environment. To do this you must install virtualenv:
+```
+pip install virtualenv
+```
+Create a virtualenv:
+```
+cd autoreduction
+# Please note the below assumes python 3 is your default version.
+# You can specify a python executable with the -p flag e.g. virtualenv -p /path/to/python3 venv3
+virtualenv venv3
+```
+And activate your virtualenv: 
+```
+# Windows
+venv3\Scripts\activate
+
+# or Linux
+source venv3/bin/activate
+```
+
 ### Package setup
 Autoreduction uses a combination of pip and a setup.py file to perform its installation. To install the service to pip (so that packages can be found) perform a pip install:
 ```
