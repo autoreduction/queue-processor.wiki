@@ -16,11 +16,16 @@ LoadModule wsgi_module modules/mod_wsgi-py27-VC9.so
 
 * Start Apache as either a service or just through the command line by running ```httpd.exe``` found in Apache2.2/bin/httpd.exe.
 
-# EndOfRunMonitor (Windows only)
-* Open a command terminal with Administrator and navigate to the `EndOfRunMonitor` directory.
-* Use `python isis_monitor_win_service.py install` to install the service on the machine.
-* Use `python isis_monitor_win_service.py start` to start the service running.
-  * This can also be done by opening the `service manager` with administrator privileges and clicking `start` in the context menu for the end of run monitor service.
+# Run Detection (windows instructions)
+* Open the `Task Scheduler` application from the windows start menu  as Administrator
+* Create a new task
+* Name the service something sensible (we suggest autoreduction-ingest)
+* Check `Run whether user is logged on or not` option
+* Add a new trigger to repeat every minute
+* Add a new action:
+  * Program/Script: `C:\Python37\python.exe` (the location of your python executable)
+  * Add arguments(optional): `C:\autoreduction\monitors\run_detection.py` (location of run_detection script)
+* Click okay and the service should start running every minute
 
 If this service fails to start, debug it using the windows `Event viewer`. you should see any errors caused by starting the service under `Windows Logs > Application`
 
