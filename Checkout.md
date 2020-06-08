@@ -5,36 +5,3 @@ When working on the code base locally you should perform a full checkout of the 
 # Clone repository
 git clone https://github.com/ISISScientificComputing/autoreduce.git autoreduction
 ```
-
-## Development and Production node setup (sparse checkout)
-In order to reduce the amount of code on each node and make the nodes cleaner, perform a sparse checkout when setup autoreduction on a node. A sparse checkout is design to only pull the code that is required for that node. The following should be checked out for each service:
-* `QueueProcessors`
-  * `QueueProcessors/`
-  * `build/`
-  * `utils/`
-  * `setup.py`
-  * `requirements.txt`
-* `Webapp`
-  * `Webapp/`
-  * `build/`
-  * `setup.py`
-  * `requirements.txt`
-* `EndOfRunMonitor`
-  * `EndOfRunMonitor/`
-  * `build/`
-  * `utils/`
-  * `setup.py`
-  * `requirements.txt` 
-
-Below is an example of how to perform a sparse checkout for the `QueueProcessors`:
-
-```
-$ mkdir queue_processors
-$ cd queue_processors
-$ git init
-$ git remote add origin -f https://github.com/ISISScientificComputing/autoreduce.git
-$ git config core.sparsecheckout true
-$ echo -e "QueueProcessors/*\nsetup.py\nrequirements.txt\nutils/*" > .git/info/sparse-checkout
-$ git pull origin master
-```
-
