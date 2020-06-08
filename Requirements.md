@@ -3,7 +3,6 @@ Some project requirements are installed with the `setup.py` commands as you will
 |  Requirement    |   Node  |               About              |  Available from | Notes |
 | --------------- | ------- | -------------------------------- | --------------- | ----- |
 |   Git           |   All   | Source control                   | [git](https://git-scm.com/) | |
-|   Python 2.7    |   All   | Language for the project         | [python.org](https://www.python.org/downloads) | |
-| requirements.txt| development | python requirements for testing the code base | Shipped with the project | |
-|MySQL-server(5.7)|  WebApp | Required to serve the Webapp     | [mysql](https://dev.mysql.com/downloads/windows/installer/5.7.html) | During install section `Type and Networking`: optionally untick 'Open Windows Firewall port for network access' |
-|   mysql-python  | QueueProcessor | Required to allow python to access MySQL | 1. [windows](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python) 2. Linux: `sudo apt-get install mysql-server libmysqlclient-dev` | |
+|   Python 3.6    |   All   | Language for the project         | [python.org](https://www.python.org/downloads) | |
+|MySQL-server(8.0)|  WebApp | Required to serve the Database   | [mysql](https://dev.mysql.com/downloads/windows/installer/) | During install section `Type and Networking`: optionally untick 'Open Windows Firewall port for network access' |
+|   mysql-python  | QueueProcessor | Required to allow python to access MySQL | 1. [windows](https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python) 2. Linux: `sudo apt-get install mysql-server libmysqlclient-dev` | Will no longer be required once DJango ORM changes made|
