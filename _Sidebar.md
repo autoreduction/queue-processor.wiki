@@ -34,7 +34,7 @@
 
 ### Setup
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; General instructions
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **General instructions**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
 
@@ -44,7 +44,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deployment on Nodes
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Deployment on Nodes**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
 
