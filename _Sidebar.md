@@ -34,21 +34,25 @@
 
 ### Setup
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; General instructions
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deployment on Nodes
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [New EoRM Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing the new EoRM](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [New EoRM Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Testing the new EoRM](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
 
 ### Testing
 
