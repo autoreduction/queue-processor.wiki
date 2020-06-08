@@ -1,7 +1,7 @@
 ## Unit tests
 ### Philosophy
 When developing for Autoreduction please ensure new code you add or old code you change has unit test cases that cover it. The ideal scenario would be to use [Test Driven Development](http://agiledata.org/essays/tdd.html), but this is not always easy to do, so use when appropriate.
-### test settings
+### Test settings
 Unit tests should aim to use the `test_settings.py` values. Travis, before running unit tests copies the `test_settings.py` file to `settings.py` allowing autoreduction to use these settings. For more information on this see details on [migrate test settings](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup#migrate-test-settings).
 
 ### Location
