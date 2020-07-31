@@ -9,4 +9,4 @@ When developing with the autoreduction code base, be sure to follow these steps:
 8. Resolve any review comments with a reviewer
 9. Once the reviewer is happy they will merge your branch and close the issue
 
-It might also be useful to know about the autoreduction [release branch](https://github.com/ISISScientificComputing/autoreduce/wiki/Release-Branch)
+It might also be useful to know about the autoreduction [release branch](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
