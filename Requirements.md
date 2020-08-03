@@ -1,4 +1,8 @@
-Some project requirements are installed with the `setup.py` commands as you will see in the section on [setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup). Below is a list of additional external requirements not yet incorporated into the project setup and therefore must be installed manually.
+Project setup documentation as been tested and approved for use with Windows 10, MacOSX, Ubuntu 16.04.1+, and Fedora 31
+
+Most of the projects requirements are installed with the `setup.py` commands as you will see in the section on [setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup). 
+
+Below is a list of additional external requirements not yet incorporated into the project setup and therefore must be installed manually.
 
 |  Requirement    |   Node  |               About              |  Available from | Notes |
 | --------------- | ------- | -------------------------------- | --------------- | ----- |
