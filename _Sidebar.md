@@ -6,8 +6,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Accessing Autoreduction](https://github.com/ISISScientificComputing/autoreduce/wiki/Using-Autoreduction)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Contact us](https://github.com/ISISScientificComputing/autoreduce/wiki/Contact-us)
-
 ## Developers
 
 ### Project
