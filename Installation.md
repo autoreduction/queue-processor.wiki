@@ -32,6 +32,8 @@ Autoreduction uses a combination of pip and a setup.py file to perform its insta
 pip install -e autoreduction
 ```
 
+`-e` means install in [editable mode](https://manpages.debian.org/stretch/python-pip/pip.1) or developer mode, meaning [uninstalling and installing](https://stackoverflow.com/questions/60638356/difference-between-pip-install-and-pip-install-e) should not be needed with repository code changes. 
+
 ### Install testings requirements (development only)
 Install the testing tools for the project with:
 ```
