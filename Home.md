@@ -8,6 +8,6 @@ See [Using Autoreduction](https://github.com/ISISScientificComputing/autoreduce/
 
 Autoreduction is an opt-in service. If you would like to use Autoreduction for your instrument, please contact the [development team](mailto:ISISREDUCE@stfc.ac.uk?subject=I'm%20Interested%20In%20Using%20Autoreduction).
 
-If you have any general queries or experience any issues using this service which cannot be answered using the [help](http://reduce.isis.cclrc.ac.uk/help/) page, please email: ISISREDUCE@stfc.ac.uk
+If you have any general queries, feature suggestion or experience any issues using this service which cannot be answered using the [help](http://reduce.isis.cclrc.ac.uk/help/) page, please email: ISISREDUCE@stfc.ac.uk
 
 
