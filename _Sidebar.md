@@ -15,6 +15,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PyCharm Remote Access Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setting-Up-PyCharm-With-Autoreduction-from-a-Remote-Cloud-Instance)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Deployment on Nodes**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
@@ -54,10 +56,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
-
-### IDE Setup and Configuration
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PyCharm Remote Access Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setting-Up-PyCharm-With-Autoreduction-from-a-Remote-Cloud-Instance)
 
 ### [Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 
