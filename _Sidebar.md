@@ -57,11 +57,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
 
-### [Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
+### [Git Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Releases](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
 
 ### ISIS Specific
 
