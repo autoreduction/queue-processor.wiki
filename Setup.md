@@ -36,13 +36,10 @@ python setup.py database
 ```
 
 ## Start services
-Some services must be started in order to be able to use them. In particular this is true for activemq and the QueueProcessors
+To start activemq do
 
 ```
 python setup.py start
 ```
 
-You can optionally choose to only start a selection of services using the `-s` argument. 
-```
-python setup.py start -s list,of,services
-```
+To start the Queue Processors please see https://github.com/ISISScientificComputing/autoreduce/tree/master/queue_processors.
