@@ -40,4 +40,6 @@ To start activemq do
 python setup.py start
 ```
 
+On Linux and if using virtualenv as per [installation instruction](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation) then need to do `sudo /home/#user#/autoreduction/venv3/bin/python setup.py start` where `#user#` is your username.
+
 To start the Queue Processors please see https://github.com/ISISScientificComputing/autoreduce/tree/master/queue_processors.
