@@ -57,7 +57,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
 
-### [Git Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
+### [Git Workflow & Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 
