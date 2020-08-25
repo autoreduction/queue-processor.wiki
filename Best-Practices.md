@@ -23,7 +23,7 @@ Usage: <when to use>
 ```
 **Example**
 ```python
-class Logger(object):
+class Logger:
 	“””
 	Creates a custom logger object
 	Usage: Direct replacement for built-in logger 
@@ -44,7 +44,7 @@ class Logger(object):
 <description of method>
 :param <param name>: (type) <description>
 :return <return name>: (type) <description>
-:exception <exception>: <description>
+:raises <exception>: <description>
 ```
 
 **Example**
@@ -55,11 +55,11 @@ def addition(number1, number2)
 	:param number1: (int) a number perform addition with
 	:param number2: (int) a number to perform addition with
 	:return (int) result of adding number1 and number2 together
-	:exception ValueError: raise if arguments are not integers
+	:raises ValueError: raise if arguments are not integers
 	”””
 	try:
 		return number1 + number2
-	except ValueError as exp:
+	except TypeError as exp:
 		raise exp
 ```
 
