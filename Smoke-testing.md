@@ -3,7 +3,6 @@
   1. Your local development machine
   2. Development nodes
   3. Production nodes
-* Before testing on development or production message the #testing-alerts channel on slack to inform others
 * Test the code for valid behaviour
 * Try to break the code by giving bad inputs etc.
 * Report any problems discovered against the original issue and alert the other developers
