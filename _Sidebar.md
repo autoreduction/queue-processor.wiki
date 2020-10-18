@@ -65,6 +65,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Releases](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
 
 ### ISIS Specific
 
