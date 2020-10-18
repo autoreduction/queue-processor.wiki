@@ -59,13 +59,13 @@
 
 ### Workflow & Best Practices
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Git workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Release workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Releases](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
 
