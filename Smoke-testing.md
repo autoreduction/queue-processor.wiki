@@ -7,8 +7,8 @@
 * Try to break the code by giving bad inputs etc.
 * Report any problems discovered against the original issue and alert the other developers
 
-### Areas
-**Before doing any of these, ensure you are using an up-to-date version of the code on release candidate branch and all the settings files are for the correct node.** *Note that general must be carried out first for all smoke testing categories.*
+### Areas to test
+It is assumed that environments have been setup with the [release branch](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases), ready for both developers and participating users to test. Note that General must be carried out first for all smoke testing categories.
 
 1. [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
 
