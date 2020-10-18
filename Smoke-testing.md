@@ -1,6 +1,6 @@
 ### Smoke testing procedure
-* Smoke tests should be performed on the following machines in the following order:
-  1. Your local development machine
+* Smoke tests should be performed on the following environments:
+  1. Local development machine(s)
   2. Development nodes
   3. Production nodes
 * Test the code for valid behaviour
