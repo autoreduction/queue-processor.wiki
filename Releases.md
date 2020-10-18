@@ -1,4 +1,6 @@
- To signal the start of a new release, a release branch must be made. 
+To signal the start of a new release, a release branch must be made.
+
+To commit to a release branch see [here](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow).
 
 #### Naming
 Autoreduction releases are currently named inline with the upcoming cycle at ISIS. e.g. if the next cycle at ISIS is `cycle_20_1` then the autoreduction release will be named `Autoreduction-v20.1`
