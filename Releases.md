@@ -7,7 +7,7 @@ Autoreduction releases are currently named inline with the upcoming cycle at ISI
 ## Schedule
 Autoreduction software releases are currently in coordinated with ISIS facility cycles. We aim to release the most up to date version of the code base 2 weeks before an ISIS cycle starts and then have this solution deployed and tested on the production environment 1 week before the start of the cycle. The following steps that must take place during a release are, written in chronological order heading towards a release: 
 
-### 2 Weeks from cycle start
+### Starting 2-3 weeks before cycle start
 #### 1. Inform development team
 Let the development team know that a release branch is being created
 
