@@ -1,3 +1,5 @@
+Git workflow for any development, and further below extra steps required for merging into release branches.
+
 ## Usual Git Workflow - targeted the master branch
 
 When developing with the autoreduction code base, be sure to follow these steps:
