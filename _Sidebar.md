@@ -59,13 +59,12 @@
 
 ### [Git Workflow & Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Releases](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
+
 
 ### ISIS Specific
 
