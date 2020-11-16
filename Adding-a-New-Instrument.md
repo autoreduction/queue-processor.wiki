@@ -2,7 +2,7 @@
 
 1. Contact Christopher Moreton-Smith to give you permission to write to the `\\isis\inst$\NDX<instrument>\user\scripts\autoreduction` folder. This is where the autoreduction scripts, `reduce.py` and `reduce_vars.py`, should be stored.
 
-2. Add the instrument to the database table 
+2. Add the instrument to the database table (this may not be required once https://github.com/ISISScientificComputing/autoreduce/issues/840 is done)
 
 3. Add the instrument name to the `VALID_INSTRUMENTS` variable in `utils.settings.py` on both the WebApp and compute node production machines
   - If the instrument is visible on the WebApp, but runs are getting skipped, check the value of `VALID_INSTRUMENTS` on the compute node
