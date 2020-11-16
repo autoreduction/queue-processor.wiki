@@ -72,3 +72,4 @@
 ### ISIS Specific
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Daily backup of reduce scripts](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
