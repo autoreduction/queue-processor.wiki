@@ -13,7 +13,7 @@ If, as a developer, you encounter a problem with autoreduction there are some co
     * Run `ActiveMQ/hawtio` with `port=8161` and `path=api/jolokia`
     * Is there lots of run in `/DataReady` that are just stuck there? If so there might be an issue with the messages being ingested by the `QueueProcessor`
   * _Restart ActiveMQ_
-* Are the runs being ingested by the `QueueProcessor`
+* Are the runs being ingested by the `QueueProcessor`? (If not sure, check above ^)
   * _restart the QueueProcessors `QueueProcessors/restart.sh`
 
 ### Mantid 
