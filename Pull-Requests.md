@@ -29,8 +29,8 @@ Pull requests should have the same labels as their associated issue with the exc
 * To do this assign yourself as the reviewer
 * Try to review a pull request for every one that you open
 
-#### Travis and Static analysis
-* When a pull request is submitted, Travis will automatically run the unit tests and static analysis on the fully code base.
+#### GitHub Actions and Static analysis
+* When a pull request is submitted, GitHub Actions will automatically run the unit tests and static analysis on the fully code base.
 * This process takes about 5 minutes and the reports will be added to the pull request.
 * All tests must pass in order to consider merging the code.
 
