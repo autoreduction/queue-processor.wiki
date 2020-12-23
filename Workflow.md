@@ -9,7 +9,7 @@ When developing with the autoreduction code base, be sure to follow these steps:
 4. Push your work up regularly to your feature branch to ensure you don't lose any progress
 5. Make use of `git commit -a` to amend commits when appropriate (this helps to keep the git history clean and understandable)
 6. Once you are happy with your changes, create a [pull request](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
-7. Ensure that your pull request passes travis and code coverage builds
+7. Ensure that your pull request passes on GitHub Actions and code coverage builds
 8. Resolve any review comments with a reviewer
 9. Once the reviewer is happy they will merge your branch and close the issue
 
