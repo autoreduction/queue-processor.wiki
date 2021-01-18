@@ -4,6 +4,10 @@
 To keep python packages we recommend using a python virtual environment. To do this you must install virtualenv:
 ```
 pip install virtualenv
+
+# or 
+
+sudo apt install python3-virtualenv
 ```
 Create a virtualenv:
 ```
