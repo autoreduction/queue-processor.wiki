@@ -33,13 +33,15 @@ deactivate
 Autoreduction uses a combination of pip and a setup.py file to perform its installation. To install the service to pip (so that packages can be found) perform a pip install:
 ```
 # from the parent directory of the git clone directory, and assume the name of the git folder is autoreduction
-pip install -e autoreduction
+python3 -m pip install --user -e autoreduction
 ```
 
 `-e` means install in [editable mode](https://manpages.debian.org/stretch/python-pip/pip.1) or developer mode, meaning [uninstalling and installing](https://stackoverflow.com/questions/60638356/difference-between-pip-install-and-pip-install-e) should not be needed with repository code changes. 
 
+If any issues are encountered during the `pip install` - try to `pip install` the package manually rather than from the command above. If the manual install succeeds check if the version installed is different from the one in `autoreduction/setup.py`, there may be some issue with the version listed there.
+
 ### Install testings requirements (development only)
 Install the testing tools for the project with:
 ```
-pip install -r autoreduction/requirements.txt
+python3 -m pip install --user -r autoreduction/requirements.txt
 ```
