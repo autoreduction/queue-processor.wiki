@@ -29,6 +29,13 @@ This is only required if you are creating a local database for testing (only req
 
 The mysql installation needs to be callable/available from the command prompt you are using, and the mysql service needs to be running (e.g. `sudo /etc/init.d/mysql start` on linux).
 
+You also need to set-up the test user in the database via:
+
+```
+# this assumes you are in the repository root
+sudo mysql < build/database/reset_autoreduction_db.sql
+```
+
 ```
 python setup.py database
 ```
