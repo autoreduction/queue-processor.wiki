@@ -62,4 +62,4 @@ Then you can do:
 ```
 python manage.py runserver
 ```
-and in the output it will tell you at what hostname / port you can find the app. Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port. Some software will port-forward for you automatically (such as VSCode) if using the integrated terminal and click the link from it.
+and in the output it will tell you at what hostname / port you can find the app. Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port. Some IDEs will port-forward for you automatically (such as VSCode) if using the integrated terminal and click the link from it.
