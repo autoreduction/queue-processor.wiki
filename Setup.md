@@ -52,11 +52,14 @@ On Linux and if using virtualenv as per [installation instruction](https://githu
 To start the Queue Processors please see https://github.com/ISISScientificComputing/autoreduce/tree/master/queue_processors.
 
 ## Starting the web app
-Once you've got the DB, you can start up the Web App with
+Once you've got the DB, you can start up the Web App.
 
+
+
+
+Make sure you are in WebApp/autoreduction_webapp -> it should contain a manage.py file
+Then you can do:
 ```
-# Make sure you are in WebApp/autoreduction_webapp -> it should contain a manage.py file
-# Then you can do: ... and in the output it will tell you at what hostname / port you can find the app
-# Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port
 python manage.py runserver
 ```
+and in the output it will tell you at what hostname / port you can find the app. Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port. Some software will port-forward for you automatically (such as VSCode) if using the integrated terminal and click the link from it.
