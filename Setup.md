@@ -52,13 +52,21 @@ On Linux and if using virtualenv as per [installation instruction](https://githu
 To start the Queue Processors please see https://github.com/ISISScientificComputing/autoreduce/tree/master/queue_processors.
 
 ## Starting the web app
-Once you've got the DB, you can start up the Web App.
+Once you've got the DB, you can start up the Web App. Make sure you are in WebApp/autoreduction_webapp -> it should contain a manage.py file
 
+First you will have to create a super user so that the WebApp can authenticate locally. The development authentication expects:
 
+- user: `super`
+- password: `super`
 
+This can be done with:
 
-Make sure you are in WebApp/autoreduction_webapp -> it should contain a manage.py file
-Then you can do:
+```
+python manage.py createsuperuser --username super
+# Then enter super for password. The email can be left blank
+```
+
+Then you can run the web server with:
 ```
 python manage.py runserver
 ```
