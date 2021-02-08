@@ -24,22 +24,6 @@ You can optionally choose to only install a selection of services using the `-s`
 python setup.py externals -s list,of,services
 ```
 
-## Database Setup
-This is only required if you are creating a local database for testing (only required for database development)
-
-The mysql installation needs to be callable/available from the command prompt you are using, and the mysql service needs to be running (e.g. `sudo /etc/init.d/mysql start` on linux).
-
-You also need to set-up the test user in the database via:
-
-```
-# this assumes you are in the repository root
-sudo mysql < build/database/reset_autoreduction_db.sql
-```
-
-```
-python setup.py database
-```
-
 ## Start services
 To start activemq do
 
@@ -52,18 +36,12 @@ On Linux and if using virtualenv as per [installation instruction](https://githu
 To start the Queue Processors please see https://github.com/ISISScientificComputing/autoreduce/tree/master/queue_processors.
 
 ## Starting the web app
-Once you've got the DB, you can start up the Web App. Make sure you are in WebApp/autoreduction_webapp -> it should contain a manage.py file
+First off you need to configure the DB. If not planning to use MySQL, or if not sure whether you should be - then just keep going with these instructions.
 
-First you will have to create a super user so that the WebApp can authenticate locally. The development authentication expects:
-
-- user: `super`
-- password: `super`
-
-This can be done with:
+To migrate the database and create the superuser just run:
 
 ```
-python manage.py createsuperuser --username super
-# Then enter super for password. The email can be left blank
+python setup.py database
 ```
 
 Then you can run the web server with:
@@ -71,3 +49,23 @@ Then you can run the web server with:
 python manage.py runserver
 ```
 and in the output it will tell you at what hostname / port you can find the app. Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port. Some IDEs will port-forward for you automatically (such as VSCode) if using the integrated terminal and click the link from it.
+
+
+## Database Setup - not intended for local development, only for development/production environments
+
+This is only required if you intend to use MySQL as the local database for testing. This is not required by default because SQLite3 will be used, which is available just by installing Django.
+
+The mysql installation needs to be callable/available from the command prompt you are using, and the mysql service needs to be running (e.g. `sudo /etc/init.d/mysql start` or `sudo service mysql start` on Linux (may differ depending on distribution).
+
+You also need to set-up the test user in the database via:
+
+```
+# this assumes you are in the repository root
+sudo mysql < build/database/reset_autoreduction_db.sql
+```
+
+and then run the DB migration and configuration
+
+```
+python setup.py database
+```
