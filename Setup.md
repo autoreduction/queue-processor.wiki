@@ -64,7 +64,9 @@ You also need to set-up the test user in the database via:
 sudo mysql < build/database/reset_autoreduction_db.sql
 ```
 
-Afterwards you'll have to edit the `WebApp/autoreduce_webapp/autoreduce_webapp/settings.py` DATABASE setting to use the MySQL driver and account. Finally you can run the DB migration and configuration
+Afterwards you'll have to edit the `WebApp/autoreduce_webapp/autoreduce_webapp/settings.py` DATABASE setting to use the MySQL driver and account, as well as the `utils/credentials.ini` file to contain the correct user/password/host/DB name (which should be autoreduction).
+
+Finally you can run the DB migration and configuration
 
 ```
 python setup.py database
