@@ -36,7 +36,7 @@ On Linux and if using virtualenv as per [installation instruction](https://githu
 To start the Queue Processors please see https://github.com/ISISScientificComputing/autoreduce/tree/master/queue_processors.
 
 ## Starting the web app
-First off you need to configure the DB. If not planning to use MySQL, or if not sure whether you should be - then just keep going with these instructions.
+First off you need to configure the DB. If not planning to use MySQL, or if not sure whether you should be - then keep going with these instructions.
 
 To migrate the database and create the superuser just run:
 
