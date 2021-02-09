@@ -12,9 +12,10 @@ sudo apt install python3-virtualenv
 Create a virtualenv:
 ```
 cd autoreduction
-# Please note the below assumes python 3 is your default version.
-# You can specify a python executable with the -p flag e.g. virtualenv -p /path/to/python3 venv3
-virtualenv venv3
+python3 -m virtualenv -p /usr/bin/python3 venv3
+
+# Optionally you can add this to your ~/.bashrc to start the virtual environment automatically
+source path/to/venv3/bin/activate
 ```
 And activate your virtualenv: 
 ```
