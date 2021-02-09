@@ -24,6 +24,13 @@ You can optionally choose to only install a selection of services using the `-s`
 python setup.py externals -s list,of,services
 ```
 
+### ActiveMQ Java Runtime
+To run ActiveMQ you need to have a Java runtime installed. On Ubuntu this can be done via:
+
+```
+sudo apt install openjdk-11-jre
+```
+
 ## Start services
 To start activemq do
 
