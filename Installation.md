@@ -12,17 +12,21 @@ sudo apt install python3-virtualenv
 Create a virtualenv:
 ```
 cd autoreduction
-python3 -m virtualenv -p /usr/bin/python3 venv3
-
-# Optionally you can add this to your ~/.bashrc to start the virtual environment automatically
-source path/to/venv3/bin/activate
 ```
+```
+virtualenv -p /path/to/python3 venv3
+
+# or
+
+python3 -m virtualenv -p /path/to/python3 venv3
+```
+
 And activate your virtualenv: 
 ```
 # Windows
 venv3\Scripts\activate
 
-# or Linux
+# or Linux (optionally you can add this to your ~/.bashrc to start the virtual environment automatically)
 source venv3/bin/activate
 ```
 To leave your virtual python environment simply type:
@@ -38,6 +42,8 @@ python3 -m pip install --user -e autoreduction
 ```
 
 `-e` means install in [editable mode](https://manpages.debian.org/stretch/python-pip/pip.1) or developer mode, meaning [uninstalling and installing](https://stackoverflow.com/questions/60638356/difference-between-pip-install-and-pip-install-e) should not be needed with repository code changes. 
+
+**Note:** `--user` is not needed when using a virtualenv (only needed if installing on the system python)
 
 If any issues are encountered during the `pip install` - try to `pip install` the package manually rather than from the command above. If the manual install succeeds check if the version installed is different from the one in `autoreduction/setup.py`, there may be some issue with the version listed there.
 
