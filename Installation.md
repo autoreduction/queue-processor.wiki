@@ -47,7 +47,7 @@ python3 -m pip install --user -e autoreduction
 
 If any issues are encountered during the `pip install` - try to `pip install` the package manually rather than from the command above. If the manual install succeeds check if the version installed is different from the one in `autoreduction/setup.py`, there may be some issue with the version listed there.
 
-### Install testings requirements (development only)
+### Install testing requirements (development only)
 Install the testing tools for the project with:
 ```
 python3 -m pip install --user -r autoreduction/requirements.txt
