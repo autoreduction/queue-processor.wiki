@@ -55,8 +55,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing Tips](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-and-validating)
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
