@@ -51,6 +51,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Unit and System tests](https://github.com/ISISScientificComputing/autoreduce/wiki/Unit-and-System-tests)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Testing Tips](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-and-validating)
