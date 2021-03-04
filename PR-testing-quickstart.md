@@ -14,7 +14,7 @@ python setup.py fixtures
 
 ### Are you going to be submitting runs / reruns?
 
-None of the rerun/configure new runs functionality is enabled without a `reduce.py` and `reduce_vars.py`. To make one run:
+None of the rerun/configure new runs functionality is enabled without a `reduce.py` and `reduce_vars.py`. To make the required files with some sample code run:
 
 ```
 mkdir -p data-archive/NDXTestInstrument/user/scripts/autoreduction
