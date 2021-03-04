@@ -1,0 +1,1 @@
+The recommended way to start development on Autoreduction is to use [Visual Studio Code](https://code.visualstudio.com/)
