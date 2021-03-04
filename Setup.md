@@ -38,9 +38,12 @@ To start activemq do
 python setup.py start
 ```
 
-On Linux and if using virtualenv as per [installation instruction](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation) then need to do `sudo /home/#user#/autoreduction/venv3/bin/python setup.py start` where `#user#` is your username.
+On Linux and if using virtualenv as per [installation instruction](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation) then need to do `sudo ~/autoreduction/venv3/bin/python setup.py start`.
 
 To start the Queue Processors please see https://github.com/ISISScientificComputing/autoreduce/tree/master/queue_processors.
+
+## AR for Development 
+If you want to be able to debug the code while running it, continue with the instructions in: [Visual Studio Code development](https://github.com/ISISScientificComputing/autoreduce/wiki/Visual-Studio-Code-development). Otherwise continue below.
 
 ## Starting the web app
 First off you need to configure the DB. If not planning to use MySQL, or if not sure whether you should be - then keep going with these instructions.
