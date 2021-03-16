@@ -58,7 +58,7 @@ Then you can run the web server with (the `cd` is important otherwise the webapp
 ```
 cd WebApp/autoreduce_webapp && python manage.py runserver
 ```
-and in the output it will tell you at what hostname / port you can find the app. Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port. Some IDEs will port-forward for you automatically (such as VSCode) if using the integrated terminal and click the link from it.
+and in the output it will tell you at what hostname / port you can find the app. Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port. Some IDEs will port-forward for you automatically (such as VSCode) when the link is clicked.
 
 
 ## Database Setup - not intended for local development, only for development/production environments
