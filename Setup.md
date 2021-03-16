@@ -60,6 +60,9 @@ cd WebApp/autoreduce_webapp && python manage.py runserver
 ```
 and in the output it will tell you at what hostname / port you can find the app. Mind that you might have to port forward to see it locally, or go to your workstations' hostname:port. Some IDEs will port-forward for you automatically (such as VSCode) when the link is clicked.
 
+## Database fixtures and test reduce scripts
+
+For instructions on how to install fixtures in the DB and add test reduce scripts, please follow the instructions in the [PR testing quickstart page](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
 
 ## Database Setup - not intended for local development, only for development/production environments
 
