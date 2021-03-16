@@ -52,3 +52,7 @@ Install the testing tools for the project with:
 ```
 python3 -m pip install --user -r autoreduction/requirements.txt
 ```
+
+### Continuing on
+
+Once you have installed the requirements, you are ready to start setting up the environment to allow running the application. Continue in the [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup) page.
