@@ -30,6 +30,8 @@ LoadModule wsgi_module modules/mod_wsgi-py27-VC9.so
 If this service fails to start, debug it using the windows `Event viewer`. you should see any errors caused by starting the service under `Windows Logs > Application`
 
 # ISIS data archive mount (Linux only)
+*Note: Staff arriving from outside of ISIS will need to be granted access to the archive - please contact c.m.moreton-smith@stfc.ac.uk*
+
 Create a credentials file with `/archive.creds` and add the following lines to the file (but replace the fake details with your real credentials). Leave `isis` as the domain:
 ```
 username=user
