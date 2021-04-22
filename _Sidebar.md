@@ -18,9 +18,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Visual Studio Code development](https://github.com/ISISScientificComputing/autoreduce/wiki/Visual-Studio-Code-development
-)
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PyCharm Remote Access](https://github.com/ISISScientificComputing/autoreduce/wiki/Setting-Up-PyCharm-With-Autoreduction-from-a-Remote-Cloud-Instance)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Deployment on Nodes**
