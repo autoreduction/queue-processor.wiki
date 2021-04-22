@@ -30,30 +30,6 @@ LoadModule wsgi_module modules/mod_wsgi-py27-VC9.so
 If this service fails to start, debug it using the windows `Event viewer`. you should see any errors caused by starting the service under `Windows Logs > Application`
 
 # ISIS data archive mount (Linux only)
-*Note: Staff arriving from outside of ISIS will need to be granted access to the archive - please contact c.m.moreton-smith@stfc.ac.uk*
+*Note: Staff arriving from outside of ISIS will need to be granted access to the archive - please contact one of the developers or ISISREDUCE@stfc.ac.uk*
 
-Create a credentials file with `/archive.creds` and add the following lines to the file (but replace the fake details with your real credentials). Leave `isis` as the domain:
-```
-username=user
-password=pass
-domain=isis
-```
-
-Create the mount location:  
-```
-mkdir /isis
-```
- 
-Add the following line to the bottom of the `/etc/fstab` file:
-```
-//isis.cclrc.ac.uk/inst$/       /isis      cifs   _netdev,rw,credentials=/archive.creds,iocharset=utf8,soft, 0 0
-```
-
-Then, as root, use the following command to update from fstab and add the ISIS mount to the autoreduce machine:
-```
-mount -a
-```
-
-If there are issues with mounting, ensure that `cifs-utils` is installed / updated and the credentials are correct. If these problems persist check with the project manager who will contact IT service desk if required.
-
-*Note:  The `/archive/` directory is required for mantid to be able to access the data archive.*
+The instructions here have been replaced with [configuration in Ansible](https://github.com/ISISScientificComputing/ansible/blob/master/roles/mounts/archive/tasks/main.yml) which is used for Production and will always be up to date.
