@@ -51,7 +51,7 @@ That's all you need - you are ready to start debugging. Go to the "Run and Debug
 
 ![image](https://user-images.githubusercontent.com/9135965/115717740-5e61d080-a372-11eb-9397-36d37466ae98.png)
 
-Running the X and attaching the debugger can be done via:
+Running and attaching the debugger is done via a different task for each part:
 - Web App - `Webapp Docker Attach` launch task.
 - Queue Processor - `Queue Processor Docker Attach` launch task.
 - `pytest` tests without Django - `pytest Docker Attach` launch task.
