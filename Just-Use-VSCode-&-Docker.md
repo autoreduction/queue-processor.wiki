@@ -58,8 +58,8 @@ That's all you need - you are ready to start debugging. Go to the "Run and Debug
 ![image](https://user-images.githubusercontent.com/9135965/115738897-624b1e00-a385-11eb-8827-792e516c67c1.png)
 
 Running and attaching the debugger is done via a different task for each part:
-- Web App - `Webapp Docker Attach` launch task.
 - Queue Processor - `Queue Processor Docker Attach` launch task.
+- Web App - `Webapp Docker Attach` launch task.
 - `pytest` tests without Django - `pytest Docker Attach` launch task.
 - `pytest` tests with Django and Selenium:
   - Manually start the `Selenium Docker` task. I couldn't find a way to reliably start this background task.
