@@ -16,3 +16,7 @@ Before being able to debug the Web App you need to migrate the database. This ca
 In some cases you may want a clean database, without any fixtures (e.g. if you are cloning the production DB). For that the `Migrate database (clean via manage.py)` task can be run.
 
 ## Running the debugging
+
+# Debugging the Queue Processor
+# Running pytest
+# Running pytest Django
