@@ -3,6 +3,5 @@ When working on the code base locally you should perform a full checkout of the 
 
 ```
 # Clone repository
-git clone https://github.com/ISISScientificComputing/autoreduce.git autoreduction
+git clone https://github.com/ISISScientificComputing/autoreduce.git
 ```
-Don't forget **autoreduction** at the end
