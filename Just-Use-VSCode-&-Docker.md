@@ -55,7 +55,7 @@ If you are not sure - skip this step for now.
 # Running the debugging
 That's all you need - you are ready to start debugging. Go to the "Run and Debug" tab next (Ctrl + Shift + D by default):
 
-![image](https://user-images.githubusercontent.com/9135965/115717740-5e61d080-a372-11eb-9397-36d37466ae98.png)
+![image](https://user-images.githubusercontent.com/9135965/115738897-624b1e00-a385-11eb-8827-792e516c67c1.png)
 
 Running and attaching the debugger is done via a different task for each part:
 - Web App - `Webapp Docker Attach` launch task.
