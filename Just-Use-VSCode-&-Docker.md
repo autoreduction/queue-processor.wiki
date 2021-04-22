@@ -1,6 +1,7 @@
 1. Get [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should also have OK support.
-2. Clone the repository and open the folder with VSCode.
+2. [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout) and open the folder with VSCode.
 
+If you are using the Docker containers below you do not need to do any other 
 # VSCode extensions
 Go to the Extensions tab (Ctrl+Shift+X by default), there should be some recommended extensions from the workspace. The most important one you need is `pylance`, but checkout [the full extensions.json](https://github.com/ISISScientificComputing/autoreduce/blob/master/.vscode/extensions.json) if they are not recommended automatically.
 
@@ -46,7 +47,12 @@ In some cases you may want a clean database, without any fixtures (e.g. if you a
 ### Resetting the database
 Because the whole database is stored in the `sqlite3.db` file, resetting everything is as simple as deleting or renaming the `sqlite3.db` file, and migrating again.
 
-## Running the debugging
+## Starting ActiveMQ
+If you are planning on submitting any runs to be reduced you will need to also start the ActiveMQ instance with the task `Run ActiveMQ Docker`.
+
+If you are not sure - skip this step for now.
+
+# Running the debugging
 That's all you need - you are ready to start debugging. Go to the "Run and Debug" tab next (Ctrl + Shift + D by default):
 
 ![image](https://user-images.githubusercontent.com/9135965/115717740-5e61d080-a372-11eb-9397-36d37466ae98.png)
