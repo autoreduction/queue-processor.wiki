@@ -1,6 +1,11 @@
 1. Get [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should also have OK support.
 2. Clone the repository and open the folder with VSCode.
 
+# VSCode extensions
+Go to the Extensions tab (Ctrl+Shift+X by default), there should be some recommended extensions from the workspace. The most important one you need is `pylance`, but checkout [the full extensions.json](https://github.com/ISISScientificComputing/autoreduce/blob/master/.vscode/extensions.json) if they are not recommended automatically.
+
+Despite the next steps using Docker, you don't need any Docker extensions. 
+
 # VSCode tasks
 A lot of the next steps require you to know what VSCode tasks are and how to run them, check out the official [VSCode tasks documentation](https://code.visualstudio.com/docs/editor/tasks#_custom-tasks) to see what each field is used for. You will not be adding new tasks, but using our already existing ones, that can be [found here](https://github.com/ISISScientificComputing/autoreduce/blob/master/.vscode/tasks.json).
 
@@ -8,7 +13,30 @@ To run a task you need to find the `Run task` command in the `Terminal` menu. Th
 
 ![image](https://user-images.githubusercontent.com/9135965/115706491-9f071d00-a365-11eb-8fb4-5121f50e3236.png)
 
-# Debugging the Web App
+Small caveat is that the first time you run a task it you'll get this window - you need to check "Remember my choice for this task" and click `Debug Anyway`:
+![image](https://user-images.githubusercontent.com/9135965/115702339-b68fd700-a360-11eb-91e0-b9f3e552f468.png)
+
+This is caused due to the Docker task getting detached from VSCode and running in the background. Usually the `postDebugTask` will close the container, but it may sometimes be left running.
+### Common errors
+#### Container with name <....name...> already exists
+You need to delete the container with that name using:
+```
+docker rm <....name...>
+```
+
+#### Container with name <....name...> is already running
+```
+docker kill <....name...>
+```
+
+#### Port #### is already being used / not free
+The debugging uses 2 ports:
+- 5678 for the queue processor
+- 5679 for the web app
+
+If the container for either of those has not been killed properly it will not free the port. In this case just manually `docker kill` the one that is taken.
+
+# Debugging preparations
 ## Migrating the database
 Before being able to debug the Web App you need to migrate the database. This can be done by running the `Migrate database (with fixtures via setup.py)` task. This migrates the database and installs some fixtures (superuser, run statuses, etc) that make development a bit easier. When the command ends you will find a `sqlite3.db` file in the repository. This is where the database data is stored.
 
@@ -19,7 +47,15 @@ In some cases you may want a clean database, without any fixtures (e.g. if you a
 Because the whole database is stored in the `sqlite3.db` file, resetting everything is as simple as deleting or renaming the `sqlite3.db` file, and migrating again.
 
 ## Running the debugging
+That's all you need - you are ready to start debugging. Go to the "Run and Debug" tab next (Ctrl + Shift + D by default):
 
-# Debugging the Queue Processor
+![image](https://user-images.githubusercontent.com/9135965/115717740-5e61d080-a372-11eb-9397-36d37466ae98.png)
+
+### Web App
+To run the Web App and attach the VSCode debugging just run the `Webapp Docker Attach` launch task.
+
+### Queue Processor
+To run the Queue Processor and attach the VSCode debugging just run the `Queue Processor Docker Attach` launch task.
+
 # Running pytest
 # Running pytest Django
