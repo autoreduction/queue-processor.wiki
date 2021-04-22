@@ -1,4 +1,4 @@
-1. Get [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK.
+1. Get [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
 2. [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout) and open the folder with VSCode.
 
 If you are using the Docker containers below you do not need to do any other 
