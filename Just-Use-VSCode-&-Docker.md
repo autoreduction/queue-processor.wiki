@@ -1,7 +1,8 @@
 1. Get [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
 2. [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout) and open the folder with VSCode.
 
-If you are using the Docker containers below you do not need to do any other 
+If you are using the Docker containers below you do not need to do any other steps from the "Configure your environment" section.
+
 # VSCode extensions
 Go to the Extensions tab (Ctrl+Shift+X by default), there should be some recommended extensions from the workspace. The most important one you need is `pylance`, but checkout [the full extensions.json](https://github.com/ISISScientificComputing/autoreduce/blob/master/.vscode/extensions.json) if they are not recommended automatically.
 
