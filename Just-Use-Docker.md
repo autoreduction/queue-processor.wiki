@@ -51,11 +51,14 @@ That's all you need - you are ready to start debugging. Go to the "Run and Debug
 
 ![image](https://user-images.githubusercontent.com/9135965/115717740-5e61d080-a372-11eb-9397-36d37466ae98.png)
 
-### Web App
-To run the Web App and attach the VSCode debugging just run the `Webapp Docker Attach` launch task.
-
-### Queue Processor
-To run the Queue Processor and attach the VSCode debugging just run the `Queue Processor Docker Attach` launch task.
-
-# Running pytest
-# Running pytest Django
+Running the X and attaching the debugger can be done via:
+- Web App - `Webapp Docker Attach` launch task.
+- Queue Processor - `Queue Processor Docker Attach` launch task.
+- `pytest` tests without Django - `pytest Docker Attach` launch task.
+- `pytest` tests with Django and Selenium:
+  - Manually start the `Selenium Docker` task. I couldn't find a way to reliably start this background task.
+  - Then run the `pytest django Docker Attach` launch task.
+  - To debug visually: 
+    - Open `config.json` and change the line `"run_headless": true`
+    - [Forward the port](https://code.visualstudio.com/docs/remote/ssh#_temporarily-forwarding-a-port) 7900 from VSCode
+    - Go to http://localhost:7900, click `Connect` and the password is `secret`. Details on why this works can be found [in the Selenium Docker README](https://github.com/SeleniumHQ/docker-selenium#using-your-browser-no-vnc-client-is-needed)
