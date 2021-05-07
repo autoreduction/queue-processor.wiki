@@ -69,3 +69,7 @@ Running and attaching the debugger is done via a different task for each part:
     - Open `config.json` and change the line `"run_headless": true`
     - [Forward the port](https://code.visualstudio.com/docs/remote/ssh#_temporarily-forwarding-a-port) 7900 from VSCode
     - Go to http://localhost:7900, click `Connect` and the password is `secret`. Details on why this works can be found [in the Selenium Docker README](https://github.com/SeleniumHQ/docker-selenium#using-your-browser-no-vnc-client-is-needed)
+
+## Common issues
+### I don't see the browser in localhost:7900
+Check that `WebApp/autoreduce_webapp/selenium_tests/config.json` is set to `"run_headless": false`. This should not be committed or it will break the unit tests.
