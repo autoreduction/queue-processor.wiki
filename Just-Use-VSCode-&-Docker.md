@@ -70,6 +70,22 @@ Running and attaching the debugger is done via a different task for each part:
     - [Forward the port](https://code.visualstudio.com/docs/remote/ssh#_temporarily-forwarding-a-port) 7900 from VSCode
     - Go to http://localhost:7900, click `Connect` and the password is `secret`. Details on why this works can be found [in the Selenium Docker README](https://github.com/SeleniumHQ/docker-selenium#using-your-browser-no-vnc-client-is-needed)
 
+# Debugging a reduce.py script and `queue_processor/reduction`
+The issue comes from a large part of the reduction in `queue_processor/reduction` is executed in a subprocess, which is not being debugged by default. For now we don't have a single start task that can set up the whole thing.
+
+To fully debug the reduction you need to:
+1. Start the queue processor, either with `Queue Processor Docker Attach` or without a debugger. It doesn't matter as we need to debug the child process that runs the actual reduction.
+2. Add a `debugpy` attach in `queue_processor/reduction/service.py::reduce`. Example of how that looks:
+```
+import debugpy
+print('Waiting for client')
+debugpy.listen(5700)
+debugpy.wait_for_client()
+debugpy.breakpoint()
+```
+3. Start a VSCode Python attach to port 5700
+4. You should now be able to step through the whole reduction, including going into the `reduce.py` script
+
 ## Common issues
 ### I don't see the browser in localhost:7900
 Check that `WebApp/autoreduce_webapp/selenium_tests/config.json` is set to `"run_headless": false`. This should not be committed or it will break the unit tests.
