@@ -73,3 +73,6 @@ Running and attaching the debugger is done via a different task for each part:
 ## Common issues
 ### I don't see the browser in localhost:7900
 Check that `WebApp/autoreduce_webapp/selenium_tests/config.json` is set to `"run_headless": false`. This should not be committed or it will break the unit tests.
+
+### Every other run shows up in queue processor output
+Check the output of `docker ps` - you may have some stray queue processor consumers connected that are processing the message before the one you are debugging gets to. ActiveMQ goes around in a round-robin style so you may be seeing every 2nd/3rd/etc runs depending on how many leftover consumers there are.
