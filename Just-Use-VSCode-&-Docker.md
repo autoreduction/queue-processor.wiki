@@ -87,7 +87,10 @@ debugpy.breakpoint()
 4. You should now be able to step through the whole reduction, including going into the `reduce.py` script
 
 ## Common issues
-### I don't see the browser in localhost:7900
+### There's nothing at http://localhost:7900
+You need to manually port forward 7900 in VSCode.
+
+### I don't see the browser after going to http://localhost:7900
 Check that `WebApp/autoreduce_webapp/selenium_tests/config.json` is set to `"run_headless": false`. This should not be committed or it will break the unit tests.
 
 ### Every other run shows up in queue processor output
