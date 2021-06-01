@@ -17,9 +17,9 @@ python setup.py fixtures
 None of the rerun/configure new runs functionality is enabled without a `reduce.py` and `reduce_vars.py`. To make the required files with some sample code run:
 
 ```
-mkdir -p data-archive/NDXTestInstrument/user/scripts/autoreduction
-echo 'standard_vars = {"variable1":"value1"}' > data-archive/NDXTestInstrument/user/scripts/autoreduction/reduce_vars.py
-echo 'def main(in_f, out_d): print("Hello")' > data-archive/NDXTestInstrument/user/scripts/autoreduction/reduce.py
+mkdir -p ~/.autoreduce/data-archive/NDXTestInstrument/user/scripts/autoreduction
+echo 'standard_vars = {"variable1":"value1"}' > ~/.autoreduce/data-archive/NDXTestInstrument/user/scripts/autoreduction/reduce_vars.py
+echo 'def main(in_f, out_d): print("Hello")' > ~/.autoreduce/data-archive/NDXTestInstrument/user/scripts/autoreduction/reduce.py
 ```
 
 ### Are you going to need the runs processed?
