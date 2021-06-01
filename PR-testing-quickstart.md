@@ -1,15 +1,11 @@
 Before testing anything you will have to migrate the DB:
 ```
-python setup.py database
+python autoreduce_webapp/manage.py migrate
 ```
 
 and install the basic fixtures
 ```
-python WebApp/autoreduce_webapp/manage.py loaddata super_user_fixture status_fixture two_runs
-
-OR 
-
-python setup.py fixtures
+python autoreduce_webapp/manage.py loaddata super_user_fixture status_fixture two_runs
 ```
 
 ### Are you going to be submitting runs / reruns?
@@ -24,12 +20,7 @@ echo 'def main(in_f, out_d): print("Hello")' > ~/.autoreduce/dev/data-archive/ND
 
 ### Are you going to need the runs processed?
 
-You will need ActiveMQ running locally, so that the queue processor can connect to it. Check the `credentials.ini` and make sure all is pointing locally, you can just use the values from the `test_credentials.ini`. To start it you need to be admin:
-
-```
-sudo python setup.py start
-```
-
+You will need ActiveMQ running locally, so that the queue processor can connect to it. Check the `credentials.ini` and make sure all is pointing locally, you can just use the values from the `test_credentials.ini`. Check out [the VSCode task](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker#starting-activemq)
 
 
 Once you've got the DB & fixtures installed you can run the queue processor & Web App, by:
