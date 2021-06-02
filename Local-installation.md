@@ -1,6 +1,6 @@
 First, it's recommended you install `virtualenv` or `miniconda` for easier environment management. If you plan on also using Mantid it becomes a bit more complicated, and it's recommended you use the Docker image instead of trying to get it to work.
 
-# Installing autoreduce
+# Installing Autoreduce
 1. Make a new environment
 2. `pip install autoreduce-frontend`
 3. Use the console scripts to:
