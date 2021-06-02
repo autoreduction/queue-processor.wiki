@@ -19,11 +19,11 @@ Small caveat is that the first time you run a task it you'll get this window - y
 This is caused due to the Docker task getting detached from VSCode and running in the background. Usually the `postDebugTask` will close the container, but it may sometimes be left running.
 
 # First steps | Debugging preparations
-Open the `autoreduce.code-workspace` from VSCode via File > Open Workspace. Once the workspace loads it will attempt to automatically start the `autoreduction/dev` container via the `Run Autoreduce container` task.
+Open the `autoreduce.code-workspace` from VSCode via File > Open Workspace. Once the workspace loads it will attempt to automatically start the `autoreduction/dev` container via the `Run Autoreduce container` task. The instance remains open in a new shell which stays for the session, or until the container is closed/killed, and allows you direct access inside it.
 
-If it fails, consult the error and the [Common Errors](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-%26-Docker#common-issues) at the bottom of this page. 
+If it fails, consult the error and the [Common Errors](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker#common-issues) at the bottom of this page. 
 
-You can rerun the container using the `Run Autoreduce container`. The instance remains open in a new shell which stays for the session, or until the container is closed/killed, and allows you direct access inside it.
+You can rerun the container using the same task `Run Autoreduce container`. 
 
 ## Migrate the credentials and database
 This can be done via running the `Migrate all` task from `autoreduce-frontend`. It will migrate the credentials and then the database.
