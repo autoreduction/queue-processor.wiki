@@ -10,15 +10,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Just Use VSCode & Docker](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PyCharm Remote Access](https://github.com/ISISScientificComputing/autoreduce/wiki/Setting-Up-PyCharm-With-Autoreduction-from-a-Remote-Cloud-Instance)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Local installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Local-installation)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Deployment on Nodes**
 
@@ -79,3 +71,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Daily backup of reduce scripts](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
+
+### [Outdated pages](https://github.com/ISISScientificComputing/autoreduce/wiki/Outdated-pages)
