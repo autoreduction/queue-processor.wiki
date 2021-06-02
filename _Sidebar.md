@@ -3,28 +3,12 @@
 - [Project Information](https://github.com/ISISScientificComputing/autoreduce/wiki)
 - [Development entrypoint](https://github.com/ISISScientificComputing/autoreduce/wiki/Development-entrypoint)
 
-## Developers
-
-
-### Setup
+## Development
 - [Just Use VSCode & Docker](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker)
 - [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
 - [Local installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Local-installation)
-
-### Project
-
 - [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
-- [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
-  - [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
-  - [WebApp](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-WebApp)
-  - [Queues](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Queues)
-  - [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Monitors)
-  - [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
-
-### Testing
-- [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
-- [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
-  - [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
+- [Testing with GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 
 ### Workflow & Best Practices
 
