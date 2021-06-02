@@ -9,7 +9,7 @@ Despite the next steps using Docker, you don't need any Docker extensions.
 # VSCode tasks
 A lot of the next steps require you to know what VSCode tasks are and how to run them, check out the official [VSCode tasks documentation](https://code.visualstudio.com/docs/editor/tasks#_custom-tasks) to see what each field is used for. You will not be adding new tasks, but using our already existing ones, that can be [found here](https://github.com/ISISScientificComputing/autoreduce/blob/master/.vscode/tasks.json).
 
-To run a task you need to find the `Run task` command in the `Terminal` menu. This also shows the keyboard shortcut for it (the one of the picture may not be the default shortcut!): 
+To run a task you need to find the `Run task` command in the `Terminal` menu. This also shows the keyboard shortcut for it: 
 
 ![image](https://user-images.githubusercontent.com/9135965/115706491-9f071d00-a365-11eb-8fb4-5121f50e3236.png)
 
