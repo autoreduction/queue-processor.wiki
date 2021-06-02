@@ -1,10 +1,25 @@
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
+- [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
+- [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
+- [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
+- [Setup](https://github.com/ISISScientificComputing/autoreduce/wiki/Setup)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PyCharm Remote Access](https://github.com/ISISScientificComputing/autoreduce/wiki/Setting-Up-PyCharm-With-Autoreduction-from-a-Remote-Cloud-Instance)
+- [PyCharm Remote Access](https://github.com/ISISScientificComputing/autoreduce/wiki/Setting-Up-PyCharm-With-Autoreduction-from-a-Remote-Cloud-Instance)
+
+
+- **Deployment on Nodes**
+
+  -  [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
+
+  -  [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
+
+  -  [Run Detection Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
+
+  -  [Testing the Run Detection](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
+
+  -  [SSL Certificates](https://github.com/ISISScientificComputing/autoreduce/wiki/SSL-Certificates)
+
+- [Unit and System tests](https://github.com/ISISScientificComputing/autoreduce/wiki/Unit-and-System-tests)
