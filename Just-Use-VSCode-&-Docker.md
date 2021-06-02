@@ -17,37 +17,33 @@ Small caveat is that the first time you run a task it you'll get this window - y
 ![image](https://user-images.githubusercontent.com/9135965/115702339-b68fd700-a360-11eb-91e0-b9f3e552f468.png)
 
 This is caused due to the Docker task getting detached from VSCode and running in the background. Usually the `postDebugTask` will close the container, but it may sometimes be left running.
-### Common errors
-#### Container with name <....name...> already exists
-You need to delete the container with that name using:
-```
-docker rm <....name...>
-```
 
-#### Container with name <....name...> is already running
-```
-docker kill <....name...>
-```
+# First steps | Debugging preparations
+Open the `autoreduce.code-workspace` from VSCode via File > Open Workspace. Once the workspace loads it will attempt to automatically start the `autoreduction/dev` container via the `Run Autoreduce container` task.
 
-#### Port #### is already being used / not free
-The debugging uses 2 ports:
-- 5678 for the queue processor
-- 5679 for the web app
+If it fails, consult the error and the [Common Errors](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-%26-Docker#common-issues) at the bottom of this page. 
 
-If the container for either of those has not been killed properly it will not free the port. In this case just manually `docker kill` the one that is taken.
+You can rerun the container using the `Run Autoreduce container`. The instance remains open in a new shell which stays for the session, or until the container is closed/killed, and allows you direct access inside it.
 
-# Debugging preparations
-## Migrating the database
-Before being able to debug the Web App you need to migrate the database. This can be done by running the `Migrate database (with fixtures via setup.py)` task. This migrates the database and installs some fixtures (superuser, run statuses, etc) that make development a bit easier. When the command ends you will find a `sqlite3.db` file in the repository. This is where the database data is stored.
+## Migrate the credentials and database
+This can be done via running the `Migrate all` task from `autoreduce-frontend`. It will migrate the credentials and then the database.
+
+Both the credentials and the database file is migrated into `~/.autoreduce`, specifically `~/.autoreduce/credentials.ini` and `~/.autoreduce/dev/sqlite3.db`.
+
+### Migrating credentials only
+Run the `Migrate credentials` task.
+
+### Migrating the database with fixtures
+Run the `Migrate database (with fixtures)` task. This migrates the database and installs some fixtures (superuser, run statuses, etc) that make development a bit easier.
 
 ### Migrating a clean database
-In some cases you may want a clean database, without any fixtures (e.g. if you are cloning the production DB). For that the `Migrate database (clean via manage.py)` task can be run.
+In some cases you may want a clean database, without any fixtures (e.g. if you are cloning the production DB). For that the `Migrate database (clean)` task can be run.
 
 ### Resetting the database
-Because the whole database is stored in the `sqlite3.db` file, resetting everything is as simple as deleting or renaming the `sqlite3.db` file, and migrating again.
+Because the whole database is stored in the `sqlite3.db` file, resetting everything is as simple as deleting or renaming the `~/.autoreduce/dev/sqlite3.db` file, and migrating again.
 
 ## Starting ActiveMQ
-If you are planning on submitting any runs to be reduced you will need to also start the ActiveMQ instance with the task `Run ActiveMQ Docker`.
+If you are planning on submitting any runs to be reduced you will need to also start the ActiveMQ instance with the task `Start ActiveMQ Docker daemon`.
 
 If you are not sure - skip this step for now.
 
@@ -59,9 +55,8 @@ That's all you need - you are ready to start debugging. Go to the "Run and Debug
 Running and attaching the debugger is done via a different task for each part:
 - Queue Processor - `Queue Processor Docker Attach` launch task.
 - Web App - `Webapp Docker Attach` launch task.
-- `pytest` tests without Django - `pytest Docker Attach` launch task.
 - `pytest` tests with Django and Selenium:
-  - Manually start the `Selenium Docker` task. I couldn't find a way to reliably start this background task.
+  - Start the `Run Selenium Docker daemon` task.
   - Then run the `pytest django Docker Attach` launch task.
   - To debug visually: 
     - Open `config.json` and change the line `"run_headless": true`
@@ -93,3 +88,22 @@ Check that `WebApp/autoreduce_webapp/selenium_tests/config.json` is set to `"run
 
 ### Every other run shows up in queue processor output
 Check the output of `docker ps` - you may have some stray queue processor consumers connected that are processing the message before the one you are debugging gets to. ActiveMQ goes around in a round-robin style so you may be seeing every 2nd/3rd/etc runs depending on how many leftover consumers there are.
+
+### Common errors
+#### Container with name <....name...> already exists
+You need to delete the container with that name using:
+```
+docker rm <....name...>
+```
+
+#### Container with name <....name...> is already running
+```
+docker kill <....name...>
+```
+
+#### Port #### is already being used / not free
+The debugging uses 2 ports:
+- 5678 for the queue processor
+- 5679 for the web app
+
+If the container for either of those has not been killed properly it will not free the port. In this case just manually `docker kill` the one that is taken.
