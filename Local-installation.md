@@ -1,0 +1,1 @@
+Install locally in miniconda
