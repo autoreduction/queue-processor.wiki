@@ -1,12 +1,4 @@
-Before testing anything you will have to migrate the DB:
-```
-python autoreduce_webapp/manage.py migrate
-```
-
-and install the basic fixtures
-```
-python autoreduce_webapp/manage.py loaddata super_user_fixture status_fixture two_runs
-```
+Before testing anything you will have to migrate the DB with fixtures: Run the `Migrate database (with PR fixtures)` task, or have a look at the command it runs in `.vscode/tasks.json`
 
 ### Are you going to be submitting runs / reruns?
 
@@ -20,13 +12,13 @@ echo 'def main(in_f, out_d): print("Hello")' > ~/.autoreduce/dev/data-archive/ND
 
 ### Are you going to need the runs processed?
 
-You will need ActiveMQ running locally, so that the queue processor can connect to it. Check the `credentials.ini` and make sure all is pointing locally, you can just use the values from the `test_credentials.ini`. Check out [the VSCode task](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker#starting-activemq)
+You will need [ActiveMQ running locally](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker#starting-activemq), so that the queue processor can connect to it. Check the `~/.autoreduce/credentials.ini` and make sure all is pointing locally. You can rerun the `Migrate credentials` task to overwrite it with the defaults.
 
 
-Once you've got the DB & fixtures installed you can run the queue processor & Web App, by:
-- Going to `Run` tab (CTRL+SHIFT+D default keybind) in VSCode and starting the `Queue Listener` and then `Web app` - all you need to do afterwards is CTRL-click the `http://127.0.0.1:8000/` in the terminal
+Once you've got the DB & fixtures installed you can run the Queue Processor & Web App, by:
+- Going to `Run` tab (CTRL+SHIFT+D default keybind) in VSCode and start the `Queue Processor Docker Attach` and `Webapp Docker Attach` tasks - all you need to do afterwards is CTRL-click the `http://127.0.0.1:8000/` in the terminal
 
 if not using VSCode
 
-- Start QP with `python queue_processors/queue_processor/queue_listener.py` - this starts it without a daemon, so you will need a 2nd terminal for the webapp
-- Start webapp with `python WebApp/autoreduce_webapp/manage.py runserver`
+- Start QP with `python autoreduce_qp/queue_processor/queue_listener.py` - you will need a 2nd terminal for the webapp
+- Start webapp with `python autoreduce_frontend/manage.py runserver`
