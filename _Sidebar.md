@@ -1,75 +1,74 @@
 ## Home
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Project Information](https://github.com/ISISScientificComputing/autoreduce/wiki)
+- [Project Information](https://github.com/ISISScientificComputing/autoreduce/wiki)
+- [Development entrypoint](https://github.com/ISISScientificComputing/autoreduce/wiki/Development-entrypoint)
 
 ## Developers
 
 
 ### Setup
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Configure Your Environment**
+- [Just Use VSCode & Docker](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Just Use VSCode & Docker](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Local installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Local-installation)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Deployment on Nodes**
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Run Detection Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Testing the Run Detection](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [SSL Certificates](https://github.com/ISISScientificComputing/autoreduce/wiki/SSL-Certificates)
+- [Local installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Local-installation)
 
 ### Project
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Cloud Instances](https://github.com/ISISScientificComputing/autoreduce/wiki/Cloud-Instances)
+- [Cloud Instances](https://github.com/ISISScientificComputing/autoreduce/wiki/Cloud-Instances)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
+- [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
+- [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
+  - [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [WebApp](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-WebApp)
+  - [WebApp](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-WebApp)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Queues](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Queues)
+  - [Queues](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Queues)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Monitors)
+  - [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Monitors)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
+  - [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
 
 ### Testing
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Unit and System tests](https://github.com/ISISScientificComputing/autoreduce/wiki/Unit-and-System-tests)
+- [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
+- [Unit and System tests](https://github.com/ISISScientificComputing/autoreduce/wiki/Unit-and-System-tests)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
+- [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
+- [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
+  - [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
 
 ### Workflow & Best Practices
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Git workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
+- [Git workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Release workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
+- [Release workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
+- [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
+- [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
+- [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
 
 ### ISIS Specific
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
+- [Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Daily backup of reduce scripts](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
+- [Daily backup of reduce scripts](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
 
 ### [Outdated pages](https://github.com/ISISScientificComputing/autoreduce/wiki/Outdated-pages)
+
+- **Deployment on Nodes**
+
+  -  [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
+
+  -  [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
+
+  -  [Run Detection Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
+
+  -  [Testing the Run Detection](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
+
+  -  [SSL Certificates](https://github.com/ISISScientificComputing/autoreduce/wiki/SSL-Certificates)
