@@ -8,7 +8,7 @@
 
 ### Setup
 - [Just Use VSCode & Docker](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker)
-
+- [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
 - [Local installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Local-installation)
 
 ### Project
@@ -30,8 +30,6 @@
   - [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
 
 ### Testing
-
-- [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
 
 - [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 
