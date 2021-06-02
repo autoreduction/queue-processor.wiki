@@ -59,7 +59,7 @@ Running and attaching the debugger is done via a different task for each part:
   - Start the `Run Selenium Docker daemon` task.
   - Then run the `pytest django Docker Attach` launch task.
   - To debug visually: 
-    - Open `config.json` and change the line `"run_headless": true`
+    - Open `~/.autoreduce/config.json` and change the line `"run_headless": true`. If the file doesn't exist run the tests once first.
     - [Forward the port](https://code.visualstudio.com/docs/remote/ssh#_temporarily-forwarding-a-port) 7900 from VSCode
     - Go to http://localhost:7900, click `Connect` and the password is `secret`. Details on why this works can be found [in the Selenium Docker README](https://github.com/SeleniumHQ/docker-selenium#using-your-browser-no-vnc-client-is-needed)
 
