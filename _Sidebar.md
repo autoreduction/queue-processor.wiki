@@ -13,46 +13,30 @@
 
 ### Project
 
-- [Cloud Instances](https://github.com/ISISScientificComputing/autoreduce/wiki/Cloud-Instances)
-
 - [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
-
 - [Smoke Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-testing)
-
   - [General](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-General)
-
   - [WebApp](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-WebApp)
-
   - [Queues](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Queues)
-
   - [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Monitors)
-
   - [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
 
 ### Testing
-
 - [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
-
 - [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
-
   - [Diagnosing issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Diagnosing-Autoreduction)
 
 ### Workflow & Best Practices
 
 - [Git workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
-
 - [Release workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
-
 - [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
-
 - [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
-
 - [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
 
 ### ISIS Specific
 
 - [Ceph Permissions](https://github.com/ISISScientificComputing/autoreduce/wiki/Ceph-Permissions)
-
 - [Daily backup of reduce scripts](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
 
 ### [Outdated pages](https://github.com/ISISScientificComputing/autoreduce/wiki/Outdated-pages)
