@@ -33,8 +33,6 @@
 
 - [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
 
-- [Unit and System tests](https://github.com/ISISScientificComputing/autoreduce/wiki/Unit-and-System-tests)
-
 - [GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 
 - [Daily checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-checklist)
@@ -60,15 +58,3 @@
 - [Daily backup of reduce scripts](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
 
 ### [Outdated pages](https://github.com/ISISScientificComputing/autoreduce/wiki/Outdated-pages)
-
-- **Deployment on Nodes**
-
-  -  [Running Services](https://github.com/ISISScientificComputing/autoreduce/wiki/Running-Services)
-
-  -  [Adding new instrument](https://github.com/ISISScientificComputing/autoreduce/wiki/Adding-a-New-Instrument)
-
-  -  [Run Detection Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
-
-  -  [Testing the Run Detection](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
-
-  -  [SSL Certificates](https://github.com/ISISScientificComputing/autoreduce/wiki/SSL-Certificates)
