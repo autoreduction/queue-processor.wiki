@@ -1,7 +1,6 @@
 1. Get [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
 2. `git clone https://github.com/ISISScientificComputing/autoreduce-submod ar && cd ar` then `./runme.sh` which will checkout the submodules for you
 
-The recommended way of debugging is to use the Docker containers, for which you can move onto the next section. But if you want a local installation follow the [Local installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Local-installation) instructions.
 
 # VSCode extensions
 Go to the Extensions tab (Ctrl+Shift+X by default), there should be some recommended extensions from the workspace. The most important one you need is `pylance`, but checkout [the full extensions.json](https://github.com/ISISScientificComputing/autoreduce/blob/master/.vscode/extensions.json) if they are not recommended automatically.
