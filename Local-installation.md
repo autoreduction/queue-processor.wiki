@@ -6,7 +6,9 @@ First, it's recommended you install `virtualenv` or `miniconda` for easier envir
 3. Use the console scripts to:
     1. Migrate the credentials: `autoreduce-creds-migrate`
     1. Migrate the database: `autoreduce-webapp-manage migrate`
-    2. Run the server: `autoreduce-webapp-manage runserver`
+    1. Load the `autoreduce-webapp-manage loaddata super_user_fixture`
+        1. If the fixture is not found, provide a full path to the `autoreduce-frontend/autoreduce_frontend/autoreduce_webapp/fixtures/super_user_fixture.json` file. This is due to the fixtures not being packaged into `autoreduce-webapp`. A fix for this is tracked at [AR-1432](https://autoreduce.atlassian.net/browse/AR-1432)
+    1. Run the server: `autoreduce-webapp-manage runserver`
 4. By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 5. To run ActiveMQ look at the VSCode task and run the Docker image.
 
