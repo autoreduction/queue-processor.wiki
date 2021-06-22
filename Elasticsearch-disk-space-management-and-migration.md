@@ -22,8 +22,9 @@ https://github.com/ISISScientificComputing/autoreduce-documents/blob/master/on-c
 ### Changing the Elasticsearch path.data
 
 1. `service elasticsearch stop` - to stop the service. 
-
-If starting clean just go to N, else do the following to copy the data first:
-
 2. `mkdir /mnt/external/elasticsearch && rsync --info=progress2 -ah /var/lib/elasticsearch/ /mnt/external/elasticsearch`
-    - This will take 
+    - This will take a bit of time, for 75GB sized `/var/lib/elasticsearch` it took about 45mins at 25MB/s
+3. Open `/etc/elasticsearch/elasticsearch.yml` and look for the `path.data` config. Change the path to `/mnt/external/elasticsearch`
+4. `service elasticsearch start` - Start the service again
+
+If you don't copy over the data the `elasticsearch` will start as a fresh new installation - meaning there won't be any accounts in it and you'll have to generate the default accounts manually (`elastic`, `kibana_system`, etc). A guide for that can be found [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/security-minimal-setup.html#security-create-builtin-users). To avoid redeploying configurations make sure to use the same passwords as the ones stored in Keeper.
