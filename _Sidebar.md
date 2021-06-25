@@ -1,7 +1,6 @@
 ## Home
 
 - [Project Information](https://github.com/ISISScientificComputing/autoreduce/wiki)
-- [Development entrypoint](https://github.com/ISISScientificComputing/autoreduce/wiki/Development-entrypoint)
 
 ## Development
 - [Start Here (getting the code + installation)](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation))
