@@ -21,6 +21,29 @@ bash runme.sh  # which will checkout all the repositories
 4. Run the server with `autoreduce-webapp-manage runserver`
     - By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 
+# PR testing quickstart
+Before testing anything you make sure you have migrated the DB with fixtures: Run the `Migrate database (with PR fixtures)` task, or run `make migrate-with-fixtures` in `autoreduce-frontend/`
+
+### Are you going to be submitting runs / reruns?
+
+None of the rerun/configure new runs functionality is enabled without a `reduce.py` and `reduce_vars.py` for the instrument. With the test fixtures the instrument name is `TestInstrument`, and to make the required files with some sample code run:
+
+```
+mkdir -p ~/.autoreduce/dev/data-archive/NDXTestInstrument/user/scripts/autoreduction
+echo 'standard_vars = {"variable1":"value1"}' > ~/.autoreduce/dev/data-archive/NDXTestInstrument/user/scripts/autoreduction/reduce_vars.py
+echo 'def main(in_f, out_d): print("Hello")' > ~/.autoreduce/dev/data-archive/NDXTestInstrument/user/scripts/autoreduction/reduce.py
+```
+
+### Are you going to need the runs processed?
+
+You will need ActiveMQ running locally, so that the queue processor can connect to it. Check the `~/.autoreduce/credentials.ini` and make sure all is pointing locally. You can rerun the `Migrate credentials` task to overwrite it with the defaults.
+
+With `make`:
+- In `autoreduce/` run `make activemq` 
+
+With VSCode:
+- From the tasks run `Run ActiveMQ Docker daemon`
+
 # Using Mantid
 If you don't want to use the Docker container you have two approaches:
 - Using the system Python and installing Mantid following the relevant [installation instructions](https://download.mantidproject.org/)
@@ -28,9 +51,3 @@ If you don't want to use the Docker container you have two approaches:
 - Using a `conda` environment. Create a new environment based on either [scipp's mantid-framework](https://anaconda.org/scipp/mantid-framework), or [mantid's mantid-framework](https://anaconda.org/mantid/mantid-framework). I'd suggest using whichever is newer
   - Once you got Mantid installed just install the autoreduce packages into it, and it should be picked up. Note that you don't have access to any GUI features, including the easier workspace plotting.
 
-# Starting ActiveMQ
-With `make`:
-- In `autoreduce/` run `make activemq` 
-
-With VSCode:
-- From the tasks run `Run ActiveMQ Docker daemon`
