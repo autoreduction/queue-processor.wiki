@@ -1,7 +1,9 @@
 First, it's recommended you install [`virtualenv`](https://docs.python.org/3/library/venv.html), [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) or [`mamba`](https://github.com/mamba-org/mamba) for environment management.
 
 # Getting the code
-First get the code, the `autoreduce-workspace` repository contains all the relevant repositories, and will checkout them locally.
+The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
+
+It's recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ```
 git clone https://github.com/ISISScientificComputing/autoreduce-workspace ar
