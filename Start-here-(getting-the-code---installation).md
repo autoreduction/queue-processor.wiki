@@ -1,4 +1,6 @@
-First, it's recommended you install [`virtualenv`](https://docs.python.org/3/library/venv.html), [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) or [`mamba`](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
+First, it's recommended you install [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) or [`mamba`](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
+
+It's also possible to use [`virtualenv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`.
 
 # Getting the code
 The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
