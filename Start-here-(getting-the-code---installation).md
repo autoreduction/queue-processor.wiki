@@ -13,13 +13,10 @@ bash runme.sh  # which will checkout all the repositories
 
 # Installing Autoreduce
 1. Make a new environment
-2. `pip install autoreduce-frontend`
-3. Use the console scripts to:
-    1. Migrate the credentials: `autoreduce-creds-migrate`
-    1. Migrate the database: `autoreduce-webapp-manage migrate`
-    1. Load the `autoreduce-webapp-manage loaddata super_user_fixture`
-        1. If the fixture is not found, provide a full path to the `autoreduce-frontend/autoreduce_frontend/autoreduce_webapp/fixtures/super_user_fixture.json` file. This is due to the fixtures not being packaged into `autoreduce_frontend` pip package. A fix for this is tracked at [AR-1432](https://autoreduce.atlassian.net/browse/AR-1432)
-    1. Run the server: `autoreduce-webapp-manage runserver`
+2. Go into the folder where the repositories were checked out, and do `pip install -e autoreduce-frontend/`
+    - As the frontend is the top-most package and depends on the rest, this will download them from `pypi`(`pip`) and install them as dependencies.
+    - You can always uninstall any of the other packages, and install them with `pip install -e autoreduce-.../` for testing local changes
+3. Go into `autoreduce-frontend/` and run `make` - this will migrate the credentials into `~/.autoreduce/credentials.ini`, and create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
 4. By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 5. To run ActiveMQ look at the VSCode task and run the Docker image.
 
