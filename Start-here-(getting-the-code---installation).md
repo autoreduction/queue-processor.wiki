@@ -16,9 +16,10 @@ bash runme.sh  # which will checkout all the repositories
 2. Go into the folder where the repositories were checked out, and do `pip install -e autoreduce-frontend/`
     - As the frontend is the top-most package and depends on the rest, this will download them from `pypi`(`pip`) and install them as dependencies.
     - You can always uninstall any of the other packages, and install them with `pip install -e autoreduce-.../` for testing local changes
-3. Go into `autoreduce-frontend/` and run `make` - this will migrate the credentials into `~/.autoreduce/credentials.ini`, and create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
-4. By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
-5. To run ActiveMQ look at the VSCode task and run the Docker image.
+3. Go into `autoreduce-frontend/` and run `make`
+    - This will migrate the credentials into `~/.autoreduce/credentials.ini`, and create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
+4. Run the server with `autoreduce-webapp-manage runserver`
+    - By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 
 # Using Mantid
 If you don't want to use the Docker container you have two approaches:
