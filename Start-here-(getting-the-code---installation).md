@@ -27,3 +27,10 @@ If you don't want to use the Docker container you have two approaches:
   - Note: you likely won't be able to use a virtualenv as installing Mantid through the system package manager will use `/usr/bin/python3`. To use a virtualenv you will have to build Mantid from source
 - Using a `conda` environment. Create a new environment based on either [scipp's mantid-framework](https://anaconda.org/scipp/mantid-framework), or [mantid's mantid-framework](https://anaconda.org/mantid/mantid-framework). I'd suggest using whichever is newer
   - Once you got Mantid installed just install the autoreduce packages into it, and it should be picked up. Note that you don't have access to any GUI features, including the easier workspace plotting.
+
+# Starting ActiveMQ
+With `make`:
+- In `autoreduce/` run `make activemq` 
+
+With VSCode:
+- From the tasks run `Run ActiveMQ Docker daemon`
