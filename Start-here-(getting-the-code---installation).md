@@ -61,6 +61,7 @@ Once you've got the DB & fixtures installed you can run the Queue Processor & We
 
 if not using VSCode, and running from a terminal
 
+- Make sure to activate your environment
 - Start QP with `python autoreduce_qp/queue_processor/queue_listener.py` - you will need a 2nd terminal for the webapp
 - Start webapp with `python autoreduce_frontend/manage.py runserver`
 
