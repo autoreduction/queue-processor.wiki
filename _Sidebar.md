@@ -4,9 +4,9 @@
 - [Development entrypoint](https://github.com/ISISScientificComputing/autoreduce/wiki/Development-entrypoint)
 
 ## Development
+- [Start Here (getting the code + installation)](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation))
 - [Just Use VSCode & Docker](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker)
 - [PR testing quickstart](https://github.com/ISISScientificComputing/autoreduce/wiki/PR-testing-quickstart)
-- [Local installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Local-installation)
 - [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
 - [Testing with GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 
