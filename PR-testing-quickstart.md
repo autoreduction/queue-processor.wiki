@@ -12,7 +12,7 @@ echo 'def main(in_f, out_d): print("Hello")' > ~/.autoreduce/dev/data-archive/ND
 
 ### Are you going to need the runs processed?
 
-You will need [ActiveMQ running locally](https://github.com/ISISScientificComputing/autoreduce/wiki/Just-Use-VSCode-&-Docker#starting-activemq), so that the queue processor can connect to it. Check the `~/.autoreduce/credentials.ini` and make sure all is pointing locally. You can rerun the `Migrate credentials` task to overwrite it with the defaults.
+You will need [ActiveMQ running locally](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation)#starting-activemq), so that the queue processor can connect to it. Check the `~/.autoreduce/credentials.ini` and make sure all is pointing locally. You can rerun the `Migrate credentials` task to overwrite it with the defaults.
 
 
 Once you've got the DB & fixtures installed you can run the Queue Processor & Web App, by:
