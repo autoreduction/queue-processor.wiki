@@ -1,5 +1,14 @@
 First, it's recommended you install [`virtualenv`](https://docs.python.org/3/library/venv.html), [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) or [`mamba`](https://github.com/mamba-org/mamba) for environment management.
 
+# Getting the code
+First get the code, the `autoreduce-workspace` repository contains all the relevant repositories, and will checkout them locally.
+
+```
+git clone https://github.com/ISISScientificComputing/autoreduce-workspace ar
+cd ar
+bash runme.sh  # which will checkout all the repositories
+```
+
 # Installing Autoreduce
 1. Make a new environment
 2. `pip install autoreduce-frontend`
