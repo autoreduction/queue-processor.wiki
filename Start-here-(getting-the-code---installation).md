@@ -26,6 +26,12 @@ Before testing anything you make sure you have migrated the DB with fixtures: Ru
 
 Running the webapp is enough to test simple UI changes.
 
+### Migrating a clean database
+In some cases you may want a clean database, without any fixtures (e.g. if you are cloning the production DB). For that the VSCode task `Migrate database (clean)` or `make migrate` can be run.
+
+### Resetting the database
+Because the whole database is stored in the `sqlite3.db` file, resetting everything is as simple as deleting or renaming the `~/.autoreduce/dev/sqlite3.db` file, and migrating again.
+
 ### Are you going to be submitting runs / reruns?
 
 None of the rerun/configure new runs functionality is enabled without a `reduce.py` and `reduce_vars.py` for the instrument. With the test fixtures the instrument name is `TestInstrument`, and to make the required files with some sample code run:
