@@ -1,4 +1,4 @@
-First, it's recommended you install `virtualenv` or `miniconda` for easier environment management. If you plan on also using Mantid it becomes a bit more complicated, and it's recommended you use the Docker image instead of trying to get it to work.
+First, it's recommended you install [`virtualenv`](https://docs.python.org/3/library/venv.html) or [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) for environment management. If you plan on also using Mantid it's recommended you use the Docker image instead.
 
 # Installing Autoreduce
 1. Make a new environment
