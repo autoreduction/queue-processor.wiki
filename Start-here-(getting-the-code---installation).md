@@ -24,6 +24,8 @@ bash runme.sh  # which will checkout all the repositories
 # PR testing quickstart
 Before testing anything you make sure you have migrated the DB with fixtures: Run the `Migrate database (with PR fixtures)` task, or run `make migrate-with-fixtures` in `autoreduce-frontend/`
 
+Running the webapp is enough to test simple UI changes.
+
 ### Are you going to be submitting runs / reruns?
 
 None of the rerun/configure new runs functionality is enabled without a `reduce.py` and `reduce_vars.py` for the instrument. With the test fixtures the instrument name is `TestInstrument`, and to make the required files with some sample code run:
@@ -44,10 +46,20 @@ With `make`:
 With VSCode:
 - From the tasks run `Run ActiveMQ Docker daemon`
 
+---
+
+Once you've got the DB & fixtures installed you can run the Queue Processor & Web App, by:
+- Going to `Run & Debug` tab (CTRL+SHIFT+D default keybind) in VSCode and start the `Run queue processor` and `Run webapp` tasks - all you need to do afterwards is CTRL-click the `http://127.0.0.1:8000/` in the terminal
+
+if not using VSCode, and running from a terminal
+
+- Start QP with `python autoreduce_qp/queue_processor/queue_listener.py` - you will need a 2nd terminal for the webapp
+- Start webapp with `python autoreduce_frontend/manage.py runserver`
+
 # Using Mantid
 If you don't want to use the Docker container you have two approaches:
 - Using the system Python and installing Mantid following the relevant [installation instructions](https://download.mantidproject.org/)
-  - Note: you likely won't be able to use a virtualenv as installing Mantid through the system package manager will use `/usr/bin/python3`. To use a virtualenv you will have to build Mantid from source
+  - Note: you won't be able to use a virtualenv as installing Mantid through the system package manager will use `/usr/bin/python3`. To use a virtualenv you will have to build Mantid from source
 - Using a `conda` environment. Create a new environment based on either [scipp's mantid-framework](https://anaconda.org/scipp/mantid-framework), or [mantid's mantid-framework](https://anaconda.org/mantid/mantid-framework). I'd suggest using whichever is newer
   - Once you got Mantid installed just install the autoreduce packages into it, and it should be picked up. Note that you don't have access to any GUI features, including the easier workspace plotting.
 
