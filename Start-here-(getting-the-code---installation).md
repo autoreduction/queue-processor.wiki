@@ -26,7 +26,7 @@ bash runme.sh  # which will checkout all the repositories
 # PR testing quickstart
 Before testing anything you make sure you have migrated the DB with fixtures: Run the `Migrate database (with PR fixtures)` task, or run `make migrate-with-fixtures` in `autoreduce-frontend/`
 
-Running the webapp is enough to test simple UI changes.
+Running the webapp is enough to test simple UI changes and webapp only features. For bigger features that require interaction with the backend, e.g. reductions, reruns, you'll have to run ActiveMQ and the Queue Processor.
 
 ### Migrating a clean database
 In some cases you may want a clean database, without any fixtures (e.g. if you are cloning the production DB). For that the VSCode task `Migrate database (clean)` or `make migrate` can be run.
