@@ -1,5 +1,15 @@
 When creating an issue keep to following in mind:
 
+### Jira issues
+We have moved away from Github Issues and are now using [Jira Issues](https://autoreduce.atlassian.net/jira/software/projects/AR) to track the work on the project.
+
+### Type
+In Jira there are multiple issue types to help categorize the work, try to choose the one that is most relevant. If it's not captured in the types, a new one can be created.
+
+![Jira issues](https://user-images.githubusercontent.com/9135965/123972449-c48e5380-d9b2-11eb-9d39-433a2cce1b1e.png)
+
+Each issue has a description in Jira as to what it should be used for.
+
 ### Size
 It's important that an issue should encapsulate a single change to the project. If issues are consistently too small, then too much time is required by other developers to continually test small changes as well as taking up time on the build servers. If an issue is too large then it becomes very difficult for other developers to test. A judgement of size should normally be done when creating an issue, however if when resolving an issue you find that the issue is becoming too large, then split the issue up into more manageable sub issues.
 * ✔️ **Add unit tests for a one class** - _isolated change and easy to test - should only change one file_
