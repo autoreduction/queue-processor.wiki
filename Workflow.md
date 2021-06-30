@@ -5,9 +5,9 @@ Git workflow for any development, and further below extra steps required for mer
 When developing with the autoreduction code base, be sure to follow these steps:
 1. Create a new [issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues), or find an existing issue, and assign yourself to it
 2. `git checkout master` and `git fetch -p` then `git pull` recent changes to ensure your local is up to date.
-3. Create a branch from master called `short-description-AR-<JIRA issue number>` e.g. `git checkout -b implement-validation-AR-1234`
+3. Create a branch from master called `<Jira-issue-number>-short-description-AR-<JIRA issue number>` e.g. `git checkout -b 1234-implement-validation-AR-1234`
   - The `AR-<JIRA issue number>` is necessary for Jira to associate the branch with the issue
-  - You can also do `<Jira-issue-number>-short-description-AR-<JIRA issue number>` e.g. `git checkout -b 1234-implement-validation-AR-1234` for easier auto-completion
+  - You can also do just `short-description-AR-<JIRA issue number>` e.g. `git checkout -b implement-validation-AR-1234`, but having the issue number at the front allows for easier auto-completion
 4. Push your work up regularly to your feature branch to ensure you don't lose any progress
 5. Make use of `git commit -a` to amend commits when appropriate (this helps to keep the git history clean and understandable)
 6. Once you are happy with your changes, create a [pull request](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
