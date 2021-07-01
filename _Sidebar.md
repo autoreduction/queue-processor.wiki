@@ -11,10 +11,10 @@
 ### Workflow & Best Practices
 
 - [Git workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
-- [Release workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
 - [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 - [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
 - [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
+- [Release workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
 
 ### Incident mitigation workflows
 - [Elasticsearch disk space management and migration
