@@ -34,7 +34,7 @@ Issues should be written with enough detail so that anyone can resolve them with
 It won't be possible to give all of this detail for all issues, but we should aim to give as much information as possible
 
 ### Labels
-The correct labels should be added to an issue to ensure that it has the correct meta data attached. You can read more about labels [here](https://github.com/ISISScientificComputing/autoreduce/wiki/Labels)
+Labels are used on issues to clarify their scope, specify relevant repository, and group them. It is helpful to put which repository _the issue creator_ thinks issue is relevant to by labelling it e.g. `autoreduce-frontend` for a front-end issue, `autoreduce-db` for a database issue, etc. An issue may be relevant to more than one repository, and story issues usually will have multiple of those labels.
 
 ### Assignment
 * You don't have to assign an issue to yourself when you create it!
