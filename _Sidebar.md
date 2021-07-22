@@ -7,6 +7,7 @@
 - [Debugging with VSCode](https://github.com/ISISScientificComputing/autoreduce/wiki/Debugging-with-VSCode)
 - [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
 - [Testing with GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
+- [Connecting from Windows to Ubuntu](https://github.com/ISISScientificComputing/autoreduce/wiki/Connecting-a-Windows-Device-to-a-Remote-Ubuntu-Device)
 
 ### Workflow & Best Practices
 
