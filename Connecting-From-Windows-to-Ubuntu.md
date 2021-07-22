@@ -21,4 +21,4 @@
 6. Open the drop-down menu again but this time select "Connect Current Window to Host".
 7. Select the available IP address.
 8. An integrated terminal should open within VSC which is connecting to the Ubuntu device. Enter you password like before when prompted.
-9. From here follow the steps for the [Auto-reduction code installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation)).
+9. From here follow the steps for the [Autoreduction code installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation)).
