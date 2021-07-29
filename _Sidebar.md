@@ -16,6 +16,7 @@
 - [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
 - [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
 - [Release workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Releases)
+- [Deploying production](https://github.com/ISISScientificComputing/autoreduce/wiki/Deploying-production)
 
 ### Incident mitigation workflows
 - [Elasticsearch disk space management and migration
