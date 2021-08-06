@@ -57,7 +57,7 @@ With VSCode:
 ---
 
 Once you've got the DB & fixtures installed you can run the Queue Processor & Web App, by:
-- Going to `Run & Debug` tab (CTRL+SHIFT+D default keybind) in VSCode and start the `Run queue processor` and `Run webapp` tasks - all you need to do afterwards is CTRL-click the `http://127.0.0.1:8000/` in the terminal
+- Going to `Run & Debug` tab (CTRL+SHIFT+D default keybind) in VSCode and start the `Run queue listener` and `Run webapp` tasks - all you need to do afterwards is CTRL-click the `http://127.0.0.1:8000/` in the terminal
 
 if not using VSCode, and running from a terminal
 
