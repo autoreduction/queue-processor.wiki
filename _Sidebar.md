@@ -5,6 +5,7 @@
 ## Development
 - [Start Here (getting the code + installation)](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation))
 - [Debugging with VSCode](https://github.com/ISISScientificComputing/autoreduce/wiki/Debugging-with-VSCode)
+- [Common Development Errors](https://github.com/ISISScientificComputing/autoreduce/wiki/Common-Development-Errors)
 - [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
 - [Testing with GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 - [Connecting From Windows to Ubuntu](https://github.com/ISISScientificComputing/autoreduce/wiki/Connecting-From-Windows-to-Ubuntu)
