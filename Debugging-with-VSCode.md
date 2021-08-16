@@ -35,20 +35,4 @@ debugpy.breakpoint()
 4. You should now be able to step through the whole reduction, including going into the `reduce.py` script
 
 ## Common issues
-### There's nothing at http://localhost:7900
-You need to manually port forward 7900 in VSCode.
-
-### I don't see the browser after going to http://localhost:7900
-Check that `WebApp/autoreduce_webapp/selenium_tests/config.json` is set to `"run_headless": false`. This should not be committed or it will break the unit tests.
-
-### Every 2nd/3rd/etc run shows up in queue processor output
-Check the output of `docker ps` - you may have some stray queue processor consumers connected that are processing the message before the one you are debugging gets to. ActiveMQ goes around in a round-robin style so you may be seeing every 2nd/3rd/etc runs depending on how many leftover consumers there are.
-
-### Common errors
-
-#### Port #### is already being used / not free
-The debugging uses 2 ports:
-- 5678 for the queue processor
-- 5679 for the web app
-
-If the container for either of those has not been killed properly it will not free the port. In this case just manually `docker kill` the one that is taken.
+Check the page https://github.com/ISISScientificComputing/autoreduce/wiki/Common-Development-Errors
