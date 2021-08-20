@@ -24,10 +24,11 @@ bash runme.sh  # which will checkout all the repositories
     - By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 
 # Development / testing packages
-These are now shared among the repositories and can be installed in the Python environment with:
+Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. selenium). To install them all run:
 
 ```
 pip install -r autoreduce-actions/requirements.txt
+pip install -r autoreduce-frontend/requirements.txt
 ```
 
 Note you'll have to be in the `ar` directory, containing the repositories.
