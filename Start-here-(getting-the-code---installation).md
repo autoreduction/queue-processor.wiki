@@ -23,6 +23,15 @@ bash runme.sh  # which will checkout all the repositories
 4. Run the server with `autoreduce-webapp-manage runserver`
     - By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 
+# Development / testing packages
+These are now shared among the repositories and can be installed in the Python environment with:
+
+```
+pip install -r autoreduce-actions/requirements.txt
+```
+
+Note you'll have to be in the `ar` directory, containing the repositories.
+
 # PR testing quickstart
 Before testing anything you make sure you have migrated the DB with fixtures: Run the `Migrate database (with PR fixtures)` task, or run `make migrate-with-fixtures` in `autoreduce-frontend/`
 
