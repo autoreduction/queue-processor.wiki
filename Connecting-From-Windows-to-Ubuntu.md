@@ -18,7 +18,7 @@
 3. Once installed, a green box should appear at the bottom left of the window.
 4. Click the green box and select "Open SSH Configuration File" from the drop-down menu.
 5. Select the config file in `.ssh`.
-6. Open the drop-down menu again but this time select "Connect Current Window to Host".
+6. Click the green box but this time select "Connect Current Window to Host" from the drop-down menu.
 7. Select the available IP address.
 8. An integrated terminal should open within VSC which is connecting to the Ubuntu machine. Enter you password like before when prompted.
 9. From here follow the steps for the [Autoreduction code installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation)).
