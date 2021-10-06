@@ -1,7 +1,7 @@
 ## Generating Keys
 1. Open a terminal. Can do this by pressing `⊞ Win`+`R` and then entering `cmd` in the dialogue box.
 2. Enter `ssh-keygen` in the terminal. This will create a new authentication key pair for SSH.
-3. The terminal will ask for a file name; supply any name and password.
+3. The terminal will prompt you for a file name and password.
 4. There should now be a public key and private key in `C:\Users\[Username]`.
 5. Create a `.ssh` folder in `C:\Users\[Username]` if one does not already exist.
 6. Move both key files into `.ssh`.
