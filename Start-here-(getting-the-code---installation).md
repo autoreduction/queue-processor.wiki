@@ -14,10 +14,19 @@ bash runme.sh  # which will checkout all the repositories
 ```
 
 # Installing Autoreduce
-1. Make a new environment
-2. Go into the folder where the repositories were checked out, and do `pip install -e autoreduce-frontend/`
-    - As the frontend is the top-most package and depends on the rest, this will download them from `pypi`(`pip`) and install them as dependencies.
-    - You can always uninstall any of the other packages, and install them with `pip install -e autoreduce-.../` for testing local changes
+1. Make a new environment Python environment via `virtualenv`, `venv` or `conda/mamba`, or any other virtual environment source
+2. Go into the folder where the repositories were checked out, and install them as editable:
+```
+pip install -e autoreduce-utils
+pip install -e autoreduce-db
+pip install -e autoreduce-scripts
+pip install -e autoreduce-rest-api
+pip install -e autoreduce
+pip install -e autoreduce-frontend
+
+```
+    - Installing them as editable (`-e`) means you can test development changes without re-publishing the base packages and reinstalling them.
+    - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see the start of [PR Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#pr-testing-quickstart)
 3. Go into `autoreduce-frontend/` and run `make`
     - This will migrate the credentials into `~/.autoreduce/credentials.ini`, and create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
 4. Run the server with `autoreduce-webapp-manage runserver`
@@ -34,6 +43,11 @@ pip install -r autoreduce-frontend/requirements.txt
 Note you'll have to be in the `ar` directory, containing the repositories.
 
 # PR testing quickstart
+## Avoid breaking your current work!
+To avoid headaches it's advised to do PR testing in another clone of the repositories installed in another virtual env. Essentially repeat [Getting the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#getting-the-code) and [Installing Autoreduce](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#installing-autoreduce), but in a different folder!
+
+-----
+
 Before testing anything you make sure you have migrated the DB with fixtures: Run the `Migrate database (with PR fixtures)` task, or run `make migrate-with-fixtures` in `autoreduce-frontend/`
 
 Running the webapp is enough to test simple UI changes and webapp only features. For bigger features that require interaction with the backend, e.g. reductions, reruns, you'll have to run ActiveMQ and the Queue Processor.
