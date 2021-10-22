@@ -20,12 +20,13 @@ bash runme.sh  # which will checkout all the repositories
     - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see the start of [PR Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#pr-testing-quickstart)
 
 ```
-pip install -e autoreduce-utils
-pip install -e autoreduce-db
-pip install -e autoreduce-scripts
+
+pip install -e autoreduce-frontend
 pip install -e autoreduce-rest-api
 pip install -e autoreduce
-pip install -e autoreduce-frontend
+pip install -e autoreduce-scripts
+pip install -e autoreduce-db
+pip install -e autoreduce-utils
 ```
 
 
