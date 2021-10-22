@@ -8,8 +8,8 @@ The `autoreduce-workspace` repository contains a helper script to checkout all o
 It's recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ```
-git clone https://github.com/ISISScientificComputing/autoreduce-workspace ar
-cd ar
+git clone https://github.com/ISISScientificComputing/autoreduce-workspace
+cd autoreduce-workspace
 bash runme.sh  # which will checkout all the repositories
 ```
 
@@ -42,7 +42,7 @@ pip install -r autoreduce-actions/requirements.txt
 pip install -r autoreduce-frontend/requirements.txt
 ```
 
-Note you'll have to be in the `ar` directory, containing the repositories.
+Note you'll have to be in the `autoreduce-workspace` directory, containing the repositories.
 
 # PR testing quickstart
 ## Avoid breaking your current work!
