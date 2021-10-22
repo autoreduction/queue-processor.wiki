@@ -20,7 +20,6 @@ bash runme.sh  # which will checkout all the repositories
     - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see the start of [PR Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#pr-testing-quickstart)
 
 ```
-
 pip install -e autoreduce-frontend
 pip install -e autoreduce-rest-api
 pip install -e autoreduce
@@ -29,6 +28,15 @@ pip install -e autoreduce-db
 pip install -e autoreduce-utils
 ```
 
+3. To check that all have been installed as editable run `pip freeze | grep auto` and check that the lines look similar to:
+```
+-e git+https://github.com/ISISScientificComputing/autoreduce-db@7a11d1ee210836f1b358baf727ef52ccec7882b4#egg=autoreduce_db
+-e git+https://github.com/ISISScientificComputing/autoreduce-frontend@1606644e35b2650b821e1b19dc429c01a1cd9dc9#egg=autoreduce_frontend
+-e git+https://github.com/ISISScientificComputing/autoreduce@bef2219813cfcb8c08352f9be10f67625e66e42b#egg=autoreduce_qp
+-e git+https://github.com/ISISScientificComputing/autoreduce-rest-api@b432701242a575e96f1804bdc00178723e1d1261#egg=autoreduce_rest_api
+-e git+https://github.com/ISISScientificComputing/autoreduce-scripts@734ba68b576a968fb250d5f8fa8e793dcea9b2dc#egg=autoreduce_scripts
+-e git+https://github.com/ISISScientificComputing/autoreduce-utils@3499829d90822e545c5834d953fcb96c9de2055a#egg=autoreduce_utils
+```
 
 3. Go into `autoreduce-frontend/` and run `make`
     - This will migrate the credentials into `~/.autoreduce/credentials.ini`, and create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
