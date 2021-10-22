@@ -16,7 +16,7 @@ You need to manually port forward 7900 in VSCode.
 ----
 
 ### I don't see the browser after going to http://localhost:7900
-Check that `WebApp/autoreduce_webapp/selenium_tests/config.json` is set to `"run_headless": false`. This should not be committed or it will break the unit tests.
+Check that `~/.autoreduce/selenium_tests/config.json` is set to `"run_headless": false`. This should not be committed or it will break the unit tests.
 
 ----
 
