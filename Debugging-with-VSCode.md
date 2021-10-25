@@ -1,7 +1,7 @@
 # Running the debugging
 Go to the "Run and Debug" tab next (Ctrl + Shift + D by default):
 
-![image](https://user-images.githubusercontent.com/9135965/115738897-624b1e00-a385-11eb-8827-792e516c67c1.png)
+![image](https://user-images.githubusercontent.com/9135965/138666605-f0176dd9-c400-46ee-9dc7-fe8a1ac09fa9.png)
 
 Running and attaching the debugger is done via a different task for each part:
 - Queue Processor - `Run queue processor` launch task. If you see connection error, you have to [start ActiveMQ](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation)#are-you-going-to-need-the-runs-processed)
