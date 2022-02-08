@@ -3,7 +3,7 @@
 - [Project Information](https://github.com/ISISScientificComputing/autoreduce/wiki)
 
 ## Development
-- [Start Here (getting the code + installation)](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation))
+- [Start Here (getting the code + installation)](https://github.com/autoreduction/autoreduce/wiki/Start-here-(getting-the-code-installation))
 - [Debugging with VSCode](https://github.com/ISISScientificComputing/autoreduce/wiki/Debugging-with-VSCode)
 - [Common Development Errors](https://github.com/ISISScientificComputing/autoreduce/wiki/Common-Development-Errors)
 - [Pre-Cycle Checklist](https://github.com/ISISScientificComputing/autoreduce/wiki/Pre-Cycle-Checklist)
