@@ -42,7 +42,6 @@ pip install -e autoreduce-utils
 Run 'direnv' to see if it is installed already. If you receive a message similar to "command not known", you will need to install it by running:
 ```
 curl -sfL https://direnv.net/install.sh | bash
-chmod +x direnv
 ```
 Then add the following line at the end of the `~/.bashrc` file
 ```
