@@ -38,9 +38,21 @@ pip install -e autoreduce-utils
 -e git+https://github.com/ISISScientificComputing/autoreduce-utils@3499829d90822e545c5834d953fcb96c9de2055a#egg=autoreduce_utils
 ```
 
-3. Go into `autoreduce-frontend/` and run `make`
-    - This will migrate the credentials into `~/.autoreduce/credentials.ini`, and create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
-4. Run the server with `autoreduce-webapp-manage runserver`
+4. Development of Autoreduce uses [`direnv`](https://direnv.net/) for environmental variables. These variables populate the application with development variables.
+Run 'direnv' to see if it is installed already. If you receive a message similar to "command not known", you will need to install it by running:
+```
+curl -sfL https://direnv.net/install.sh | bash
+chmod +x direnv
+sudo mv direnv /usr/local/bin
+```
+Then add the following line at the end of the `~/.bashrc` file
+```
+eval "$(direnv hook bash)"
+```
+
+5. Go into `autoreduce-frontend/` and run `make`
+    - This will migrate create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
+6. Run the server with `autoreduce-webapp-manage runserver`
     - By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 
 # Development / testing packages
