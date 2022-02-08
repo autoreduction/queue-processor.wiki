@@ -43,12 +43,12 @@ Run 'direnv' to see if it is installed already. If you receive a message similar
 ```
 curl -sfL https://direnv.net/install.sh | bash
 chmod +x direnv
-sudo mv direnv /usr/local/bin
 ```
 Then add the following line at the end of the `~/.bashrc` file
 ```
 eval "$(direnv hook bash)"
 ```
+Restart your shell.
 Finally, in the autoreduce-workspace root folder, run 
 ```
 direnv allow
