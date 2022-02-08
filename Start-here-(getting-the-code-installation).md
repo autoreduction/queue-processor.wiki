@@ -49,6 +49,10 @@ Then add the following line at the end of the `~/.bashrc` file
 ```
 eval "$(direnv hook bash)"
 ```
+Finally, in the autoreduce-workspace root folder, run 
+```
+direnv allow
+```
 
 5. Go into `autoreduce-frontend/` and run `make`
     - This will migrate create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
