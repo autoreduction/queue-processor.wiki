@@ -1,6 +1,6 @@
 First, it's recommended you install [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) or [`mamba`](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
 
-It's also possible to use [`virtualenv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`. For a quick miniconda installation [check here](https://github.com/ISISScientificComputing/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly)
+It's also possible to use [`virtualenv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`. For a quick miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly)
 
 # Getting the code
 The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
@@ -8,7 +8,7 @@ The `autoreduce-workspace` repository contains a helper script to checkout all o
 It's recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ```
-git clone https://github.com/ISISScientificComputing/autoreduce-workspace
+git clone https://github.com/autoreduction/autoreduce-workspace
 cd autoreduce-workspace
 bash runme.sh  # which will checkout all the repositories
 ```
@@ -30,12 +30,12 @@ pip install -e autoreduce-utils
 
 3. To check that all have been installed as editable run `pip freeze | grep auto` and check that the lines look similar to:
 ```
--e git+https://github.com/ISISScientificComputing/autoreduce-db@7a11d1ee210836f1b358baf727ef52ccec7882b4#egg=autoreduce_db
--e git+https://github.com/ISISScientificComputing/autoreduce-frontend@1606644e35b2650b821e1b19dc429c01a1cd9dc9#egg=autoreduce_frontend
--e git+https://github.com/ISISScientificComputing/autoreduce@bef2219813cfcb8c08352f9be10f67625e66e42b#egg=autoreduce_qp
--e git+https://github.com/ISISScientificComputing/autoreduce-rest-api@b432701242a575e96f1804bdc00178723e1d1261#egg=autoreduce_rest_api
--e git+https://github.com/ISISScientificComputing/autoreduce-scripts@734ba68b576a968fb250d5f8fa8e793dcea9b2dc#egg=autoreduce_scripts
--e git+https://github.com/ISISScientificComputing/autoreduce-utils@3499829d90822e545c5834d953fcb96c9de2055a#egg=autoreduce_utils
+-e git+https://github.com/autoreduction/autoreduce-db@7a11d1ee210836f1b358baf727ef52ccec7882b4#egg=autoreduce_db
+-e git+https://github.com/autoreduction/autoreduce-frontend@1606644e35b2650b821e1b19dc429c01a1cd9dc9#egg=autoreduce_frontend
+-e git+https://github.com/autoreduction/autoreduce@bef2219813cfcb8c08352f9be10f67625e66e42b#egg=autoreduce_qp
+-e git+https://github.com/autoreduction/autoreduce-rest-api@b432701242a575e96f1804bdc00178723e1d1261#egg=autoreduce_rest_api
+-e git+https://github.com/autoreduction/autoreduce-scripts@734ba68b576a968fb250d5f8fa8e793dcea9b2dc#egg=autoreduce_scripts
+-e git+https://github.com/autoreduction/autoreduce-utils@3499829d90822e545c5834d953fcb96c9de2055a#egg=autoreduce_utils
 ```
 
 4. Development of Autoreduce uses [`direnv`](https://direnv.net/) for environmental variables. These variables populate the application with development variables.
@@ -96,23 +96,23 @@ echo 'def main(input_file, output_dir): print("Hello")' > ~/.autoreduce/dev/data
 
 ### Are you going to need the runs processed?
 
-You will need ActiveMQ running locally, so that the queue processor can connect to it. Check the `~/.autoreduce/credentials.ini` and make sure all is pointing locally. You can rerun the `Migrate credentials` task to overwrite it with the defaults.
+You will need the Kafka broker running locally, so that the producer & consumer can connect to it. Environmental variables are used for credentials.
 
 With `make`:
-- In `autoreduce/` run `make activemq` 
+- In `autoreduce/` run `make kafka` 
 
 With VSCode:
-- From the tasks run `Run ActiveMQ Docker daemon`
+- From the tasks run `Run Kafka Docker daemon`
 
 ---
 
 Once you've got the DB & fixtures installed you can run the Queue Processor & Web App, by:
-- Going to `Run & Debug` tab (CTRL+SHIFT+D default keybind) in VSCode and start the `Run queue listener` and `Run webapp` tasks - all you need to do afterwards is CTRL-click the `http://127.0.0.1:8000/` in the terminal
+- Going to `Run & Debug` tab (CTRL+SHIFT+D default keybind) in VSCode and start the `Run Kafka Consumer` and `Run webapp` tasks - all you need to do afterwards is CTRL-click the `http://127.0.0.1:8000/` in the terminal
 
 if not using VSCode, and running from a terminal
 
 - Make sure to activate your environment
-- Start QP with `python autoreduce_qp/queue_processor/queue_listener.py` - you will need a 2nd terminal for the webapp
+- Start QP with `python autoreduce_qp/queue_processor/confluent_consumer.py` - you will need a 2nd terminal for the webapp
 - Start webapp with `python autoreduce_frontend/manage.py runserver`
 
 # Using Mantid
