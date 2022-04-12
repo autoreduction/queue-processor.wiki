@@ -1,6 +1,4 @@
-Follow these steps to begin development through Windows.
-
-## Generating keys
+## Generate keys
 1. Open a terminal. Can do this by pressing `⊞ Win`+`R` and then entering `cmd` in the dialogue box.
 2. Enter `ssh-keygen` in the terminal. This will create a new authentication key pair for SSH.
 3. The terminal will prompt you for a file name and password.
@@ -8,7 +6,7 @@ Follow these steps to begin development through Windows.
 5. If one does not already exist, create a `.ssh` folder in `C:\Users\[Username]` and move both key files in.
 6. Store public key on remote cloud instance and obtain IP address.
 
-## SSHing in
+## SSH in
 1. Connect to the STFC VPN.
 2. Enter `ssh [FED-ID]@[IP address]` in the terminal followed by your FED-ID password when prompted.
 3. Once connected, a config file should be added to the `.ssh` folder. Disconnect from the remote cloud instance for now by closing the terminal.
