@@ -7,7 +7,7 @@ Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environm
 Install [Docker](https://docs.docker.com/get-docker) for containerisation.
 
 ## Get the code
-Enter the following in a terminal:
+Run the following:
 ```
 git clone https://github.com/autoreduction/autoreduce-workspace
 cd autoreduce-workspace
@@ -15,12 +15,11 @@ bash runme.sh  # will checkout all the repositories
 ```
 It is recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
-## Installing Autoreduction
+## Install Autoreduction
 1. Make a new environment Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
 2. Go into the folder where the repositories were checked out, and install them as editable:
     - Installing them as editable (`-e`) means you can test development changes without re-publishing the base packages and reinstalling them.
     - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart).
-
 ```
 pip install -e autoreduce-frontend
 pip install -e autoreduce-rest-api
@@ -29,8 +28,7 @@ pip install -e autoreduce-scripts
 pip install -e autoreduce-db
 pip install -e autoreduce-utils
 ```
-
-3. To check that all have been installed as editable run `pip freeze | grep auto` and check that the lines look similar to:
+3. To check all repositories have been installed as editable, run `pip freeze | grep auto` and compare with the following:
 ```
 -e git+https://github.com/autoreduction/autoreduce-db@7a11d1ee210836f1b358baf727ef52ccec7882b4#egg=autoreduce_db
 -e git+https://github.com/autoreduction/autoreduce-frontend@1606644e35b2650b821e1b19dc429c01a1cd9dc9#egg=autoreduce_frontend
