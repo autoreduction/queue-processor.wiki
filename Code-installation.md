@@ -64,7 +64,7 @@ pip install -r autoreduce-frontend/requirements.txt
 
 ## PR testing quickstart
 ### Avoid breaking your current work!
-To avoid headaches it is advised to do PR testing in another clone of the repositories installed in another virtual env. Essentially repeat [Getting the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#Get-the-code) and [Installing Autoreduce](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#installing-autoreduce), but in a different folder!
+To avoid headaches it is advised to do PR testing in another clone of the repositories installed in a different virtual environment. Essentially, repeat [Getting the Code](https://github.com/autoreduction/autoreduce/wiki/Code-installation#get-the-code) and [installing Autoreduction](https://github.com/autoreduction/autoreduce/wiki/Code-installation#install-autoreduce), but in a different folder!
 
 -----
 
