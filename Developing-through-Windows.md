@@ -21,4 +21,4 @@
 7. Click the box again but this time select "Connect Current Window to Host" from the drop-down menu.
 8. Select the available IP address.
 9. An integrated terminal should open and attempt to connect to the remote cloud instance. Enter the password like before when prompted.
-10. From here follow the steps for the [Code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
+10. From here follow the steps of the [code installation guide](https://github.com/autoreduction/autoreduce/wiki/Code-installation#getting-the-code).
