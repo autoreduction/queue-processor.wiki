@@ -1,5 +1,5 @@
 ## Run the debugger
-Go to the "Run and Debug" tab next (Ctrl + Shift + D by default):
+Go to the "Run and Debug" tab (`Ctrl`+`Shift`+`D`):
 
 ![image](https://user-images.githubusercontent.com/9135965/138666605-f0176dd9-c400-46ee-9dc7-fe8a1ac09fa9.png)
 
@@ -19,7 +19,7 @@ You can attach to the Selenium container's VNC server to see the testing (very u
   - [Forward the port](https://code.visualstudio.com/docs/remote/ssh#_temporarily-forwarding-a-port) 7900 from VSCode
   - Go to http://localhost:7900, click `Connect` and enter the password `secret`. Details on why this works can be found [in the Selenium Docker README](https://github.com/SeleniumHQ/docker-selenium#using-your-browser-no-vnc-client-is-needed)
 
-# Debugging a reduce.py script and `queue_processor/reduction`
+## Debugging a reduce.py script and `queue_processor/reduction`
 This is slightly more involved as a large part of the reduction in `queue_processor/reduction` is executed in a subprocess, which is not being debugged by default. For now we don't have a single start task that can set up the whole thing.
 
 To fully debug the reduction you need to:
