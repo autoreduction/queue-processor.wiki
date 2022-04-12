@@ -1,6 +1,6 @@
 ## Prerequisites
 
-It is recommended to use either Linux or Mac for development. The Windows WSL 2 backend should work, but can run out of memory. Alternatively, follow these steps to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
+It is recommended to use either Linux or Mac for development. The Windows WSL 2 backend should work, but can run out of memory. Alternatively, one can [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
 
 Use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment management. Quickly install by running the following:
 ```
@@ -12,7 +12,7 @@ Alternatively, can use [mamba](https://github.com/mamba-org/mamba) or [venv](htt
 
 Will also need to install [Docker](https://docs.docker.com/get-docker) for containerisation.
 
-## Get the code
+## Getting the code
 Run the following:
 ```
 git clone https://github.com/autoreduction/autoreduce-workspace
@@ -21,7 +21,7 @@ bash runme.sh  # will checkout all the repositories
 ```
 It is recommended to keep all Autoreduction repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
-## Install Autoreduction
+## Installing Autoreduction
 1. Make a new environment Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
 2. Go into the folder where the repositories were checked out, and install them as editable:
     - Installing them as editable (`-e`) means you can test development changes without re-publishing the base packages and reinstalling them.
