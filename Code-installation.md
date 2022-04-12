@@ -2,13 +2,12 @@ It is recommended to use either Linux or Mac for development. The Windows WSL 2 
 
 ## Prerequisites
 
-Can use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment management. Can be done by running the following:
+Use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment management. Quickly install by running the following:
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O /tmp/Miniconda3-latest-Linux-x86_64.sh
 bash /tmp/Miniconda3-latest-Linux-x86_64.sh -b -p ~/miniconda
 source ~/miniconda/bin/activate ~/miniconda
 ```
-
 Alternatively, can use [mamba](https://github.com/mamba-org/mamba) or [venv](https://docs.python.org/3/library/venv.html) instead. 
 
 Will also need to install [Docker](https://docs.docker.com/get-docker) for containerisation.
