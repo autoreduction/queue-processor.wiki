@@ -1,7 +1,4 @@
-
 - [External Requirements](https://github.com/ISISScientificComputing/autoreduce/wiki/Requirements)
-
-- [Get the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Checkout)
 
 - [Installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Installation)
 
