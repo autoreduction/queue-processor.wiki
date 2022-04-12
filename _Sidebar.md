@@ -10,7 +10,7 @@
 
 ### Workflow and best practices
 
-- [Git workflow](https://github.com/autoreduction/autoreduce/wiki/Workflow)
+- [Git workflow](https://github.com/autoreduction/autoreduce/wiki/Git-workflow)
 - [Issues](https://github.com/autoreduction/autoreduce/wiki/Issues)
 - [Pull requests](https://github.com/autoreduction/autoreduce/wiki/Pull-Requests)
 - [Best practices](https://github.com/autoreduction/autoreduce/wiki/Best-Practices)
