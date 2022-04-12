@@ -6,7 +6,7 @@
 - [Debugging with VS Code](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VS-Code)
 - [Common development errors](https://github.com/autoreduction/autoreduce/wiki/Common-development-errors)
 - [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/Pre-cycle-checklist)
-- [Testing with GitHub Actions](https://github.com/autoreduction/autoreduce/wiki/GitHub-Actions)
+- [Testing with GitHub Actions](https://github.com/autoreduction/autoreduce/wiki/Testing-with-GitHub-Actions)
 
 ## Workflow and best practices
 
