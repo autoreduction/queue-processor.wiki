@@ -1,11 +1,11 @@
 ## [Home](https://github.com/autoreduction/autoreduce/wiki)
 
 ## Development
-- [Code installation](https://github.com/autoreduction/autoreduce/wiki/code-installation)
-- [Develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-Windows)
-- [Debugging with VS Code](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VS-Code)
+- [Code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation)
+- [Develop through Windows](https://github.com/autoreduction/autoreduce/wiki/Develop-through-Windows)
+- [Debug with VS Code](https://github.com/autoreduction/autoreduce/wiki/Debug-with-VS-Code)
 - [Common development errors](https://github.com/autoreduction/autoreduce/wiki/Common-Development-Errors)
-- [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/pre-cycle-checklist)
+- [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/Pre-cycle-checklist)
 - [Testing with GitHub Actions](https://github.com/autoreduction/autoreduce/wiki/GitHub-Actions)
 
 ### Workflow and best practices
