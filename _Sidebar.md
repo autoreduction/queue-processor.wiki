@@ -3,7 +3,7 @@
 ## Development
 - [Code installation](https://github.com/autoreduction/autoreduce/wiki/code-installation)
 - [Connecting from Windows](https://github.com/autoreduction/autoreduce/wiki/Connecting-from-Windows)
-- [Debugging with VSCode](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VSCode)
+- [Debugging with VS Code](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VS-Code)
 - [Common development errors](https://github.com/autoreduction/autoreduce/wiki/Common-Development-Errors)
 - [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/pre-cycle-checklist)
 - [Testing with GitHub Actions](https://github.com/autoreduction/autoreduce/wiki/GitHub-Actions)
