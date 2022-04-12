@@ -9,7 +9,7 @@
 ## SSHing in
 1. Connect to the STFC VPN.
 2. Enter `ssh [FED-ID]@[IP address]` in the terminal followed by your FED-ID password when prompted.
-3. Once connected, a config file should be added to the `.ssh` folder. Disconnect from the Ubuntu machine for now by closing the terminal.
+3. Once connected, a config file should be added to the `.ssh` folder. Disconnect from the remote cloud instance for now by closing the terminal.
 
 ## Connecting through VS Code
 1. Download Visual Studio Code (a source-code editor).
