@@ -1,4 +1,4 @@
-## Welcome to the Autoreduction wiki! 
+## Welcome to the Autoreduction Wiki! 
 
 Autoreduction is a service designed to automatically reduce data produced from the ISIS Neutron and Muon source.
 
