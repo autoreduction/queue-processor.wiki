@@ -12,7 +12,7 @@
 3. Once connected, a config file should be added to the `.ssh` folder. Disconnect from the remote cloud instance for now by closing the terminal.
 
 ## Connecting through VS Code
-1. Download Visual Studio Code (a source-code editor).
+1. Download [Visual Studio Code](https://code.visualstudio.com/) (a source-code editor).
 2. Install the "Remote - SSH" extension for VSC through the Extensions tab.
 3. Once installed, a box should appear at the bottom left of the window.
 4. Click the box and select "Open SSH Configuration File" from the drop-down menu.
