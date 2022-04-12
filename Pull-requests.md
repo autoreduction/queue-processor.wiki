@@ -14,7 +14,7 @@ The pull request should contain:
 * A specification of how to validate that the pull request resolves the issue.
   * If the issue contains this then link the issue instead
 * `Fixes #issue-number` so that the pull request is linked to the issue
-* Any other comments such as `I'm not sure this is the best way of doing xyz can someone advise?`
+* Any other comments such as `I'm not sure this is the best way of doing X, Y, and Z can someone advise?`
 
 #### Project
 The pull request should be added to the relevant project associated with the issue. This will mean that Pull request should belong to exactly 2 projects.
