@@ -1,8 +1,8 @@
 ## Welcome to the Autoreduction Wiki! 
 
-Autoreduction is a service designed to automatically reduce data produced by [ISIS Neutron and Muon source](https://www.isis.stfc.ac.uk/Pages/About.aspx). This service is visible *only* within the ISIS facility.
+Autoreduction is an opt-in service designed to automatically reduce data produced by [ISIS Neutron and Muon source](https://www.isis.stfc.ac.uk/Pages/About.aspx). This service is visible *only* within the ISIS facility. 
 
-Autoreduction is an opt-in service. Please contact the [development team](mailto:ISISREDUCE@stfc.ac.uk?subject=I'm%20Interested%20In%20Using%20Autoreduction) to have an instrument added to Autoreduction.
+Email the development team at [ISISREDUCE@stfc.ac.uk](mailto:ISISREDUCE@stfc.ac.uk) to use Autoreduction for an instrument. Please also email any issues, feature suggestions, or general queries which cannot be answered using the [help](http://reduce.isis.cclrc.ac.uk/help/) page.
 
 If you have any issues, feature suggestions, or general queries which cannot be answered using the [help](http://reduce.isis.cclrc.ac.uk/help/) page, please email ISISREDUCE@stfc.ac.uk
 
