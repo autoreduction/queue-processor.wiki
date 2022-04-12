@@ -2,13 +2,13 @@
 
 Autoreduction is a service designed to automatically reduce data produced by [ISIS Neutron and Muon source](https://www.isis.stfc.ac.uk/Pages/About.aspx). This service is visible *only* within the ISIS facility.
 
-Autoreduction is an opt-in service. If you would like to use Autoreduction for your instrument, please contact the [development team](mailto:ISISREDUCE@stfc.ac.uk?subject=I'm%20Interested%20In%20Using%20Autoreduction).
+Autoreduction is an opt-in service. Please contact the [development team](mailto:ISISREDUCE@stfc.ac.uk?subject=I'm%20Interested%20In%20Using%20Autoreduction) to have an instrument added to Autoreduction.
 
 If you have any issues, feature suggestions, or general queries which cannot be answered using the [help](http://reduce.isis.cclrc.ac.uk/help/) page, please email ISISREDUCE@stfc.ac.uk
 
 ## Accessing Autoreduction
 
-Visit the [Autoreduction website](http://reduce.isis.cclrc.ac.uk). You will be asked for your federal id and password to log in via the user office. Once logged in you can access all of the following via the web interface:
+Visit the [Autoreduction website](http://reduce.isis.cclrc.ac.uk) and supply a FED-ID and password to log in via the user office. All of the following can accessed from the web interface:
 * View the status of runs
 * Re-submit runs
 * View run variables
