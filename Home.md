@@ -10,7 +10,7 @@ If you have any general queries, feature suggestion or experience any issues usi
 
 ## Accessing Autoreduction
 
-Visit the [autoreduction website](http://reduce.isis.cclrc.ac.uk). You will be asked for your federal id and password to log in via the user office. Once logged in you can access all of the following via the web interface:
+Visit the [Autoreduction website](http://reduce.isis.cclrc.ac.uk). You will be asked for your federal id and password to log in via the user office. Once logged in you can access all of the following via the web interface:
 * View the status of runs
 * Re-submit runs
 * View run variables
