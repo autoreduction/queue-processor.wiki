@@ -7,7 +7,7 @@ Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environm
 Install [Docker](https://docs.docker.com/get-docker) for containerisation.
 
 ## Get the code
-Enter `sh runme.sh` in a terminal when in the `autoreduce-workspace` to checkout all relevant repositories.
+Enter `sh runme.sh` in a terminal when in the `autoreduce-workspace` repo to checkout all other relevant repositories.
 
 It is recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
