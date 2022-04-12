@@ -5,7 +5,7 @@
 4. There should now be a public key and private key in `C:\Users\[Username]`.
 5. Create a `.ssh` folder in `C:\Users\[Username]` if one does not already exist.
 6. Move both key files into `.ssh`.
-7. Store public key on virtual cloud machine and obtain IP address.
+7. Store public key on remote cloud instance and obtain IP address.
 
 ## SSHing in
 1. Connect to the STFC VPN.
@@ -22,4 +22,4 @@
 7. Click the green box again but this time select "Connect Current Window to Host" from the drop-down menu.
 8. Select the available IP address.
 9. An integrated terminal should open within VSC which is connecting to the Ubuntu machine. Enter you password like before when prompted.
-10. From here follow the steps for the [Autoreduction code installation](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-(getting-the-code---installation)).
+10. From here follow the steps for the [Autoreduction code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
