@@ -1,4 +1,4 @@
-## Generating Keys
+## Generating keys
 1. Open a terminal. Can do this by pressing `⊞ Win`+`R` and then entering `cmd` in the dialogue box.
 2. Enter `ssh-keygen` in the terminal. This will create a new authentication key pair for SSH.
 3. The terminal will prompt you for a file name and password.
@@ -12,7 +12,7 @@
 2. Enter `ssh [FED-ID]@[IP address]` in the terminal followed by your FED-ID password when prompted.
 3. Once connected, a config file should be added to the `.ssh` folder. Disconnect from the Ubuntu machine for now by closing the terminal.
 
-## Connecting Through Visual Studio Code
+## Connecting through Visual Studio Code
 1. Download Visual Studio Code (VSC).
 2. Install the "Remote - SSH" extension for VSC through the Extensions tab.
 3. Once installed, a green box should appear at the bottom left of the window.
