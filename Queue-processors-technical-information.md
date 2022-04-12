@@ -1,4 +1,4 @@
-# Autoreduction Worker Technical Documentation
+# Autoreduction worker technical documentation
 
 ## Overview
 This is technical documentation for the Python scripts, which are installed with the ISIS post process RPM, 
