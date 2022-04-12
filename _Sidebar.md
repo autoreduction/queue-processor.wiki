@@ -8,7 +8,7 @@
 - [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/Pre-cycle-checklist)
 - [Testing with GitHub Actions](https://github.com/autoreduction/autoreduce/wiki/GitHub-Actions)
 
-### Workflow and best practices
+## Workflow and best practices
 
 - [Git workflow](https://github.com/autoreduction/autoreduce/wiki/Git-workflow)
 - [Issues](https://github.com/autoreduction/autoreduce/wiki/Issues)
@@ -17,14 +17,14 @@
 - [Release workflow](https://github.com/autoreduction/autoreduce/wiki/Release-workflow)
 - [Deploying production](https://github.com/autoreduction/autoreduce/wiki/Deploying-production)
 
-### Incident mitigation workflows
+## Incident mitigation workflows
 - [Elasticsearch disk space management and migration
 ](https://github.com/autoreduction/autoreduce/wiki/Elasticsearch-disk-space-management-and-migration)
 
-### ISIS Specific
+## ISIS Specific
 
 - [Ceph permissions](https://github.com/autoreduction/autoreduce/wiki/Ceph-permissions)
 - [Daily backup of reduce scripts](https://github.com/autoreduction/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
 
-### [Post-mortems](https://github.com/autoreduction/autoreduce-documents/tree/master/on-call/post-mortems)
-### [Outdated pages](https://github.com/autoreduction/autoreduce/wiki/Outdated-pages)
+## [Post-mortems](https://github.com/autoreduction/autoreduce-documents/tree/master/on-call/post-mortems)
+## [Outdated pages](https://github.com/autoreduction/autoreduce/wiki/Outdated-pages)
