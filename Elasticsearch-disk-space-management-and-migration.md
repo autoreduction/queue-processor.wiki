@@ -1,4 +1,4 @@
-### Mounting & formatting the volume
+### Mounting and formatting the volume
 
 1. Create new volume on https://openstack.stfc.ac.uk/project/instances/
 
