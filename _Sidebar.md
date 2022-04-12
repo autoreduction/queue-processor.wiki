@@ -12,7 +12,7 @@
 
 ### Workflow & Best Practices
 
-- [Git workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
+- [Git Workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 - [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
 - [Pull Requests](https://github.com/ISISScientificComputing/autoreduce/wiki/Pull-Requests)
 - [Best Practices](https://github.com/ISISScientificComputing/autoreduce/wiki/Best-Practices)
