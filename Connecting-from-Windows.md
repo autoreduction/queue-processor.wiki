@@ -18,7 +18,7 @@
 4. Click the box and select "Open SSH Configuration File" from the drop-down menu.
 5. Select the config file in `.ssh`.
 6. Make sure the config values for "HostName" and "User" are correct
-7. Click the green box again but this time select "Connect Current Window to Host" from the drop-down menu.
+7. Click the box again but this time select "Connect Current Window to Host" from the drop-down menu.
 8. Select the available IP address.
-9. An integrated terminal should open within VSC which is connecting to the Ubuntu machine. Enter you password like before when prompted.
+9. An integrated terminal should open and attempt to connect to the remote cloud instance. Enter you password like before when prompted.
 10. From here follow the steps for the [Code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
