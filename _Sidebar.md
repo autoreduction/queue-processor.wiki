@@ -7,7 +7,7 @@
 - [Connecting from Windows](https://github.com/autoreduction/autoreduce/wiki/Connecting-From-Windows-to-Ubuntu)
 - [Debugging with VSCode](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VSCode)
 - [Common development errors](https://github.com/autoreduction/autoreduce/wiki/Common-Development-Errors)
-- [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/Pre-Cycle-Checklist)
+- [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/pre-cycle-Checklist)
 - [Testing with GitHub Actions](https://github.com/autoreduction/autoreduce/wiki/GitHub-Actions)
 
 ### Workflow and best practices
