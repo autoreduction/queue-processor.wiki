@@ -24,8 +24,8 @@ It is recommended to keep all Autoreduction repositories in a subfolder, as this
 ## Installing Autoreduction
 1. Make a new environment Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
 2. Go into the folder where the repositories were checked out, and install them as editable:
-    - Installing them as editable (`-e`) means you can test development changes without re-publishing the base packages and reinstalling them.
-    - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart).
+    - Installing them as editable `-e` means you can test development changes without re-publishing the base packages and reinstalling them.
+    - Note that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart).
 ```
 pip install -e autoreduce-frontend
 pip install -e autoreduce-rest-api
