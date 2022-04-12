@@ -1,6 +1,4 @@
-## Home
-
-- [Project information](https://github.com/ISISScientificComputing/autoreduce/wiki)
+## Home[Home](https://github.com/autoreduction/autoreduce/wiki)
 
 ## Development
 - [Code installation](https://github.com/autoreduction/autoreduce/wiki/code-installation)
