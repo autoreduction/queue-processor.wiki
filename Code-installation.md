@@ -1,4 +1,4 @@
-First, it's recommended you install [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) or [`mamba`](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
+First, it's recommended you install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [mamba](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker) for containerisation. It is recommended you either use Linux or Mac. The Windows WSL2 backend should work, although can run out of memory.
 
 It's also possible to use [`venv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`. For a quick miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly).
 
