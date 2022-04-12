@@ -21,4 +21,4 @@
 7. Click the green box again but this time select "Connect Current Window to Host" from the drop-down menu.
 8. Select the available IP address.
 9. An integrated terminal should open within VSC which is connecting to the Ubuntu machine. Enter you password like before when prompted.
-10. From here follow the steps for the [Autoreduction code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
+10. From here follow the steps for the [Code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
