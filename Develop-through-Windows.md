@@ -1,4 +1,4 @@
-Follow these steps if connecting from Windows, otherwise move on to the [Code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
+Follow these steps to begin development through Windows.
 
 ## Generating keys
 1. Open a terminal. Can do this by pressing `⊞ Win`+`R` and then entering `cmd` in the dialogue box.
