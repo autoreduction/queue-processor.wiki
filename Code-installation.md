@@ -2,7 +2,7 @@ First, it's recommended you install [`miniconda`](https://docs.conda.io/en/lates
 
 It's also possible to use [`venv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`. For a quick miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly).
 
-# Getting the code
+## Getting the code
 The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
 
 It's recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
@@ -13,7 +13,7 @@ cd autoreduce-workspace
 bash runme.sh  # which will checkout all the repositories
 ```
 
-# Installing Autoreduce
+## Installing Autoreduction
 1. Make a new environment Python environment via `virtualenv`, `venv` or `conda/mamba`, or any other virtual environment source
 2. Go into the folder where the repositories were checked out, and install them as editable:
     - Installing them as editable (`-e`) means you can test development changes without re-publishing the base packages and reinstalling them.
@@ -58,7 +58,7 @@ direnv allow
 6. Run the server with `autoreduce-webapp-manage runserver`
     - By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
 
-# Development / testing packages
+## Development / testing packages
 Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. selenium). To install them all run:
 
 ```
@@ -68,8 +68,8 @@ pip install -r autoreduce-frontend/requirements.txt
 
 Note you'll have to be in the `autoreduce-workspace` directory, containing the repositories.
 
-# PR testing quickstart
-## Avoid breaking your current work!
+## PR testing quickstart
+### Avoid breaking your current work!
 To avoid headaches it's advised to do PR testing in another clone of the repositories installed in another virtual env. Essentially repeat [Getting the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#getting-the-code) and [Installing Autoreduce](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#installing-autoreduce), but in a different folder!
 
 -----
@@ -115,7 +115,7 @@ if not using VSCode, and running from a terminal
 - Start QP with `python autoreduce_qp/queue_processor/confluent_consumer.py` - you will need a 2nd terminal for the webapp
 - Start webapp with `python autoreduce_frontend/manage.py runserver`
 
-# Using Mantid
+## Using Mantid
 - The **recommended** approach is to run the `autoreduction/qp` Docker container locally. The one hosted on `autoreduction/qp` may be out of date as updates get published before a new cycle. It's recommended you build the `autoreduction/qp` image from [autoreduce-containers](https://github.com/autoreduction/autoreduce-containers) locally
 - Using the system Python and installing Mantid following the relevant [installation instructions](https://download.mantidproject.org/)
   - Note: you won't out-of-the box be able to use a virtualenv since installing Mantid through the system package manager will use `/usr/bin/python3`. To use a virtualenv you will have to build Mantid from source
