@@ -38,7 +38,7 @@ pip install -e autoreduce-utils
 -e git+https://github.com/autoreduction/autoreduce-utils@3499829d90822e545c5834d953fcb96c9de2055a#egg=autoreduce_utils
 ```
 
-4. Development of Autoreduce uses [`direnv`](https://direnv.net/) for environmental variables. These variables populate the application with development variables.
+4. Development of Autoreduce uses [direnv](https://direnv.net/) for environmental variables. These variables populate the application with development variables.
 Run 'direnv' to see if it is installed already. If you receive a message similar to "command not known", you will need to install it by running:
 ```
 curl -sfL https://direnv.net/install.sh | bash
@@ -52,25 +52,19 @@ Finally, in the autoreduce-workspace root folder, run
 ```
 direnv allow
 ```
-
-5. Go into `autoreduce-frontend/` and run `make`
-    - This will migrate create & apply database migrations, creating a file at `~/.autoreduce/dev/sqlite3.db`
-6. Run the server with `autoreduce-webapp-manage runserver`
-    - By default it will run into development mode, which will put logs & the SQLite3 database file at `~/.autoreduce`
+5. Run `make` in `autoreduce-frontend`. This will migrate, create, and apply database migrations; creating a file at `~/.autoreduce/dev/sqlite3.db`
+6. Run the server with `autoreduce-webapp-manage runserver`. By default it will run in development mode, which will put logs and the SQLite3 database file at `~/.autoreduce`
 
 ## Development / testing packages
-Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. selenium). To install them all run:
-
+Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. Selenium). To install them all run the following in the `autoreduce-workspace` directory:
 ```
 pip install -r autoreduce-actions/requirements.txt
 pip install -r autoreduce-frontend/requirements.txt
 ```
 
-Note you'll have to be in the `autoreduce-workspace` directory, containing the repositories.
-
 ## PR testing quickstart
 ### Avoid breaking your current work!
-To avoid headaches it's advised to do PR testing in another clone of the repositories installed in another virtual env. Essentially repeat [Getting the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#getting-the-code) and [Installing Autoreduce](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#installing-autoreduce), but in a different folder!
+To avoid headaches it is advised to do PR testing in another clone of the repositories installed in another virtual env. Essentially repeat [Getting the Code](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#Get-the-code) and [Installing Autoreduce](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#installing-autoreduce), but in a different folder!
 
 -----
 
