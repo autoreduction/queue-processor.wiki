@@ -20,8 +20,6 @@
   - [Monitors](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Monitors)
   - [Database](https://github.com/ISISScientificComputing/autoreduce/wiki/Smoke-Testing:-Database)
 
-  -  [Run Detection Production](https://github.com/ISISScientificComputing/autoreduce/wiki/New-End-of-Run-Monitor-Production)
-
   -  [Testing the Run Detection](https://github.com/ISISScientificComputing/autoreduce/wiki/Testing-the-new-End-of-Run-Monitor)
 
   -  [SSL Certificates](https://github.com/ISISScientificComputing/autoreduce/wiki/SSL-Certificates)
