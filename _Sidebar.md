@@ -14,7 +14,7 @@
 - [Issues](https://github.com/autoreduction/autoreduce/wiki/Issues)
 - [Pull requests](https://github.com/autoreduction/autoreduce/wiki/Pull-requests)
 - [Best practices](https://github.com/autoreduction/autoreduce/wiki/Best-practices)
-- [Release workflow](https://github.com/autoreduction/autoreduce/wiki/Release-workflows)
+- [Release workflow](https://github.com/autoreduction/autoreduce/wiki/Release-workflow)
 - [Deploying production](https://github.com/autoreduction/autoreduce/wiki/Deploying-production)
 
 ### Incident mitigation workflows
