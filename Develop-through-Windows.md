@@ -11,7 +11,7 @@
 2. Enter `ssh [FED-ID]@[IP address]` in the terminal followed by your FED-ID password when prompted.
 3. Once connected, a config file should be added to the `.ssh` folder. Disconnect from the remote cloud instance for now by closing the terminal.
 
-## Connecting through VS Code
+## Connect through VS Code
 1. Download Visual Studio Code (a source-code editor).
 2. Install the "Remote - SSH" extension for VSC through the Extensions tab.
 3. Once installed, a box should appear at the bottom left of the window.
