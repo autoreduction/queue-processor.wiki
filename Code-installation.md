@@ -2,7 +2,7 @@ It is recommended to use either Linux or Mac for development. The Windows WSL 2 
 
 ## Prerequisites
 
-Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment management by following this quick [Miniconda installation guide](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly). Alternatively, can use [mamba](https://github.com/mamba-org/mamba) or [venv](https://docs.python.org/3/library/venv.html) instead. 
+Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment management by following this quick [Miniconda installation guide](https://github.com/autoreduction/autoreduce/wiki/Quick-Miniconda-installation). Alternatively, can use [mamba](https://github.com/mamba-org/mamba) or [venv](https://docs.python.org/3/library/venv.html) instead. 
 
 Install [Docker](https://docs.docker.com/get-docker) for containerisation.
 
