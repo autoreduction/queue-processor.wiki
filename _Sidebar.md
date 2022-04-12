@@ -1,4 +1,4 @@
-## Home[Home](https://github.com/autoreduction/autoreduce/wiki)
+## [Home](https://github.com/autoreduction/autoreduce/wiki)
 
 ## Development
 - [Code installation](https://github.com/autoreduction/autoreduce/wiki/code-installation)
