@@ -1,7 +1,7 @@
 ## [Home](https://github.com/autoreduction/autoreduce/wiki)
 
 ## Development
-- [Connecting from Windows](https://github.com/autoreduction/autoreduce/wiki/Connecting-from-Windows)
+- [Develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-Windows)
 - [Code installation](https://github.com/autoreduction/autoreduce/wiki/code-installation)
 - [Debugging with VS Code](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VS-Code)
 - [Common development errors](https://github.com/autoreduction/autoreduce/wiki/Common-Development-Errors)
