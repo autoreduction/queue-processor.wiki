@@ -5,7 +5,7 @@
 4. There should now be a public key and private key in `C:\Users\[Username]`.
 5. Create a `.ssh` folder in `C:\Users\[Username]` if one does not already exist.
 6. Move both key files into `.ssh`.
-7. Send the public key to line manager who will in turn supply an IP address for the Ubuntu machine.
+7. Store public key on virtual cloud machine and obtain IP address.
 
 ## SSHing in
 1. Connect to the STFC VPN.
