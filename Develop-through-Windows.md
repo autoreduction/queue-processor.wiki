@@ -1,14 +1,14 @@
 ## Generate keys
 1. Open a terminal. Can do this by pressing `⊞ Win`+`R` and then entering `cmd` in the dialogue box.
 2. Enter `ssh-keygen` in the terminal. This will create a new authentication key pair for SSH.
-3. The terminal will prompt you for a file name and password.
+3. The terminal will prompt for a file name and password.
 4. There should now be a public key and private key in `C:\Users\[Username]`.
 5. If one does not already exist, create a `.ssh` folder in `C:\Users\[Username]` and move both key files in.
 6. Store public key on remote cloud instance and obtain IP address.
 
 ## SSH in
 1. Connect to the STFC VPN.
-2. Enter `ssh [FED-ID]@[IP address]` in the terminal followed by your FED-ID password when prompted.
+2. Enter `ssh [FED-ID]@[IP address]` in the terminal followed by a FED-ID password when prompted.
 3. Once connected, a config file should be added to the `.ssh` folder. Disconnect from the remote cloud instance for now by closing the terminal.
 
 ## Connect through VS Code
@@ -20,5 +20,5 @@
 6. Make sure the config values for "HostName" and "User" are correct
 7. Click the box again but this time select "Connect Current Window to Host" from the drop-down menu.
 8. Select the available IP address.
-9. An integrated terminal should open and attempt to connect to the remote cloud instance. Enter you password like before when prompted.
+9. An integrated terminal should open and attempt to connect to the remote cloud instance. Enter the password like before when prompted.
 10. From here follow the steps for the [Code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
