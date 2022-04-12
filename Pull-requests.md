@@ -1,6 +1,6 @@
 ## Creating a pull request
 
-Before making a pull request it is useful to check that the following points are met (if applicable):
+Before making a pull request, it is useful to check that the following points are met (if applicable):
 
 * Only changes related to issue have been made - additional changes should be contained within separate issues to ensure changes are as focused and relevant to the associated issue as possible. 
 * The README.md file has been updated to reflect changes made if usage/underlying functionality has been altered.
