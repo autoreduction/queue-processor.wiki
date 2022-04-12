@@ -1,4 +1,4 @@
-Instructions  detailing how to set up Pycharm with auto reduction from a remote cloud instance. 
+Instructions detailing how to set up Pycharm with Autoreduction from a remote cloud instance. 
 
 Creating a remote server configuration can also be found in Pycharms  own documentation found here:  [https://www.jetbrains.com/help/pycharm/creating-a-remote-server-configuration.html](https://www.jetbrains.com/help/pycharm/creating-a-remote-server-configuration.html) 
 
