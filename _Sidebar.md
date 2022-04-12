@@ -3,7 +3,7 @@
 - [Project information](https://github.com/ISISScientificComputing/autoreduce/wiki)
 
 ## Development
-- [Code installation](https://github.com/autoreduction/autoreduce/wiki/Start-here-(getting-the-code-installation))
+- [Code installation](https://github.com/autoreduction/autoreduce/wiki/code-installation)
 - [Connecting from Windows](https://github.com/autoreduction/autoreduce/wiki/Connecting-From-Windows-to-Ubuntu)
 - [Debugging with VSCode](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VSCode)
 - [Common development errors](https://github.com/autoreduction/autoreduce/wiki/Common-Development-Errors)
