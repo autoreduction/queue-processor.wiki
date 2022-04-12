@@ -1,4 +1,4 @@
-It is recommended to use either Linux or Mac for development. The Windows WSL2 backend should work, but can run out of memory. Alternatively, follow these steps instead to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows).
+It is recommended to use either Linux or Mac for development. The Windows WSL2 backend should work, but can run out of memory. Alternatively, follow these steps to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
 
 Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [mamba](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker) for containerisation.
 
