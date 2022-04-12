@@ -1,6 +1,8 @@
-First, it's recommended you install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [mamba](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker) for containerisation. It is recommended you either use Linux or Mac. The Windows WSL2 backend should work, although can run out of memory.
+It is recommended to use either Linux or Mac for development. The Windows WSL2 backend should work, but can run out of memory. Alternatively, follow these steps instead to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/Connecting-from-windows).
 
-It's also possible to use [`venv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`. For a quick miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly).
+Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [mamba](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker) for containerisation.
+
+It's also possible to use [venv](https://docs.python.org/3/library/venv.html) for a thinner environment manager than miniconda. For a quick Miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly).
 
 ## Getting the code
 The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
