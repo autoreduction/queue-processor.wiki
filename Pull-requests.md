@@ -3,7 +3,7 @@
 #### Before Making a Pull Request
 It is useful to check that the following points are met (if applicable):
 
-* Only changes related to issue have been made - additional changes should be contained within in separate issues to ensure changes are as focused and relevant to the associated issue as possible. 
+* Only changes related to issue have been made - additional changes should be contained within separate issues to ensure changes are as focused and relevant to the associated issue as possible. 
 * The README.md file has been updated to reflect changes made if usage/underlying functionality has been altered.
 * You have performed pylint checks locally. This will ensure your changes do not raise pylint warnings/errors and amendments to python styling can be made before turning into a PR. This keeps the PR commit history as short as possible.
 * All unit tests pass
