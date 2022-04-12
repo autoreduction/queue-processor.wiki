@@ -18,7 +18,7 @@ git clone https://github.com/autoreduction/autoreduce-workspace
 cd autoreduce-workspace
 bash runme.sh  # will checkout all the repositories
 ```
-It is recommended to keep all Autoreduction repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
+It is recommended to keep all Autoreduction repositories in a subfolder as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ## Installing Autoreduction
 1. Make a new Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
