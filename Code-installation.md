@@ -1,5 +1,7 @@
 It is recommended to use either Linux or Mac for development. The Windows WSL 2 backend should work, but can run out of memory. Alternatively, follow these steps to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
 
+## Prerequisites
+
 Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment management by following this quick [Miniconda installation guide](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly). Alternatively, can use [mamba](https://github.com/mamba-org/mamba) or [venv](https://docs.python.org/3/library/venv.html) instead. 
 
 Install [Docker](https://docs.docker.com/get-docker) for containerisation.
@@ -7,7 +9,7 @@ Install [Docker](https://docs.docker.com/get-docker) for containerisation.
 ## Getting the code
 The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
 
-It's recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
+It is recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ```
 git clone https://github.com/autoreduction/autoreduce-workspace
@@ -16,10 +18,10 @@ bash runme.sh  # which will checkout all the repositories
 ```
 
 ## Installing Autoreduction
-1. Make a new environment Python environment via `virtualenv`, `venv` or `conda/mamba`, or any other virtual environment source
+1. Make a new environment Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
 2. Go into the folder where the repositories were checked out, and install them as editable:
     - Installing them as editable (`-e`) means you can test development changes without re-publishing the base packages and reinstalling them.
-    - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see the start of [PR Testing](https://github.com/autoreduction/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#pr-testing-quickstart)
+    - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see the start of [PR Testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation/#pr-testing-quickstart).
 
 ```
 pip install -e autoreduce-frontend
