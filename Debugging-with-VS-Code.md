@@ -1,4 +1,4 @@
-# Running the debugging
+# Running the debugger
 Go to the "Run and Debug" tab next (Ctrl + Shift + D by default):
 
 ![image](https://user-images.githubusercontent.com/9135965/138666605-f0176dd9-c400-46ee-9dc7-fe8a1ac09fa9.png)
