@@ -1,4 +1,4 @@
-It is recommended to use either Linux or Mac for development. The Windows WSL 2 backend should work, but can run out of memory. Alternatively, follow these steps to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
+It is recommended to use either Linux or Mac for development. The Windows WSL 2 backend should work, but can run out of memory. Alternatively, follow the steps to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
 
 ## Prerequisites
 
