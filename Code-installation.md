@@ -1,6 +1,6 @@
-It is recommended to use either Linux or Mac for development. The Windows WSL2 backend should work, but can run out of memory. Alternatively, follow these steps to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
+It is recommended to use either Linux or Mac for development. The Windows WSL 2 backend should work, but can run out of memory. Alternatively, follow these steps to [develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-windows) instead.
 
-It is best to install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [mamba](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker) for containerisation. It is also possible to use [venv](https://docs.python.org/3/library/venv.html) for a thinner environment manager. For a quick Miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly).
+It is best to install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [mamba](https://github.com/mamba-org/mamba) for environment management. [Check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly) For a quick Miniconda installation. It is also possible to use [venv](https://docs.python.org/3/library/venv.html) for a thinner environment manager. Also install [Docker](https://docs.docker.com/get-docker) for containerisation.
 
 ## Getting the code
 The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
