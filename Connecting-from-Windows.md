@@ -3,7 +3,7 @@
 2. Enter `ssh-keygen` in the terminal. This will create a new authentication key pair for SSH.
 3. The terminal will prompt you for a file name and password.
 4. There should now be a public key and private key in `C:\Users\[Username]`.
-5. Create a `.ssh` folder in `C:\Users\[Username]` if one does not already exist, and move both key files in.
+5. If one does not already exist, create a `.ssh` folder in `C:\Users\[Username]` and move both key files in.
 6. Store public key on remote cloud instance and obtain IP address.
 
 ## SSHing in
