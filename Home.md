@@ -4,8 +4,6 @@ Autoreduction is an opt-in service designed to automatically reduce data produce
 
 Email the development team at [ISISREDUCE@stfc.ac.uk](mailto:ISISREDUCE@stfc.ac.uk) to use Autoreduction for an instrument. Please also email any issues, feature suggestions, or general queries which cannot be answered using the [help](http://reduce.isis.cclrc.ac.uk/help/) page.
 
-If you have any issues, feature suggestions, or general queries which cannot be answered using the [help](http://reduce.isis.cclrc.ac.uk/help/) page, please email ISISREDUCE@stfc.ac.uk
-
 ## Accessing Autoreduction
 
 Visit the [Autoreduction website](http://reduce.isis.cclrc.ac.uk) and supply a FED-ID and password to log in via the user office. All of the following can accessed from the web interface:
