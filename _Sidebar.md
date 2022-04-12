@@ -10,7 +10,7 @@
 - [Testing with GitHub Actions](https://github.com/ISISScientificComputing/autoreduce/wiki/GitHub-Actions)
 - [Connecting from Windows to Ubuntu](https://github.com/ISISScientificComputing/autoreduce/wiki/Connecting-From-Windows-to-Ubuntu)
 
-### Workflow & Best Practices
+### Workflow and best practices
 
 - [Git workflow](https://github.com/ISISScientificComputing/autoreduce/wiki/Workflow)
 - [Issues](https://github.com/ISISScientificComputing/autoreduce/wiki/Issues)
@@ -29,4 +29,4 @@
 - [Daily backup of reduce scripts](https://github.com/ISISScientificComputing/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
 
 ### [Outdated pages](https://github.com/ISISScientificComputing/autoreduce/wiki/Outdated-pages)
-### [Post-mortems](https://github.com/ISISScientificComputing/autoreduce-documents/tree/master/on-call/postmortem)
+### [Post-mortems](https://github.com/ISISScientificComputing/autoreduce-documents/tree/master/on-call/post-mortems)
