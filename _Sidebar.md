@@ -1,8 +1,8 @@
 ## [Home](https://github.com/autoreduction/autoreduce/wiki)
 
 ## Development
-- [Develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-Windows)
 - [Code installation](https://github.com/autoreduction/autoreduce/wiki/code-installation)
+- [Develop through Windows](https://github.com/autoreduction/autoreduce/wiki/develop-through-Windows)
 - [Debugging with VS Code](https://github.com/autoreduction/autoreduce/wiki/Debugging-with-VS-Code)
 - [Common development errors](https://github.com/autoreduction/autoreduce/wiki/Common-Development-Errors)
 - [Pre-cycle checklist](https://github.com/autoreduction/autoreduce/wiki/pre-cycle-checklist)
