@@ -6,7 +6,7 @@ Email the development team at [ISISREDUCE@stfc.ac.uk](mailto:ISISREDUCE@stfc.ac.
 
 ## How to access Autoreduction
 
-Visit the [Autoreduction website](http://reduce.isis.cclrc.ac.uk) and log in via the User Office by supplying a FED-ID and password. The following can be done from the web interface:
+Visit the [Autoreduction website](http://reduce.isis.cclrc.ac.uk) and log in via the User Office by supplying a FED-ID and password. From the web interace, one can:
 * View the status of runs
 * Re-submit runs
 * View run variables
