@@ -1,5 +1,5 @@
 #### Previous incidents
-https://github.com/ISISScientificComputing/autoreduce-documents/blob/master/on-call/postmortem/2021-06-15.md
+https://github.com/autoreduction/autoreduce-documents/blob/master/on-call/post-mortems/2021-06-15.md
 
 ### Mounting & formatting the volume
 
