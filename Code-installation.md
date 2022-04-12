@@ -1,6 +1,6 @@
 First, it's recommended you install [`miniconda`](https://docs.conda.io/en/latest/miniconda.html) or [`mamba`](https://github.com/mamba-org/mamba) for environment management, and [Docker](https://docs.docker.com/get-docker). For best & easiest experience I recommend you either use Linux or Mac, although the Windows WSL2 backend should work OK, with perhaps the occasional running out of memory.
 
-It's also possible to use [`virtualenv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`. For a quick miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly)
+It's also possible to use [`virtualenv`](https://docs.python.org/3/library/venv.html) for a thinner environment manager than `miniconda`. For a quick miniconda installation [check here](https://github.com/autoreduction/autoreduce/wiki/Virtual-envs#installing-miniconda-quickly).
 
 # Getting the code
 The `autoreduce-workspace` repository contains a helper script to checkout all other relevant repositories.
@@ -17,7 +17,7 @@ bash runme.sh  # which will checkout all the repositories
 1. Make a new environment Python environment via `virtualenv`, `venv` or `conda/mamba`, or any other virtual environment source
 2. Go into the folder where the repositories were checked out, and install them as editable:
     - Installing them as editable (`-e`) means you can test development changes without re-publishing the base packages and reinstalling them.
-    - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see the start of [PR Testing](https://github.com/ISISScientificComputing/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#pr-testing-quickstart)
+    - **Note** that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see the start of [PR Testing](https://github.com/autoreduction/autoreduce/wiki/Start-here-%28getting-the-code---installation%29/_edit#pr-testing-quickstart)
 
 ```
 pip install -e autoreduce-frontend
