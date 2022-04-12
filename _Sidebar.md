@@ -12,8 +12,8 @@
 
 - [Git workflow](https://github.com/autoreduction/autoreduce/wiki/Git-workflow)
 - [Issues](https://github.com/autoreduction/autoreduce/wiki/Issues)
-- [Pull requests](https://github.com/autoreduction/autoreduce/wiki/Pull-Requests)
-- [Best practices](https://github.com/autoreduction/autoreduce/wiki/Best-Practices)
+- [Pull requests](https://github.com/autoreduction/autoreduce/wiki/Pull-requests)
+- [Best practices](https://github.com/autoreduction/autoreduce/wiki/Best-practices)
 - [Release workflow](https://github.com/autoreduction/autoreduce/wiki/Releases)
 - [Deploying production](https://github.com/autoreduction/autoreduce/wiki/Deploying-production)
 
@@ -23,7 +23,7 @@
 
 ### ISIS Specific
 
-- [Ceph permissions](https://github.com/autoreduction/autoreduce/wiki/Ceph-Permissions)
+- [Ceph permissions](https://github.com/autoreduction/autoreduce/wiki/Ceph-permissions)
 - [Daily backup of reduce scripts](https://github.com/autoreduction/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
 
 ### [Outdated pages](https://github.com/autoreduction/autoreduce/wiki/Outdated-pages)
