@@ -1,4 +1,4 @@
-## Generate keys
+## Generate SSH keys
 1. Open a terminal. Can do this by pressing `⊞ Win`+`R` and then entering `cmd` in the dialogue box.
 2. Enter `ssh-keygen` in the terminal. This will create a new authentication key pair for SSH.
 3. The terminal will prompt for a file name and password.
