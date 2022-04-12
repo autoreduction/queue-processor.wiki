@@ -116,7 +116,7 @@ if not using VSCode, and running from a terminal
 - Start webapp with `python autoreduce_frontend/manage.py runserver`
 
 # Using Mantid
-- The **recommended** approach is to run the `autoreduction/qp` Docker container locally. The one hosted on `autoreduction/qp` may be out of date as updates get published before a new cycle. It's recommended you build the `autoreduction/qp` image from [autoreduce-containers](https://github.com/ISISScientificComputing/autoreduce-containers) locally
+- The **recommended** approach is to run the `autoreduction/qp` Docker container locally. The one hosted on `autoreduction/qp` may be out of date as updates get published before a new cycle. It's recommended you build the `autoreduction/qp` image from [autoreduce-containers](https://github.com/autoreduction/autoreduce-containers) locally
 - Using the system Python and installing Mantid following the relevant [installation instructions](https://download.mantidproject.org/)
   - Note: you won't out-of-the box be able to use a virtualenv since installing Mantid through the system package manager will use `/usr/bin/python3`. To use a virtualenv you will have to build Mantid from source
 - Using a `conda` environment. Create a new environment based on either [scipp's mantid-framework](https://anaconda.org/scipp/mantid-framework), or [mantid's mantid-framework](https://anaconda.org/mantid/mantid-framework). I'd suggest using whichever is newer
