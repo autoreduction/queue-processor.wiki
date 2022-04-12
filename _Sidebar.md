@@ -26,5 +26,5 @@
 - [Ceph permissions](https://github.com/autoreduction/autoreduce/wiki/Ceph-permissions)
 - [Daily backup of reduce scripts](https://github.com/autoreduction/autoreduce/wiki/Daily-backing-up-of-reduce.py-and-reduce_vars.py)
 
-### [Outdated pages](https://github.com/autoreduction/autoreduce/wiki/Outdated-pages)
 ### [Post-mortems](https://github.com/autoreduction/autoreduce-documents/tree/master/on-call/post-mortems)
+### [Outdated pages](https://github.com/autoreduction/autoreduce/wiki/Outdated-pages)
