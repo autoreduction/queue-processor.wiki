@@ -21,10 +21,8 @@ bash runme.sh  # will checkout all the repositories
 It is recommended to keep all Autoreduction repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ## Installing Autoreduction
-1. Make a new environment Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
-2. Go into the folder where the repositories were checked out, and install them as editable:
-    - Installing them as editable `-e` means you can test development changes without re-publishing the base packages and reinstalling them.
-    - Note that if you checkout some of them to a different branch than what you are working on, it may break your other work. To work around that see [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart).
+1. Make a new Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
+2. Go into the folder where the repositories were checked out, and install them as editable. Making them editable `-e` means that development changes can be tested without re-publishing the base packages and reinstalling them. Note that switching out some of them to a different branch than the one being worked on can cause errors. See [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart) to work around this.
 ```
 pip install -e autoreduce-frontend
 pip install -e autoreduce-rest-api
@@ -33,6 +31,7 @@ pip install -e autoreduce-scripts
 pip install -e autoreduce-db
 pip install -e autoreduce-utils
 ```
+
 3. To check all repositories have been installed as editable, run `pip freeze | grep auto` and compare with the following:
 ```
 -e git+https://github.com/autoreduction/autoreduce-db@7a11d1ee210836f1b358baf727ef52ccec7882b4#egg=autoreduce_db
@@ -57,6 +56,7 @@ Finally, in the autoreduce-workspace root folder, run
 ```
 direnv allow
 ```
+
 5. Run `make` in `autoreduce-frontend`. This will migrate, create, and apply database migrations; creating a file at `~/.autoreduce/dev/sqlite3.db`
 6. Run the server with `autoreduce-webapp-manage runserver`. By default it will run in development mode, which will put logs and the SQLite3 database file at `~/.autoreduce`
 
