@@ -1,3 +1,5 @@
+Follow these steps if connecting from Windows, otherwise move on to the [Code installation](https://github.com/autoreduction/autoreduce/wiki/Code-installation).
+
 ## Generating keys
 1. Open a terminal. Can do this by pressing `⊞ Win`+`R` and then entering `cmd` in the dialogue box.
 2. Enter `ssh-keygen` in the terminal. This will create a new authentication key pair for SSH.
