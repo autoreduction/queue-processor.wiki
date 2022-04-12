@@ -1,6 +1,3 @@
-#### Previous incidents
-https://github.com/autoreduction/autoreduce-documents/blob/master/on-call/post-mortems/2021-06-15.md
-
 ### Mounting & formatting the volume
 
 1. Create new volume on https://openstack.stfc.ac.uk/project/instances/
@@ -28,3 +25,6 @@ https://github.com/autoreduction/autoreduce-documents/blob/master/on-call/post-m
 4. `service elasticsearch start` - Start the service again
 
 If you don't copy over the data, the `elasticsearch` service will start as a fresh new installation - meaning there won't be any accounts in it and you'll have to generate the default accounts manually (`elastic`, `kibana_system`, etc). A guide for that can be found [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/security-minimal-setup.html#security-create-builtin-users). To avoid redeploying configurations to monitored nodes, make sure to use the same passwords as the ones stored in Keeper.
+
+#### Previous incidents
+https://github.com/autoreduction/autoreduce-documents/blob/master/on-call/post-mortems/2021-06-15.md
