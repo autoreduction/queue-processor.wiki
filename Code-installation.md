@@ -7,15 +7,13 @@ Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environm
 Install [Docker](https://docs.docker.com/get-docker) for containerisation.
 
 ## Get the code
-Enter `sh runme.sh` in a terminal when in the `autoreduce-workspace` repo to checkout all other relevant repositories.
-
-It is recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
-
+Enter the following in a terminal:
 ```
 git clone https://github.com/autoreduction/autoreduce-workspace
 cd autoreduce-workspace
-bash runme.sh  # which will checkout all the repositories
+bash runme.sh  # will checkout all the repositories
 ```
+It is recommended to keep all Autoreduce repositories in a subfolder, as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ## Installing Autoreduction
 1. Make a new environment Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
