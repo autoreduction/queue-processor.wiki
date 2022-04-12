@@ -56,7 +56,7 @@ direnv allow
 6. Run the server with `autoreduce-webapp-manage runserver`. By default it will run in development mode, which will put logs and the SQLite3 database file at `~/.autoreduce`
 
 ## Development / testing packages
-Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. Selenium). To install them all run the following in the `autoreduce-workspace` directory:
+Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. Selenium). To install them all, run the following in the `autoreduce-workspace` directory:
 ```
 pip install -r autoreduce-actions/requirements.txt
 pip install -r autoreduce-frontend/requirements.txt
