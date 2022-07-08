@@ -24,12 +24,12 @@ It is recommended to keep all Autoreduction repositories in a subfolder as this 
 1. Make a new Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
 2. Go into the folder where the repositories were checked out, and install them as editable. Making them editable `-e` means that development changes can be tested without re-publishing the base packages and reinstalling them. Note that switching out some of them to a different branch than the one being worked on can cause errors. See [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart) to work around this.
 ```
-pip install -e autoreduce-utils
-pip install -e autoreduce-db
-pip install -e autoreduce-scripts
-pip install -e autoreduce
-pip install -e autoreduce-rest-api
-pip install -e autoreduce-frontend
+pip install -e utils
+pip install -e db
+pip install -e scripts
+pip install -e queue-processor
+pip install -e rest-api
+pip install -e frontend
 ```
 
 3. To check all repositories have been installed as editable, run `pip freeze | grep auto` and compare with the following:
@@ -63,8 +63,8 @@ direnv allow
 ## Development / testing packages
 Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. Selenium). To install them all, run the following in the `autoreduce-workspace` directory:
 ```
-pip install -r autoreduce-actions/requirements.txt
-pip install -r autoreduce-frontend/requirements.txt
+pip install -r actions/requirements.txt
+pip install -r frontend/requirements.txt
 ```
 
 ## PR testing quickstart
