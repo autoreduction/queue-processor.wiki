@@ -64,7 +64,7 @@ direnv allow
 Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. Selenium). To install them all, run the following in the `autoreduce-workspace` directory:
 ```
 pip install -r actions/requirements.txt
-pip install -r frontend/requirements.txt
+pip install -e frontend[dev]
 ```
 
 ## PR testing quickstart
