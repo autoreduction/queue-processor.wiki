@@ -35,8 +35,8 @@ If the container for either of those has not been killed properly it will not fr
 ----
 
 ### ModuleNotFoundError: No module named 'urlparse'
-If you get the following error when starting the API, changes need to be made to your
-Poetry environment:
+If you get the following error when starting a package of autoreduce, changes need to be made to your
+Python environment:
 
 ```python
 ModuleNotFoundError: No module named 'urlparse'
