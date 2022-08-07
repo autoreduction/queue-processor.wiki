@@ -31,3 +31,29 @@ The debugging uses 2 ports:
 - 5679 for the web app
 
 If the container for either of those has not been killed properly it will not free the port. In this case just manually `docker kill` the one that is taken.
+
+----
+
+### ModuleNotFoundError: No module named 'urlparse'
+If you get the following error when starting the API, changes need to be made to your
+Poetry environment:
+
+```python
+ModuleNotFoundError: No module named 'urlparse'
+```
+
+Explanation of the cause for this issue can be found in a
+[Python ICAT issue](https://github.com/icatproject/python-icat/issues/99). Essentially,
+the version of `setuptools` used must be < 58.0.0. If you have
+already installed the packages dependencies (via `pip install`), you will need to re-install `setuptools` (using a suitable version) and re-install Python ICAT so it can be rebuilt correctly. The following commands can be used for this process:
+
+```bash
+# Uninstall and re-install setuptools using a version < 58.0.0
+pip uninstall -y setuptools
+pip install 'setuptools<58.0.0'
+
+# Re-install Python ICAT so it can be built properly
+pip uninstall -y python-icat
+pip install python-icat=0.21.0
+```
+
