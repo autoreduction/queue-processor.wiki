@@ -67,10 +67,9 @@ direnv allow
 6. Run the server with `autoreduce-webapp-manage runserver`. By default it will run in development mode, which will put logs and the SQLite3 database file at `~/.autoreduce`
 
 ## Development / testing packages
-Most of these are now shared among the repositories, but some specific to the frontend remain described only in the specific repository (e.g. Selenium). To install them all, run the following in the `autoreduce-workspace` directory:
+The actions repo contains most of the packages needed for linting/formatting/testing (e.g. pylint-django, pytest). If you wish to install these to use locally, run the following in the `workspace` directory:
 ```
-pip install -r actions/requirements.txt
-pip install -e frontend[dev]
+pip install -e actions[dev]
 ```
 
 ## PR testing quickstart
