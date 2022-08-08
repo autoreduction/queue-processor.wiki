@@ -21,15 +21,21 @@ bash runme.sh  # will checkout all the repositories
 It is recommended to keep all Autoreduction repositories in a subfolder as this makes building container images faster (due to the context sent to the daemon being smaller).
 
 ## Installing Autoreduction
+
+The commands below will install the packages as editable `-e`. Making them editable `-e` means that development changes can be tested without re-publishing the base packages and reinstalling them. Note that switching out some of them to a different branch than the one being worked on can cause errors. See [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart) to work around this.
+
 1. Make a new Python environment via `virtualenv`, `venv`, or `conda/mamba`, or any other virtual environment source.
-2. Go into the folder where the repositories were checked out, and install them as editable. Making them editable `-e` means that development changes can be tested without re-publishing the base packages and reinstalling them. Note that switching out some of them to a different branch than the one being worked on can cause errors. See [PR testing](https://github.com/autoreduction/autoreduce/wiki/Code-installation#pr-testing-quickstart) to work around this.
+2. Go into the folder where the repositories were checked out, and install them as editable. 
+
+**Note: You will need to wrap the package in quotes if you are using zsh instead of bash. e.g.** `pip install -e 'utils[dev]'`
+
 ```
-pip install -e utils
-pip install -e db
-pip install -e scripts
-pip install -e queue-processor
-pip install -e rest-api
-pip install -e frontend
+pip install -e utils[dev]
+pip install -e db[dev]
+pip install -e scripts[dev]
+pip install -e queue-processor[dev]
+pip install -e rest-api[dev]
+pip install -e frontend[dev]
 ```
 
 3. To check all repositories have been installed as editable, run `pip freeze | grep auto` and compare with the following:
