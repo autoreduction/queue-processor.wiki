@@ -35,6 +35,9 @@ If the container for either of those has not been killed properly it will not fr
 ----
 
 ### ModuleNotFoundError: No module named 'urlparse'
+
+_Note: This is also documented by_ [RAL's DataGateway-API](https://github.com/ral-facilities/datagateway-api)
+
 If you get the following error when starting a package of autoreduce, changes need to be made to your
 Python environment:
 
